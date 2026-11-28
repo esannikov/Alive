@@ -1960,7 +1960,7 @@
       "path": "styles/alc-04",
       "cover": "alc009",
       "default_series": "current",
-      "summary": "ALC-04 · 5 работ",
+      "summary": "ALC-04 · 7 работ",
       "subtitle": "Южнокорейский вертикальный вебтун. Три такта — композиционный приём этой серии ALIVE.",
       "task_ids": [
         "style"
@@ -1980,6 +1980,11 @@
         {
           "id": "appearance",
           "title": "Сцены"
+        },
+        {
+          "id": "paired-portraits",
+          "title": "Парные пробы",
+          "path": "styles/paired-portraits"
         }
       ],
       "gallery_order": [
@@ -1987,7 +1992,9 @@
         "alc022",
         "alc010",
         "alc011",
-        "alc012"
+        "alc012",
+        "alc053",
+        "alc054"
       ],
       "variant_notes": {}
     },
@@ -2504,7 +2511,7 @@
       "path": "styles/alc-11",
       "cover": "alc033",
       "default_series": "current",
-      "summary": "ALC-11 · 7 работ",
+      "summary": "ALC-11 · 9 работ",
       "subtitle": "Авторская 2D-анимация в направлении Scavengers Reign: тонкая линия и ботаническая детализация.",
       "task_ids": [
         "style"
@@ -2521,6 +2528,11 @@
         {
           "id": "appearance",
           "title": "Сцены"
+        },
+        {
+          "id": "paired-portraits",
+          "title": "Парные пробы",
+          "path": "styles/paired-portraits"
         }
       ],
       "gallery_order": [
@@ -2530,7 +2542,9 @@
         "alc033",
         "alc034",
         "alc035",
-        "alc036"
+        "alc036",
+        "alc055",
+        "alc056"
       ],
       "variant_notes": {}
     },
@@ -2597,7 +2611,7 @@
       "path": "styles/alc-15",
       "cover": "alc051",
       "default_series": "current",
-      "summary": "ALC-15 · 9 иллюстраций",
+      "summary": "ALC-15 · 11 работ",
       "subtitle": "Тонкая линия тушью, матовые заливки и жёсткие цветовые тени.",
       "task_ids": [
         "style"
@@ -2635,6 +2649,11 @@
           "id": "prompts",
           "title": "Промпты",
           "path": "styles/alc-15/prompts"
+        },
+        {
+          "id": "paired-portraits",
+          "title": "Парные пробы",
+          "path": "styles/paired-portraits"
         }
       ],
       "gallery_order": [
@@ -2646,7 +2665,9 @@
         "alc049",
         "alc050",
         "alc051",
-        "alc052"
+        "alc052",
+        "alc057",
+        "alc058"
       ],
       "variant_notes": {
         "alc044": "Эмма останавливается у двери каюты. Лон отвечает на её взгляд, а за перилами работают роботы-садовники.",
@@ -3976,6 +3997,20 @@
           "body_file": "Production/Dashboard/eden_atlas_body.html"
         }
       ]
+    },
+    {
+      "id": "paired-animation-portraits",
+      "title": "Парные пробы персонажей",
+      "path": "styles/paired-portraits",
+      "group": "style",
+      "task_ids": [
+        "style"
+      ],
+      "summary": "Эмма и Колька, Федор и Таис в трёх анимационных стилях",
+      "image": "styles/alc-15/images/alc057.webp",
+      "body_file": "Production/Dashboard/paired_animation_portraits.html",
+      "label": "Анимационные стили",
+      "button_label": "Сравнить пробы"
     }
   ],
   "collections": [

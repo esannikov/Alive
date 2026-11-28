@@ -866,7 +866,9 @@
       "alc010",
       "alc011",
       "alc012",
-      "alc022"
+      "alc022",
+      "alc053",
+      "alc054"
     ]
   },
   {
@@ -1213,7 +1215,9 @@
       "alc033",
       "alc034",
       "alc035",
-      "alc036"
+      "alc036",
+      "alc055",
+      "alc056"
     ]
   },
   {
@@ -1255,7 +1259,9 @@
       "alc049",
       "alc050",
       "alc051",
-      "alc052"
+      "alc052",
+      "alc057",
+      "alc058"
     ]
   },
   {
@@ -1653,6 +1659,12 @@
     "term": "Alive/World/locations/spatial-styles/atlas/",
     "page": "locations/spatial-styles/atlas/",
     "title": "Интерьеры детского Эдема",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/styles/paired-portraits/",
+    "page": "styles/paired-portraits/",
+    "title": "Парные пробы персонажей",
     "variantCodes": []
   }
 ]

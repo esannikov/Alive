@@ -31,7 +31,7 @@
     "vovik": 7,
     "square": 16,
     "donteacher": 2,
-    "alc": 53,
+    "alc": 59,
     "kir": 7,
     "push": 19,
     "frik": 75,
@@ -17980,6 +17980,138 @@
         "character-concepts"
       ],
       "series": "friki-mutation-stages",
+      "visibility": "active"
+    },
+    {
+      "code": "alc053",
+      "object": "alc-04",
+      "caption": "Эмма и Колька · парная проба",
+      "sha256": "2bcc95257d94a5c3b8b284e56db24005284c733aee31d5492ce22a195f5b5541",
+      "source_commit": "843e7502a0183380d7d3e9029c1f555ff7a7ddac",
+      "source_file": "docs/World/styles/alc-04/images/alc053.webp",
+      "aliases": [
+        "docs/World/styles/alc-04/images/alc053.webp"
+      ],
+      "galleries": [
+        "World/styles/alc-04"
+      ],
+      "kind": "design-study",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "style"
+      ],
+      "series": "current",
+      "visibility": "active"
+    },
+    {
+      "code": "alc054",
+      "object": "alc-04",
+      "caption": "Федор и Таис · парная проба",
+      "sha256": "d923fca4554544db9800a8c27725e0d67f8cef902e2b53937382934b16b8e220",
+      "source_commit": "843e7502a0183380d7d3e9029c1f555ff7a7ddac",
+      "source_file": "docs/World/styles/alc-04/images/alc054.webp",
+      "aliases": [
+        "docs/World/styles/alc-04/images/alc054.webp"
+      ],
+      "galleries": [
+        "World/styles/alc-04"
+      ],
+      "kind": "design-study",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "style"
+      ],
+      "series": "current",
+      "visibility": "active"
+    },
+    {
+      "code": "alc055",
+      "object": "alc-11",
+      "caption": "Эмма и Колька · парная проба",
+      "source_file": "docs/World/styles/alc-11/images/alc055.webp",
+      "source_commit": "843e7502a0183380d7d3e9029c1f555ff7a7ddac",
+      "sha256": "302987c6fdc157b9ac0a90ee558bae0e807d7b0836cf76b17d352470102ffacb",
+      "aliases": [
+        "docs/World/styles/alc-11/images/alc055.webp"
+      ],
+      "galleries": [
+        "World/styles/alc-11"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "style"
+      ],
+      "series": "current",
+      "visibility": "active"
+    },
+    {
+      "code": "alc056",
+      "object": "alc-11",
+      "caption": "Федор и Таис · парная проба",
+      "source_file": "docs/World/styles/alc-11/images/alc056.webp",
+      "source_commit": "843e7502a0183380d7d3e9029c1f555ff7a7ddac",
+      "sha256": "faec798a41750b646a6f791fcac51368c02664544441f7f54a7ec752e0c69c30",
+      "aliases": [
+        "docs/World/styles/alc-11/images/alc056.webp"
+      ],
+      "galleries": [
+        "World/styles/alc-11"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "style"
+      ],
+      "series": "current",
+      "visibility": "active"
+    },
+    {
+      "code": "alc057",
+      "object": "alc-15",
+      "caption": "Эмма и Колька · парная проба",
+      "source_file": "docs/World/styles/alc-15/images/alc057.webp",
+      "source_commit": "843e7502a0183380d7d3e9029c1f555ff7a7ddac",
+      "sha256": "d3e7faa215dc3fd9f8391bdfe611548f2d18874f3c1329b2fbcc471f408b8d6c",
+      "aliases": [
+        "docs/World/styles/alc-15/images/alc057.webp"
+      ],
+      "galleries": [
+        "World/styles/alc-15"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "style"
+      ],
+      "series": "current",
+      "visibility": "active"
+    },
+    {
+      "code": "alc058",
+      "object": "alc-15",
+      "caption": "Федор и Таис · парная проба",
+      "source_file": "docs/World/styles/alc-15/images/alc058.webp",
+      "source_commit": "843e7502a0183380d7d3e9029c1f555ff7a7ddac",
+      "sha256": "2f940a8534ef251a942b0e0b373c21829c3eb211e80afe7a14261fea2e081564",
+      "aliases": [
+        "docs/World/styles/alc-15/images/alc058.webp"
+      ],
+      "galleries": [
+        "World/styles/alc-15"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "style"
+      ],
+      "series": "current",
       "visibility": "active"
     }
   ],
