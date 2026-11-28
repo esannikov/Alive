@@ -34,7 +34,7 @@
     "alc": 53,
     "kir": 7,
     "push": 19,
-    "frik": 73,
+    "frik": 74,
     "romik": 8,
     "kristinka": 7,
     "dina": 7,
@@ -17936,6 +17936,29 @@
       ],
       "series": "friki-in-motion",
       "visibility": "active"
+    },
+    {
+      "code": "frik073",
+      "caption": "Атака из темноты · три фазы",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik073.webp",
+      "source_commit": "042fb609e1f34e989157f51d8ed8a72143e40021",
+      "sha256": "b8eed3f44d3811637cfd6e05f6320b2d3d4f1ae013cac0381c69b8c0fddd2908",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik073.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-in-motion",
+      "visibility": "active",
+      "derived_from": "frik019"
     }
   ],
   "deleted_codes": [
