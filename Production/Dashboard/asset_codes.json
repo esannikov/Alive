@@ -34,7 +34,7 @@
     "alc": 53,
     "kir": 7,
     "push": 19,
-    "frik": 74,
+    "frik": 75,
     "romik": 8,
     "kristinka": 7,
     "dina": 7,
@@ -17959,6 +17959,28 @@
       "series": "friki-in-motion",
       "visibility": "active",
       "derived_from": "frik019"
+    },
+    {
+      "code": "frik074",
+      "caption": "Финальная фаза · хищный взгляд",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik074.webp",
+      "source_commit": "e01721782d119d4e7983c45fe7fcb9566c403eae",
+      "sha256": "a09bb7906865e217f7b37bf77d94f5e4dbbc9c68972601cdcceb6cb3f7f79c0d",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik074.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-mutation-stages",
+      "visibility": "active"
     }
   ],
   "deleted_codes": [
