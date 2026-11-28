@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T02:44:07.359714+00:00",
+  "generatedAt": "2026-11-28T18:45:08.302938+00:00",
   "items": [
     {
       "id": "DC_kwDOVCLQyc4BMHsI",
@@ -768,6 +768,10 @@
       "last": null
     },
     "locations/spatial-styles/atlas/": {
+      "messageCount": 0,
+      "last": null
+    },
+    "styles/paired-portraits/": {
       "messageCount": 0,
       "last": null
     }
