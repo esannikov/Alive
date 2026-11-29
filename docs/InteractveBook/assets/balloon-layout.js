@@ -1,10 +1,11 @@
 // Both readers supply the projected point on the drawing in viewport CSS pixels.
 // Multi-ring + obstacle-escape layout guarantees speech balloons never sit on top of faces or captions.
-window.placeComicBalloon = function (el, tail, anchorX, anchorY, obstacles, preferred, previous) {
-  const w = el.offsetWidth || 160, h = el.offsetHeight || 56;
-  const W = innerWidth, H = innerHeight, mob = W < 760;
-  const ax = Math.max(-12, Math.min(W + 12, anchorX));
-  const ay = Math.max(-12, Math.min(H + 12, anchorY));
+// A line keeps its reading position. Only its tail follows the moving camera.
+(() => {
+const positions = new WeakMap();
+let lastSpot = null;
+function choosePosition(ax, ay, w, h, W, H, obstacles, preferred, previous) {
+  const mob = W < 760;
   const minX = 12, maxX = Math.max(minX, W - w - (mob ? 16 : 56));
   const minY = mob ? 52 : 62, maxY = Math.max(minY, H - h - 16);
 
@@ -21,6 +22,7 @@ window.placeComicBalloon = function (el, tail, anchorX, anchorY, obstacles, pref
   ];
 
   const candidates = [];
+  if (previous) candidates.push(['previous', previous.cx - w / 2, previous.cy - h / 2]);
   for (const g of rings) {
     for (const [side, fn] of dirs) {
       const pt = fn(g);
@@ -65,12 +67,32 @@ window.placeComicBalloon = function (el, tail, anchorX, anchorY, obstacles, pref
     const clampDrift = Math.hypot(x - rawX, y - rawY) * .45;
     let cost = overlapCost + onAnchor + tailCross + dist * .85 + clampDrift;
     if (side === preferred) cost -= 70;
-    if (side === previous) cost -= 18;
+    if (previous) {
+      // Prefer the reader's current gaze when the new speaker is still within reach.
+      cost += 1.8 * Math.hypot(cx - previous.cx, cy - previous.cy);
+      cost += 4 * Math.max(0, dist - Math.max(125, w * .9));
+    }
     if (cost < bestCost) { bestCost = cost; best = { side, x, y }; }
   }
 
-  const { side, x, y } = best;
-  el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;
+  return best;
+}
+
+window.placeComicBalloon = function (el, tail, anchorX, anchorY, obstacles, preferred, line, scene) {
+  const w = el.offsetWidth || 160, h = el.offsetHeight || 56;
+  const W = innerWidth, H = innerHeight;
+  const ax = Math.max(-12, Math.min(W + 12, anchorX));
+  const ay = Math.max(-12, Math.min(H + 12, anchorY));
+  let spot = positions.get(el);
+  if (!spot || spot.line !== line || spot.w !== w || spot.h !== h || spot.W !== W || spot.H !== H) {
+    const previous = lastSpot?.scene === scene && lastSpot.W === W && lastSpot.H === H ? lastSpot : null;
+    const {x, y} = choosePosition(ax, ay, w, h, W, H, obstacles, preferred, previous);
+    spot = {x, y, w, h, W, H, line, scene, cx:x + w / 2, cy:y + h / 2};
+    positions.set(el, spot);
+    lastSpot = spot;
+    el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;
+  }
+  const {x, y} = spot;
   const cx = x + w / 2, cy = y + h / 2, dx = ax - cx, dy = ay - cy;
   const radius = Math.hypot(dx / (w / 2), dy / (h / 2));
   const inside = .72 / Math.max(1, radius);
@@ -79,5 +101,5 @@ window.placeComicBalloon = function (el, tail, anchorX, anchorY, obstacles, pref
   const len = rawLen > 24 ? Math.max(14, rawLen - 12) : rawLen;
   tail.style.width = len.toFixed(1) + 'px';
   tail.style.transform = `translate(${bx.toFixed(1)}px,${(by - tail.offsetHeight / 2).toFixed(1)}px) rotate(${Math.atan2(ay - by, ax - bx)}rad)`;
-  return side;
 };
+})();

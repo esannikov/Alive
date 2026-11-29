@@ -117,13 +117,17 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
 @media (prefers-reduced-motion:reduce){
   .fx,.hint{animation:none!important}.cap{transition:opacity .2s;clip-path:none}
 }
-#dialogueTail{position:absolute;left:0;top:0;height:18px;transform-origin:0 50%;background:#131322;clip-path:polygon(0 0,100% 50%,0 100%)}
-#dialogueTail::after{content:"";position:absolute;inset:3px 4px 3px 0;background:#f0e7d9;clip-path:inherit}
-#dialogue.offscreen::before{content:attr(data-voice);display:block;font-size:11px;color:#65616b}
-#dialogue.radio::before{content:"◉ нейтфон";display:block;font-size:10px;color:#385e58}
-#dialogue.radio{background:#d9e6e3;border-style:dashed}
-#dialogue.anchored{top:0;left:0}
-#dialogue{position:absolute;top:12%;left:50%;transform:translateX(-50%);max-width:78vw;padding:8px 16px;border:2px solid #131322;border-radius:16px;background:#f0e7d9;color:#131322;text-align:center;font-weight:700}
+.liteTail{position:absolute;left:0;top:0;height:18px;transform-origin:0 50%;background:#131322;clip-path:polygon(0 0,100% 50%,0 100%)}
+.liteTail::after{content:"";position:absolute;inset:3px 4px 3px 0;background:#f0e7d9;clip-path:inherit}
+.liteBubble.offscreen::before{content:attr(data-voice);display:block;font-size:11px;color:#65616b}
+.liteBubble.radio::before{content:"◉ нейтфон";display:block;font-size:10px;color:#385e58}
+.liteBubble.radio{background:#d9e6e3;border-style:dashed}
+.liteBubble.anchored{top:0;left:0}
+.liteBubble{position:absolute;top:12%;left:50%;transform:translateX(-50%);max-width:78vw;padding:8px 16px;border:2px solid #131322;border-radius:16px;background:#f0e7d9;color:#131322;text-align:center;font-weight:700}
+.liteBubble,.liteTail{opacity:0;transition:opacity .18s ease-out}
+.liteBubble.in,.liteTail.in{opacity:1;transition:opacity .48s ease-in-out .22s}
+@media(prefers-reduced-motion:reduce){.liteBubble,.liteBubble.in,.liteTail,.liteTail.in{transition:none}}
+
 .time-card{position:fixed;inset:0;display:grid;place-items:center;z-index:4;background:#131322;color:#f0e7d9;font:600 clamp(22px,4vw,44px)/1.3 var(--letter,sans-serif);pointer-events:none}.time-card[hidden]{display:none}
 #snd,#play{position:relative;z-index:1}
 .scene-nav{position:absolute;z-index:5;left:50%;bottom:calc(8px + env(safe-area-inset-bottom,0px));
@@ -177,7 +181,7 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
 <div class="track" id="track"><section class="cover" id="top"></section></div>
 
 <script src="assets/reading-stops.js?v=3"></script>
-<script src="assets/balloon-layout.js"></script>
+<script src="assets/balloon-layout.js?v=2"></script>
 <script src="assets/chapters-lite.js"></script>
 <script src="assets/lite-audio.js?mix=4"></script>
 <script>
@@ -369,6 +373,42 @@ function measure() {
   if (y >= outro.offsetTop) { idx = panels.length; }
   return { idx, p, y };
 }
+let currentLine = null;
+let dialogue = $('#dialogue'), tail = $('#dialogueTail');
+function drawDialogue(line, scene, S, panel) {
+  line = line || null;
+  if (line !== currentLine) {
+    if (currentLine) {
+      for (const el of [tail, dialogue]) {
+        el.removeAttribute('id');
+        el.setAttribute('aria-hidden','true');
+        el.classList.remove('in');
+        setTimeout(() => el.remove(), 200);
+      }
+      tail = document.createElement('i'); tail.id = 'dialogueTail';
+      dialogue = document.createElement('div'); dialogue.id = 'dialogue';
+      $('#timeCard').before(tail, dialogue);
+    }
+    currentLine = line;
+    dialogue.hidden = !line;
+    tail.hidden = !line?.[6];
+    if (line) {
+      dialogue.className = 'liteBubble ' + (line[6] ? 'anchored ' : '') + (line[5] || '');
+      tail.className = 'liteTail';
+      dialogue.dataset.voice = line[7] || '';
+      dialogue.textContent = line[0];
+      void dialogue.offsetWidth;
+      dialogue.classList.add('in'); tail.classList.add('in');
+    }
+  }
+  if (!line || tail.hidden) return;
+  const rect = panel.rig.getBoundingClientRect();
+  const x = u => rect.left + rect.width * u / 100, y = v => rect.top + rect.height * v / 100;
+  const boxes = (S.faces || []).map(([l,t,r,b]) => [x(l),y(t),x(r),y(b),10]);
+  const c = caps.getBoundingClientRect();
+  boxes.push([c.left,c.top,c.right,c.bottom,1.5]);
+  window.placeComicBalloon(dialogue,tail,x(line[1]),y(line[2]),boxes,line[6],line,scene);
+}
 function frame() {
   const { idx, p } = measure();
   const max = document.documentElement.scrollHeight - innerHeight;
@@ -395,22 +435,6 @@ function frame() {
   const k = reduce ? 1 : .12;
   P.cam.x += (tx - P.cam.x) * k; P.cam.y += (ty - P.cam.y) * k; P.cam.z += (tz - P.cam.z) * k;
   place(P, P.cam.x, P.cam.y, P.cam.z);
-  const bubble = idx === show && local < .79 && S.bubbles?.find(b => sp >= b[3] && sp <= b[4]);
-  const dialogue = $('#dialogue');
-  dialogue.hidden = !bubble;
-  const tail = $('#dialogueTail');
-  tail.hidden = !bubble?.[6];
-  dialogue.className = tail.hidden ? '' : ('anchored ' + bubble[5]);
-  dialogue.dataset.voice = bubble?.[7] || '';
-  if (bubble && dialogue.textContent !== bubble[0]) dialogue.textContent = bubble[0];
-  if (!tail.hidden) {
-    const rect = P.rig.getBoundingClientRect();
-    const x = u => rect.left + rect.width * u / 100, y = v => rect.top + rect.height * v / 100;
-    const boxes = (S.faces || []).map(([l,t,r,b]) => [x(l),y(t),x(r),y(b)]);
-    const c = caps.getBoundingClientRect();
-    boxes.push([c.left,c.top,c.right,c.bottom,1.5]);
-    window.placeComicBalloon(dialogue,tail,x(bubble[1]),y(bubble[2]),boxes,bubble[6]);
-  } else dialogue.style.transform = '';
   if (S.expression) {
     const {from, to, fade = .06} = S.expression;
     const ramp = v => ease(Math.max(0, Math.min(1, v)));
@@ -477,6 +501,8 @@ function frame() {
     const shown = capEls.filter((c) => c.classList.contains('in'));
     capEls.forEach((c) => c.classList.toggle('latest', c === shown[shown.length - 1] || c.classList.contains('head')));
   }
+  const line = idx === show && local < .79 ? S.bubbles?.find(b => sp >= b[3] && sp <= b[4]) : null;
+  drawDialogue(line, show, S, P);
   rail.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-current', String(i === show && idx >= 0 && idx < panels.length)));
   if (idx >= 0 && idx < panels.length) {
     $('#pg').textContent = `${String(show + 1).padStart(2, '0')} / ${SCENES.length} · ${S.p}`;
