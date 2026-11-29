@@ -176,7 +176,7 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
 
 <div class="track" id="track"><section class="cover" id="top"></section></div>
 
-<script src="assets/reading-stops.js?v=2"></script>
+<script src="assets/reading-stops.js?v=3"></script>
 <script src="assets/balloon-layout.js"></script>
 <script src="assets/chapters-lite.js"></script>
 <script src="assets/lite-audio.js?mix=4"></script>
@@ -496,14 +496,15 @@ const sceneBack = $('#scene-back'), sceneNext = $('#scene-next');
 sceneBack.onclick = () => stepReading(-1);
 sceneNext.onclick = () => stepReading(1);
 function go(i, behavior = reduce ? 'auto' : 'smooth') {
+  window.comicStepMotion.cancel();
   const sec = panels[i]?.sec;
   const top = i < 0 ? 0 : sec ? sec.offsetTop + 2 : document.documentElement.scrollHeight - innerHeight;
   scrollTo({top, behavior});
 }
 function stepReading(direction) {
   if (playing) togglePlay();
-  const {top} = window.comicReadingStops(readingSections, SCENES, true, direction);
-  scrollTo({top, behavior:'instant'});
+  const {top} = window.comicReadingStops(readingSections, SCENES, true, direction, window.comicStepMotion.position);
+  window.comicStepMotion.move(top, reduce);
 }
 addEventListener('keydown', (e) => {
   if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); stepReading(1); }
@@ -512,6 +513,7 @@ addEventListener('keydown', (e) => {
 });
 let playing = false, last = 0;
 function togglePlay() {
+  window.comicStepMotion.cancel();
   playing = !playing; $('#play').textContent = playing ? '❚❚ Пауза' : '▶ Читати';
   last = performance.now(); if (playing) requestAnimationFrame(auto);
 }
