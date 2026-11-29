@@ -117,6 +117,7 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
 @media (prefers-reduced-motion:reduce){
   .fx,.hint{animation:none!important}.cap{transition:opacity .2s;clip-path:none}
 }
+.bubbles{position:absolute;inset:0;pointer-events:none;z-index:2}
 .liteTail{position:absolute;left:0;top:0;height:18px;transform-origin:0 50%;background:#131322;clip-path:polygon(0 0,100% 50%,0 100%)}
 .liteTail::after{content:"";position:absolute;inset:3px 4px 3px 0;background:#f0e7d9;clip-path:inherit}
 .liteBubble.offscreen::before{content:attr(data-voice);display:block;font-size:11px;color:#65616b}
@@ -159,7 +160,7 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
   </nav>
   <nav class="rail" id="rail" aria-label="Сцени"></nav>
   <div class="caps" id="caps" aria-live="polite"></div>
-  <i id="dialogueTail" hidden></i><div id="dialogue" hidden></div>
+  <div class="bubbles" id="bubbles"><i id="dialogueTail" hidden></i><div id="dialogue" hidden></div></div>
   <div class="time-card" id="timeCard" hidden></div>
   <div class="title" id="title">
     <small>ALIVE · СТАНЦІЯ МОАГ</small>
@@ -181,7 +182,7 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
 <div class="track" id="track"><section class="cover" id="top"></section></div>
 
 <script src="assets/reading-stops.js?v=3"></script>
-<script src="assets/balloon-layout.js?v=3"></script>
+<script src="assets/balloon-layout.js?v=4"></script>
 <script src="assets/chapters-lite.js?v=3"></script>
 <script src="assets/lite-audio.js?mix=4"></script>
 <script>
@@ -387,7 +388,7 @@ function drawDialogue(line, scene, S, panel) {
       }
       tail = document.createElement('i'); tail.id = 'dialogueTail';
       dialogue = document.createElement('div'); dialogue.id = 'dialogue';
-      $('#timeCard').before(tail, dialogue);
+      $('#bubbles').append(tail, dialogue);
     }
     currentLine = line;
     dialogue.hidden = !line;
