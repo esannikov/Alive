@@ -138,7 +138,7 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
     <span class="pg" id="pg"></span>
     <button class="btn" id="snd" type="button" aria-pressed="true">🔊 Звук</button>
     <button class="btn" id="play" type="button">▶ Читати</button>
-    <a id="to3d" href="../../../station-3d.html#rescue=1">3D-сцена</a>
+    <a id="to3d" href="../StationModel/station-3d.html#rescue=1">3D-сцена</a>
   </div>
   <nav class="rail" id="rail" aria-label="Сцени"></nav>
   <div class="caps" id="caps" aria-live="polite"></div>
@@ -155,8 +155,8 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
     <p>Від пекарні II рівня до порога Темної бази</p>
     <nav>
       <a class="btn" href="#ch1">Ще раз</a>
-      <a class="btn" href="../index.html">Альбом кадрів</a>
-      <a class="btn" href="../../../station-3d.html#rescue=1">3D-екскурсія</a>
+      <a class="btn" href="album/index.html">Альбом кадрів</a>
+      <a class="btn" href="../StationModel/station-3d.html#rescue=1">3D-екскурсія</a>
     </nav>
   </div>
 </div>
@@ -464,7 +464,7 @@ function frame() {
   rail.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-current', String(i === show && idx >= 0 && idx < panels.length)));
   if (idx >= 0 && idx < panels.length) {
     $('#pg').textContent = `${String(show + 1).padStart(2, '0')} / ${SCENES.length} · ${S.p}`;
-    $('#to3d').href = '../../../station-3d.html#rescue=' + S.r;
+    $('#to3d').href = '../StationModel/station-3d.html#rescue=' + S.r;
   } else $('#pg').textContent = '';
   const moving = Math.abs(tx - P.cam.x) + Math.abs(ty - P.cam.y) + Math.abs(tz - P.cam.z) * 100 > .02;
   if (moving || playing) requestAnimationFrame(frame); else ticking = false;
