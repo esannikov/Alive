@@ -149,9 +149,9 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
     <button class="btn" id="play" type="button">▶ Читати</button>
     <a id="to3d" href="../StationModel/station-3d.html#rescue=1">3D-сцена</a>
   </div>
-  <nav class="scene-nav" aria-label="Перехід між сценами">
-    <button type="button" class="btn" id="scene-back" aria-label="Попередня сцена" title="Попередня сцена" disabled>←</button>
-    <button type="button" class="btn" id="scene-next" aria-label="Наступна сцена" title="Наступна сцена">→</button>
+  <nav class="scene-nav" aria-label="Покрокове гортання">
+    <button type="button" class="btn" id="scene-back" aria-label="Попередній крок" title="Попередній крок" disabled>←</button>
+    <button type="button" class="btn" id="scene-next" aria-label="Наступний крок" title="Наступний крок">→</button>
   </nav>
   <nav class="rail" id="rail" aria-label="Сцени"></nav>
   <div class="caps" id="caps" aria-live="polite"></div>
@@ -176,6 +176,7 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
 
 <div class="track" id="track"><section class="cover" id="top"></section></div>
 
+<script src="assets/reading-stops.js"></script>
 <script src="assets/balloon-layout.js"></script>
 <script src="assets/chapters-lite.js"></script>
 <script src="assets/lite-audio.js?mix=4"></script>
@@ -370,9 +371,9 @@ function measure() {
 }
 function frame() {
   const { idx, p } = measure();
-  sceneBack.disabled = idx < 0;
-  sceneNext.disabled = idx === panels.length;
   const max = document.documentElement.scrollHeight - innerHeight;
+  sceneBack.disabled = scrollY < .6;
+  sceneNext.disabled = scrollY >= max - .6;
   $('#bar').style.width = (scrollY / max * 100).toFixed(2) + '%';
   const coverK = Math.min(1, scrollY / (innerHeight * .6));
   $('#title').style.opacity = 1 - coverK; $('#hint').style.opacity = 1 - coverK * 2;
@@ -490,24 +491,23 @@ addEventListener('scroll', kick, { passive: true });
 addEventListener('resize', kick);
 
 // ---------- navigation ----------
+const readingSections = panels.map((panel, i) => ({kind:'scene', i, el:panel.sec}));
 const sceneBack = $('#scene-back'), sceneNext = $('#scene-next');
-sceneBack.onclick = () => stepScene(-1);
-sceneNext.onclick = () => stepScene(1);
+sceneBack.onclick = () => stepReading(-1);
+sceneNext.onclick = () => stepReading(1);
 function go(i, behavior = reduce ? 'auto' : 'smooth') {
   const sec = panels[i]?.sec;
   const top = i < 0 ? 0 : sec ? sec.offsetTop + 2 : document.documentElement.scrollHeight - innerHeight;
   scrollTo({top, behavior});
 }
-function stepScene(direction) {
-  const { idx } = measure();
-  if ((idx < 0 && direction < 0) || (idx === panels.length && direction > 0)) return;
-  const dest = idx + direction;
+function stepReading(direction) {
   if (playing) togglePlay();
-  go(dest, 'instant');
+  const top = window.comicReadingStops(readingSections, SCENES, true, direction);
+  scrollTo({top, behavior:'instant'});
 }
 addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); stepScene(1); }
-  if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); stepScene(-1); }
+  if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); stepReading(1); }
+  if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); stepReading(-1); }
   if (e.key === ' ' && e.target === document.body) { e.preventDefault(); togglePlay(); }
 });
 let playing = false, last = 0;
