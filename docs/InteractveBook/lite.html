@@ -176,7 +176,7 @@ body{margin:0;color:var(--bone);font-family:var(--serif);-webkit-font-smoothing:
 
 <div class="track" id="track"><section class="cover" id="top"></section></div>
 
-<script src="assets/reading-stops.js"></script>
+<script src="assets/reading-stops.js?v=2"></script>
 <script src="assets/balloon-layout.js"></script>
 <script src="assets/chapters-lite.js"></script>
 <script src="assets/lite-audio.js?mix=4"></script>
@@ -502,7 +502,7 @@ function go(i, behavior = reduce ? 'auto' : 'smooth') {
 }
 function stepReading(direction) {
   if (playing) togglePlay();
-  const top = window.comicReadingStops(readingSections, SCENES, true, direction);
+  const {top} = window.comicReadingStops(readingSections, SCENES, true, direction);
   scrollTo({top, behavior:'instant'});
 }
 addEventListener('keydown', (e) => {
