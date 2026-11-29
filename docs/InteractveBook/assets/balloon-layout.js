@@ -78,6 +78,18 @@ function choosePosition(ax, ay, w, h, W, H, obstacles, preferred, previous) {
   return best;
 }
 
+// Alternate shots can put the same speaker at a different point or outside the drawing.
+window.comicSpeechAnchor = function (line, layerAt) {
+  const point = [line[1], line[2]];
+  if (line[5] === 'offscreen' || line[5] === 'radio') return point;
+  if (!line[8]) return layerAt(...point) === 'main' ? point : null;
+  for (const [layer, anchor] of Object.entries(line[8])) {
+    const xy = anchor === true ? point : anchor;
+    if (layerAt(...xy) === layer) return xy;
+  }
+  return null;
+};
+
 window.placeComicBalloon = function (el, tail, anchorX, anchorY, obstacles, preferred, line, scene) {
   const w = el.offsetWidth || 160, h = el.offsetHeight || 56;
   const W = innerWidth, H = innerHeight;
@@ -97,9 +109,7 @@ window.placeComicBalloon = function (el, tail, anchorX, anchorY, obstacles, pref
   const radius = Math.hypot(dx / (w / 2), dy / (h / 2));
   const inside = .72 / Math.max(1, radius);
   const bx = cx + dx * inside, by = cy + dy * inside;
-  const rawLen = Math.max(0, Math.hypot(ax - bx, ay - by));
-  const len = rawLen > 24 ? Math.max(14, rawLen - 12) : rawLen;
-  tail.style.width = len.toFixed(1) + 'px';
+  tail.style.width = Math.hypot(ax - bx, ay - by).toFixed(1) + 'px';
   tail.style.transform = `translate(${bx.toFixed(1)}px,${(by - tail.offsetHeight / 2).toFixed(1)}px) rotate(${Math.atan2(ay - by, ax - bx)}rad)`;
 };
 })();
