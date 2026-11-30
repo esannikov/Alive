@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T22:43:13.542435+00:00",
+  "generatedAt": "2026-11-30T14:33:13.582987+00:00",
   "members": {
     "esannikov": 1,
     "ElenaAlive": 2,
@@ -9941,5 +9941,5 @@
       "automaticRemoval": false
     }
   },
-  "refreshSlot": "2026-11-29T21"
+  "refreshSlot": "2026-11-30T09"
 }
