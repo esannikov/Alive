@@ -19,7 +19,7 @@ def navigation(book):
             + '</nav>')
 
 
-def render(book, character):
+def render(book, novel_url):
     pdf = 'passport/' + escape(book['pdf'])
     master = book['pages'][0]['images'][0]
     sections = []
@@ -38,17 +38,26 @@ def render(book, character):
                                f'<a data-photo href="passport/{escape(i["src"])}" aria-label="{title} — {escape(i["caption"])}">{escape(i["caption"])}</a>'
                                for i in photos) + '</div></div>')
             else:
-                figures = f'<div class="passport-grid n{len(photos)}">' + ''.join(
+                ratios = [i['w'] / i['h'] for i in photos]
+                tracks = ' '.join(f'minmax(0,{r:.4f}fr)' for r in ratios)
+                style = f'--tracks:{tracks};--width:{sum(ratios):.4f};--gaps:{len(photos)-1}'
+                layout = ' album-grid' if p.get('layout') == 'album' else ''
+                figures = f'<div class="passport-grid n{len(photos)}{layout}" style="{style}">' + ''.join(
                     '<figure>' + photo(i['src'],p['title']+' — '+i['caption'],i['w'],i['h']) +
                     f'<figcaption>{escape(i["caption"])}</figcaption></figure>' for i in photos) + '</div>'
             sheets.append(f'<article id="p{n}"><header><h3>{title}</h3>'
                           f'<a class="quiet-link mono" href="{pdf}#page={n}">PDF · {n:02}</a></header>{note}{figures}</article>')
         sections.append(f'<section class="passport-section" id="{escape(key)}"><h2>{escape(section)}</h2>{"".join(sheets)}</section>')
+    citations = []
+    for item in book["novel"]:
+        pages = ", ".join(f'<a href="{escape(novel_url)}#page={n}">{n}</a>' for n in item["pages"])
+        citations.append(f'<li><p>{escape(item["text"])}</p><small>Стр. {pages}</small></li>')
     return f'''<div class="character-passport"><section id="portrait" class="passport-intro">
 <figure>{photo(master['src'],'Основной портрет',master['w'],master['h'],primary=True)}<figcaption>Основной портрет</figcaption></figure>
-<div><div class="mono passport-label">Passport</div><h2>{escape(book['role'])}</h2><p>{escape(book['age'])}</p>
-<p>{escape(book['identity'])}</p><details class="passport-source"><summary>Опоры в романе</summary><p>{escape(character['source_summary'])}</p><a class="quiet-link" href="reference.html">Источники и страницы романа ↗</a></details>
-<a class="button primary-button" href="{pdf}" download>Скачать Passport · PDF (EN) ↓</a></div></section>
+<div class="passport-bio"><p class="mono passport-label">Passport персонажа</p><h1>{escape(book['name'])}</h1>
+<p class="passport-role">{escape(book['role'])} · {escape(book['age']).lower()}</p><p class="passport-description">{escape(book['identity'])}</p>
+<details class="passport-source"><summary>По роману</summary><ul>{''.join(citations)}</ul></details>
+<a class="button passport-pdf" href="{pdf}" download>Скачать PDF <span class="mono">EN ↓</span></a></div></section>
 {''.join(sections)}</div>
 <dialog id="passport-zoom" aria-label="Фотография крупным планом"><div class="dialog-toolbar">
 <button type="button" data-step="-1" aria-label="Предыдущий кадр">←</button><button type="button" data-step="1" aria-label="Следующий кадр">→</button>
