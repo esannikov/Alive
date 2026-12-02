@@ -10,6 +10,7 @@ import re
 import subprocess
 
 import character_model_sheet
+import character_passport
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs/World'
@@ -200,6 +201,11 @@ def build():
             tabs = (f'<button class="derivative active" aria-current="page">Внешность <span class=mono>{tab_count}</span></button>'
                     + ''.join(f'<a class="derivative" href="{package_path}#{fragment}">{title}</a>'
                               for title, fragment in package_sections))
+
+        passport = ROOT / 'Production/Dashboard/passports' / (o['id'] + '.json')
+        if passport.is_file():
+            character_passport.build(passport, OUT / object_path(o) / 'passport')
+            tabs += '<a class="derivative" href="passport/index.html">Passport</a>'
 
         if o['id'] == 'moag':
             tabs = tabs.replace('<button class="derivative " aria-disabled="true" data-pending title="Пока не подготовлено">3D-модель</button>', '<a class="derivative" href="model/">3D-модель</a><a class="derivative" href="section/">Интерактивный разрез</a><a class="derivative" href="eden/">План Эдема</a>')
