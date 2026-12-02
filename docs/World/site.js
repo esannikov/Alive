@@ -226,6 +226,8 @@
   function refreshDialog(){const img=$('#dialog-image');loadPicture(img,active);$('#dialog-caption').textContent=`${active.code} · ${active.title}`;}
   function fromHash() {
     let code;try{code=decodeURIComponent(location.hash.slice(1)).toLowerCase();}catch(_){code='';}
+    const target = document.getElementById(code);
+    if (target?.closest('.character-passport') || (code === 'casting' && target)) return;
     if(code==='comments'||code==='giscus-comments'){setActive(active?.code||objects[objectId].cover);return;}
     if(usesIdentity&&identityById.has(code)){
       const variant=identityById.get(code),cover=byCode[variant.cover_asset];
@@ -318,7 +320,7 @@
   if (!config?.enabled || !config.repoId || !config.categoryId || !main || document.getElementById('comments')) return;
 
   // /index.html and / name the same World page. Preserve gallery selection and query parameters.
-  if (location.pathname.endsWith('/index.html')) {
+  if (location.protocol !== 'file:' && location.pathname.endsWith('/index.html')) {
     const canonical = new URL(location.href);
     canonical.pathname = canonical.pathname.slice(0, -10);
     history.replaceState(history.state, '', canonical);
