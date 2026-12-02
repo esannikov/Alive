@@ -20,9 +20,9 @@ def tile(image, title, show_caption):
 
 def navigation(book):
     links = [('portrait', 'Основной портрет'), *((key, title) for title, key in book['sections'].items()),
-             ('casting', 'Кастинг и варианты')]
+             ('casting', 'Кастинг')]
     return ('<nav class="categories passport-nav" aria-label="Содержание карточки">'
-            f'<strong class="mono">{escape(book["name"])} / Passport</strong>'
+            f'<strong class="mono">Паспорт персонажа</strong>'
             + ''.join(f'<a class="category" href="#{escape(key)}">{escape(title)}</a>' for key, title in links)
             + '</nav>')
 
@@ -41,8 +41,8 @@ def render(book, novel_url):
             note = f'<p class="subtle">{escape(p["note"])}</p>' if p.get('note') else ''
             photos = p['images']
             if p.get('scale'):
-                figures = ('<div class="passport-scale">' + photo(p['scale'],p['title'],1900,862)
-                           + '<div class="scale-views">' + ''.join(
+                figures = ('<div class="passport-scale">' + photo(p['scale'],p['title'],p.get('scale_w',1900),p.get('scale_h',862))
+                           + f'<div class="scale-views" style="--views:{len(photos)}">' + ''.join(
                                f'<a data-photo href="passport/{escape(i["src"])}" aria-label="{title} — {escape(i["caption"])}"></a>'
                                for i in photos) + '</div></div>')
             else:
@@ -61,8 +61,8 @@ def render(book, novel_url):
         citations.append(f'<li><p>{escape(item["text"])}</p><small>Стр. {pages}</small></li>')
     return f'''<div class="character-passport"><section id="portrait" class="passport-intro">
 <figure>{photo(master['src'],'Основной портрет',master['w'],master['h'],primary=True)}</figure>
-<div class="passport-bio"><p class="mono passport-label">Passport персонажа</p><h1>{escape(book['name'])}</h1>
-<p class="passport-role">{escape(book['role'])} · {escape(book['age']).lower()}</p><p class="passport-description">{escape(book['identity'])}</p>
+<div class="passport-bio"><p class="mono passport-label"><strong>Паспорт персонажа</strong></p><h1>{escape(book['name'])}</h1>
+<p class="passport-role">{escape(' · '.join(filter(None, (book['role'], book['age'].lower()))))}</p><p class="passport-description">{escape(book['identity'])}</p>
 <details class="passport-source"><summary>По роману</summary><ul>{''.join(citations)}</ul></details>
 <a class="button passport-pdf" href="{pdf}" download>Скачать PDF <span class="mono">EN ↓</span></a></div></section>
 {''.join(sections)}</div>
@@ -72,7 +72,7 @@ def render(book, novel_url):
 
 
 def legacy_page():
-    return ('<!doctype html><html lang="ru"><meta charset="utf-8"><title>Passport · ALIVE</title>'
+    return ('<!doctype html><html lang="ru"><meta charset="utf-8"><title>Паспорт персонажа · ALIVE</title>'
             '<script>location.replace("../index.html"+(location.hash||"#portrait"))</script>'
             '<meta http-equiv="refresh" content="0;url=../index.html#portrait">'
             '<a href="../index.html#portrait">Открыть карточку персонажа</a></html>')

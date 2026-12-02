@@ -7,10 +7,11 @@ import hashlib,json,re,subprocess
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'docs/World'
 class Links(HTMLParser):
-    def __init__(self):super().__init__();self.links=[];self.ids=[]
+    def __init__(self):super().__init__();self.links=[];self.ids=[];self.options=set()
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if 'id' in a:self.ids.append(a['id'])
+        if tag=='option' and a.get('value'):self.options.add(a['value'])
         for key in ['src','href']:
             if key in a:self.links.append(a[key])
 
@@ -81,6 +82,9 @@ def main():
             # Giscus creates this documented anchor at runtime on World content pages.
             if unquote(u.fragment)=='comments' and data.get('comments',{}).get('enabled') and target in comment_targets:
                 assert 'world-script' in parsed[target].ids,(p,link)
+                continue
+            # The spatial atlas also routes named room options through location.hash.
+            if target==OUT/'locations/spatial-styles/atlas/index.html' and unquote(u.fragment) in parsed[target].options:
                 continue
             if target in parsed:assert unquote(u.fragment) in parsed[target].ids,(p,link)
     for a in data['assets']:

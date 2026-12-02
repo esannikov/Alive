@@ -210,7 +210,10 @@ def build():
         if passport.is_file():
             book = json.loads(passport.read_text())
             passport_nav = character_passport.navigation(book)
-            passport_body = character_passport.render(book, f'https://raw.githubusercontent.com/esannikov/Alive/{registry["assets"][0]["source_commit"]}/Sources/ALIVE.pdf') + '<h2 id="casting">Кастинг и варианты</h2>'
+            passport_body = character_passport.render(book, f'https://raw.githubusercontent.com/esannikov/Alive/{registry["assets"][0]["source_commit"]}/Sources/ALIVE.pdf') + '<h2 id="casting">Кастинг</h2>'
+            passport_body += '<p><a class="quiet-link" href="../base-girls/">Кастинговый резерв ↗</a></p>'
+            if package_link:
+                passport_body += package_link
             passport_assets = (f'<link rel="stylesheet" href="@ROOT@{asset_version("passport.css")}">'
                                f'<script defer src="@ROOT@{asset_version("passport.js")}"></script>')
             (OUT / object_path(o) / 'passport' / 'index.html').write_text(character_passport.legacy_page())

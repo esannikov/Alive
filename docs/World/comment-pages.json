@@ -42,7 +42,6 @@
     "variantCodes": [
       "tais053",
       "tais057",
-      "tais059",
       "tais060",
       "tais061"
     ]
@@ -72,19 +71,9 @@
       "emma020",
       "emma021",
       "emma022",
-      "emma023",
-      "emma024",
-      "emma025",
-      "emma026",
       "emma027",
       "emma028",
-      "emma029",
-      "emma030",
-      "emma031",
-      "emma032",
       "emma033",
-      "emma034",
-      "emma035",
       "emma036",
       "emma037",
       "emma038"
@@ -139,15 +128,10 @@
       "kolka026",
       "kolka027",
       "kolka028",
-      "kolka029",
-      "kolka030",
-      "kolka031",
-      "kolka032",
       "kolka033",
       "kolka034",
       "kolka035",
       "kolka036",
-      "kolka037",
       "kolka038"
     ]
   },
@@ -191,8 +175,6 @@
     "page": "characters/masha/",
     "title": "Маша",
     "variantCodes": [
-      "masha007",
-      "masha008",
       "masha009"
     ]
   },
@@ -228,12 +210,7 @@
     "title": "Ромик",
     "variantCodes": [
       "masha008",
-      "romik001",
       "romik002",
-      "romik003",
-      "romik004",
-      "romik005",
-      "romik006",
       "romik007"
     ]
   },
@@ -248,10 +225,7 @@
     "page": "characters/katya/",
     "title": "Катя",
     "variantCodes": [
-      "katya001",
-      "katya002",
-      "katya005",
-      "katya006"
+      "katya002"
     ]
   },
   {
@@ -265,11 +239,7 @@
     "page": "characters/ilya/",
     "title": "Илья",
     "variantCodes": [
-      "ilya001",
-      "ilya002",
-      "ilya004",
-      "ilya005",
-      "ilya006"
+      "ilya004"
     ]
   },
   {
@@ -283,11 +253,7 @@
     "page": "characters/sonya/",
     "title": "Соня",
     "variantCodes": [
-      "sonya001",
-      "sonya002",
-      "sonya003",
-      "sonya005",
-      "sonya006"
+      "sonya002"
     ]
   },
   {
@@ -315,10 +281,7 @@
     "page": "characters/zhanna/",
     "title": "Жанна",
     "variantCodes": [
-      "zhanna004",
-      "zhanna005",
-      "zhanna006",
-      "ira007"
+      "zhanna006"
     ]
   },
   {
@@ -332,14 +295,7 @@
     "page": "characters/rita/",
     "title": "Рита",
     "variantCodes": [
-      "rita001",
-      "rita002",
       "rita003",
-      "rita004",
-      "rita005",
-      "rita006",
-      "rita007",
-      "senka007",
       "rita008",
       "senka008",
       "senka009",
@@ -399,7 +355,6 @@
     "page": "characters/krendel/",
     "title": "Крендель",
     "variantCodes": [
-      "krendel004",
       "krendel006"
     ]
   },
@@ -414,13 +369,7 @@
     "page": "characters/vovik/",
     "title": "Вовик",
     "variantCodes": [
-      "vovik001",
-      "vovik002",
-      "vovik003",
-      "vovik004",
-      "vovik005",
-      "vovik006",
-      "romik007"
+      "vovik001"
     ]
   },
   {
@@ -766,13 +715,24 @@
       "emma007",
       "emma008",
       "emma010",
+      "katya001",
       "katya003",
       "katya004",
+      "katya005",
+      "katya006",
       "fedor024",
       "fedor025",
       "fedor026",
+      "ilya001",
+      "ilya002",
       "ilya003",
+      "ilya005",
+      "ilya006",
+      "sonya001",
+      "sonya003",
       "sonya004",
+      "sonya005",
+      "sonya006",
       "egor001",
       "egor002",
       "egor003",
@@ -782,9 +742,17 @@
       "zhanna001",
       "zhanna002",
       "zhanna003",
+      "zhanna004",
+      "zhanna005",
+      "rita001",
+      "rita002",
+      "rita004",
+      "rita005",
+      "rita006",
       "krendel001",
       "krendel002",
       "krendel003",
+      "krendel004",
       "krendel005",
       "fedor027",
       "fedor028",
@@ -796,9 +764,15 @@
       "valek020",
       "kolka007",
       "kolka008",
+      "masha007",
       "tais045",
       "tais046",
       "tais047",
+      "vovik002",
+      "vovik003",
+      "vovik004",
+      "vovik005",
+      "vovik006",
       "kolka009",
       "katya007",
       "tais048",
@@ -811,10 +785,36 @@
       "tais055",
       "tais056",
       "tais058",
+      "tais059",
+      "masha008",
+      "romik001",
+      "romik003",
+      "romik004",
+      "romik005",
+      "romik006",
       "kolka011",
       "kolka012",
       "kolka013",
-      "kolka014"
+      "kolka014",
+      "rita007",
+      "ira007",
+      "senka007",
+      "emma023",
+      "emma024",
+      "emma025",
+      "emma026",
+      "emma029",
+      "emma030",
+      "emma031",
+      "emma032",
+      "emma034",
+      "emma035",
+      "kolka029",
+      "kolka030",
+      "kolka031",
+      "kolka032",
+      "kolka037",
+      "romik007"
     ]
   },
   {
@@ -1545,60 +1545,6 @@
     "variantCodes": []
   },
   {
-    "term": "Alive/World/search",
-    "page": "search.html",
-    "title": "Поиск",
-    "variantCodes": []
-  },
-  {
-    "term": "Alive/World/characters/final-package/",
-    "page": "characters/final-package/",
-    "title": "Финальный пакет персонажа",
-    "variantCodes": []
-  },
-  {
-    "term": "Alive/World/robots/scale/",
-    "page": "robots/scale/",
-    "title": "Персонажи и роботы: масштаб",
-    "variantCodes": []
-  },
-  {
-    "term": "Alive/World/characters/cast-contrast/",
-    "page": "characters/cast-contrast/",
-    "title": "Нитка · Валёк · Эмма",
-    "variantCodes": []
-  },
-  {
-    "term": "Alive/World/photorealism/",
-    "page": "photorealism/",
-    "title": "Фотореалистический стиль",
-    "variantCodes": []
-  },
-  {
-    "term": "Alive/World/characters/additional-cast/",
-    "page": "characters/additional-cast/",
-    "title": "Дополнительные персонажи",
-    "variantCodes": []
-  },
-  {
-    "term": "Alive/World/scenes/tais-emma-vending/",
-    "page": "scenes/tais-emma-vending/",
-    "title": "Таис и Эмма у автомата",
-    "variantCodes": []
-  },
-  {
-    "term": "Alive/World/locations/spatial-styles/",
-    "page": "locations/spatial-styles/",
-    "title": "Стилистики пространств",
-    "variantCodes": []
-  },
-  {
-    "term": "Alive/World/locations/spatial-styles/warm-eden/",
-    "page": "locations/spatial-styles/warm-eden/",
-    "title": "Тёплый Эдем",
-    "variantCodes": []
-  },
-  {
     "term": "Alive/World/robots/loader/",
     "page": "robots/loader/",
     "title": "Роботы-погрузчики",
@@ -1653,6 +1599,60 @@
     "term": "Alive/World/robots/baker/reference",
     "page": "robots/baker/reference.html",
     "title": "Роботы-пекари · справка",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/search",
+    "page": "search.html",
+    "title": "Поиск",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/characters/final-package/",
+    "page": "characters/final-package/",
+    "title": "Финальный пакет персонажа",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/robots/scale/",
+    "page": "robots/scale/",
+    "title": "Персонажи и роботы: масштаб",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/characters/cast-contrast/",
+    "page": "characters/cast-contrast/",
+    "title": "Нитка · Валёк · Эмма",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/photorealism/",
+    "page": "photorealism/",
+    "title": "Фотореалистический стиль",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/characters/additional-cast/",
+    "page": "characters/additional-cast/",
+    "title": "Дополнительные персонажи",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/scenes/tais-emma-vending/",
+    "page": "scenes/tais-emma-vending/",
+    "title": "Таис и Эмма у автомата",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/locations/spatial-styles/",
+    "page": "locations/spatial-styles/",
+    "title": "Стилистики пространств",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/locations/spatial-styles/warm-eden/",
+    "page": "locations/spatial-styles/warm-eden/",
+    "title": "Тёплый Эдем",
     "variantCodes": []
   },
   {

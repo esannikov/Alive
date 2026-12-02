@@ -1,0 +1,879 @@
+{
+  "name": "Эмма",
+  "pdf": "Emma-Passport-EN.pdf",
+  "role": "Эмма Раум",
+  "age": "Около 15 лет",
+  "identity": "Золотисто-рыжие волосы и светлые глаза. После разрыва цепочки носит кулон с божьей коровкой на чёрном шнурке.",
+  "sections": {
+    "Внешность": "appearance",
+    "Фигура": "figure",
+    "Волосы": "hair",
+    "Гардероб": "wardrobe",
+    "Мимика": "expression",
+    "Движение и детали": "movement",
+    "Сцены": "scenes"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "section": "Внешность",
+      "title": "Основной портрет",
+      "images": [
+        {
+          "src": "images/01-1.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Основной портрет"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 2,
+      "section": "Внешность",
+      "title": "Кастинговый портрет",
+      "images": [
+        {
+          "src": "images/02-1.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/02-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Три четверти"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 3,
+      "section": "Внешность",
+      "title": "Ракурсы головы",
+      "images": [
+        {
+          "src": "images/03-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Профиль"
+        },
+        {
+          "src": "images/03-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Со спины"
+        },
+        {
+          "src": "images/03-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Обратный профиль"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 4,
+      "section": "Фигура",
+      "title": "Рост и пропорции",
+      "images": [
+        {
+          "src": "images/04-1.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/04-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Профиль"
+        },
+        {
+          "src": "images/04-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false,
+      "scale": "images/scale-4.webp",
+      "note": "Рабочий рост для сравнения фигур — 169 см.",
+      "scale_w": 1950,
+      "scale_h": 862
+    },
+    {
+      "number": 5,
+      "section": "Волосы",
+      "title": "Повседневные причёски",
+      "images": [
+        {
+          "src": "images/05-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Свободные волны"
+        },
+        {
+          "src": "images/05-2.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Косы от висков"
+        },
+        {
+          "src": "images/05-3.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Одна коса"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 6,
+      "section": "Волосы",
+      "title": "Волосы в разных состояниях",
+      "images": [
+        {
+          "src": "images/06-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Мокрые волосы"
+        },
+        {
+          "src": "images/06-2.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Низкий хвост"
+        },
+        {
+          "src": "images/06-3.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "На ветру"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 7,
+      "section": "Гардероб",
+      "title": "Первый набор костюмов",
+      "images": [
+        {
+          "src": "images/07-1.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Экзаменационная форма"
+        },
+        {
+          "src": "images/07-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Бриджи и футболка"
+        },
+        {
+          "src": "images/07-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Форма капитана-оператора"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 8,
+      "section": "Гардероб",
+      "title": "Второй набор костюмов",
+      "images": [
+        {
+          "src": "images/08-1.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Песочное худи"
+        },
+        {
+          "src": "images/08-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Одежда для сна"
+        },
+        {
+          "src": "images/08-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Комплект с широкими джинсами"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 9,
+      "section": "Гардероб",
+      "title": "Экзаменационная форма",
+      "images": [
+        {
+          "src": "images/09-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/09-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/09-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false,
+      "note": "Трикотаж цвета слоновой кости, кружево, тёмно-синяя юбка в складку и лаковые туфли."
+    },
+    {
+      "number": 10,
+      "section": "Гардероб",
+      "title": "Экзаменационная форма на манекене",
+      "images": [
+        {
+          "src": "images/10-1.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/10-2.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 11,
+      "section": "Гардероб",
+      "title": "Бриджи и футболка",
+      "images": [
+        {
+          "src": "images/11-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/11-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/11-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false,
+      "note": "Перфорированный хлопок, сливовые бриджи и светлая обувь."
+    },
+    {
+      "number": 12,
+      "section": "Гардероб",
+      "title": "Бриджи и футболка на манекене",
+      "images": [
+        {
+          "src": "images/12-1.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/12-2.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 13,
+      "section": "Гардероб",
+      "title": "Форма капитана-оператора",
+      "images": [
+        {
+          "src": "images/13-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/13-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/13-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false,
+      "note": "Узкие золотые погоны и треугольная нашивка с тремя звёздами."
+    },
+    {
+      "number": 14,
+      "section": "Гардероб",
+      "title": "Форма капитана-оператора на манекене",
+      "images": [
+        {
+          "src": "images/14-1.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/14-2.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 15,
+      "section": "Гардероб",
+      "title": "Песочное худи",
+      "images": [
+        {
+          "src": "images/15-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/15-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/15-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false,
+      "note": "Терракотовая подкладка капюшона и потайной карман для лекарства."
+    },
+    {
+      "number": 16,
+      "section": "Гардероб",
+      "title": "Песочное худи на манекене",
+      "images": [
+        {
+          "src": "images/16-1.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/16-2.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 17,
+      "section": "Гардероб",
+      "title": "Одежда для сна",
+      "images": [
+        {
+          "src": "images/17-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/17-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/17-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false,
+      "note": "Абрикосовый верх и свободные серо-голубые брюки."
+    },
+    {
+      "number": 18,
+      "section": "Гардероб",
+      "title": "Одежда для сна на манекене",
+      "images": [
+        {
+          "src": "images/18-1.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/18-2.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 19,
+      "section": "Гардероб",
+      "title": "Комплект с широкими джинсами",
+      "images": [
+        {
+          "src": "images/19-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/19-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/19-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false,
+      "note": "Короткое тёмное худи, высокий ворот и широкие джинсы."
+    },
+    {
+      "number": 20,
+      "section": "Гардероб",
+      "title": "Комплект с широкими джинсами на манекене",
+      "images": [
+        {
+          "src": "images/20-1.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/20-2.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 21,
+      "section": "Гардероб",
+      "title": "Юбка в складку",
+      "images": [
+        {
+          "src": "images/21-1.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/21-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Поворот в сторону"
+        },
+        {
+          "src": "images/21-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Три четверти"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 22,
+      "section": "Гардероб",
+      "title": "Обратные ракурсы",
+      "images": [
+        {
+          "src": "images/22-1.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Со спины"
+        },
+        {
+          "src": "images/22-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Три четверти со спины"
+        },
+        {
+          "src": "images/22-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Профиль"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 23,
+      "section": "Мимика",
+      "title": "В разговоре",
+      "images": [
+        {
+          "src": "images/23-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Покой"
+        },
+        {
+          "src": "images/23-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Прислушивается"
+        },
+        {
+          "src": "images/23-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Любопытство"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 24,
+      "section": "Мимика",
+      "title": "От улыбки к смеху",
+      "images": [
+        {
+          "src": "images/24-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Сомнение"
+        },
+        {
+          "src": "images/24-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Сдержанная улыбка"
+        },
+        {
+          "src": "images/24-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Веселье"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 25,
+      "section": "Мимика",
+      "title": "Под давлением",
+      "images": [
+        {
+          "src": "images/25-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Раздражение"
+        },
+        {
+          "src": "images/25-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Опасение"
+        },
+        {
+          "src": "images/25-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Удивление"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 26,
+      "section": "Мимика",
+      "title": "После напряжения",
+      "images": [
+        {
+          "src": "images/26-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Разочарование"
+        },
+        {
+          "src": "images/26-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Решимость"
+        },
+        {
+          "src": "images/26-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Облегчение"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 27,
+      "section": "Движение и детали",
+      "title": "В день экзамена",
+      "images": [
+        {
+          "src": "images/27-1.webp",
+          "w": 562,
+          "h": 1500,
+          "caption": "Идёт"
+        },
+        {
+          "src": "images/27-2.webp",
+          "w": 562,
+          "h": 1500,
+          "caption": "Ждёт"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 28,
+      "section": "Движение и детали",
+      "title": "С сумкой для планшета",
+      "images": [
+        {
+          "src": "images/28-1.webp",
+          "w": 562,
+          "h": 1500,
+          "caption": "Поворачивается"
+        },
+        {
+          "src": "images/28-2.webp",
+          "w": 562,
+          "h": 1500,
+          "caption": "Держит сумку"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 29,
+      "section": "Движение и детали",
+      "title": "В убежище",
+      "images": [
+        {
+          "src": "images/29-1.webp",
+          "w": 562,
+          "h": 1500,
+          "caption": "Стоит"
+        },
+        {
+          "src": "images/29-2.webp",
+          "w": 562,
+          "h": 1500,
+          "caption": "У кармана"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 30,
+      "section": "Движение и детали",
+      "title": "Смена положения",
+      "images": [
+        {
+          "src": "images/30-1.webp",
+          "w": 562,
+          "h": 1500,
+          "caption": "Сидит"
+        },
+        {
+          "src": "images/30-2.webp",
+          "w": 562,
+          "h": 1500,
+          "caption": "Приседает"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 31,
+      "section": "Движение и детали",
+      "title": "Жесты рук",
+      "images": [
+        {
+          "src": "images/31-1.webp",
+          "w": 1500,
+          "h": 500,
+          "caption": "Жесты рук"
+        }
+      ],
+      "show_captions": false,
+      "note": "Расслабленная кисть, хват ремешка и прикосновение к кулону."
+    },
+    {
+      "number": 32,
+      "section": "Движение и детали",
+      "title": "Обувь и сумки",
+      "images": [
+        {
+          "src": "images/32-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "Обувь и сумки"
+        }
+      ],
+      "show_captions": false,
+      "note": "Лаковые туфли, светлые кроссовки, сумка для планшета и рюкзак."
+    },
+    {
+      "number": 33,
+      "section": "Движение и детали",
+      "title": "Кулон с божьей коровкой",
+      "images": [
+        {
+          "src": "images/33-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "Кулон с божьей коровкой"
+        }
+      ],
+      "show_captions": false,
+      "note": "Сначала на серебряной цепочке. После её разрыва Эмма продевает в ушко чёрный шнурок."
+    },
+    {
+      "number": 34,
+      "section": "Движение и детали",
+      "title": "Украшения",
+      "images": [
+        {
+          "src": "images/34-1.webp",
+          "w": 1500,
+          "h": 750,
+          "caption": "Украшения"
+        }
+      ],
+      "show_captions": false,
+      "note": "Серьги, бусы с прозрачными сердечками и кольцо на безымянный палец левой руки."
+    },
+    {
+      "number": 35,
+      "section": "Гардероб",
+      "title": "Ткани и крой",
+      "images": [
+        {
+          "src": "images/35-1.webp",
+          "w": 1500,
+          "h": 693,
+          "caption": "Ткани и крой"
+        }
+      ],
+      "show_captions": false,
+      "note": "Кружево на форме, карман худи и многослойный ворот."
+    },
+    {
+      "number": 36,
+      "section": "Движение и детали",
+      "title": "Коробка с формой",
+      "images": [
+        {
+          "src": "images/36-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "Коробка с формой"
+        }
+      ],
+      "show_captions": false,
+      "note": "Коробка проецирует сине-золотой шеврон. В этой костюмной пробе капитанское звание обозначено тремя звёздами."
+    },
+    {
+      "number": 37,
+      "section": "Сцены",
+      "title": "Перед экзаменом",
+      "images": [
+        {
+          "src": "images/37-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "Убирает кулон с цепочкой в карман юбки."
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 38,
+      "section": "Сцены",
+      "title": "Аптечка",
+      "images": [
+        {
+          "src": "images/38-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "Достаёт аптечку из джинсового рюкзака."
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 39,
+      "section": "Сцены",
+      "title": "Оборванная цепочка",
+      "images": [
+        {
+          "src": "images/39-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "Под лампой у койки продевает в ушко кулона чёрный шнурок."
+        }
+      ],
+      "show_captions": true
+    }
+  ],
+  "novel": [
+    {
+      "text": "Эмма — выпускница около пятнадцати лет, выше Таис. Светло-голубые глаза, тонкие брови, длинные светло-коричневые ресницы, едва заметные веснушки и густые золотисто-рыжие волосы мягкими волнами до поясницы. Она тщательно подбирает одежду. Для этих портретов взят образ до побега: белая трикотажная кофта с кружевным воротником и рукавами; кулон — маленькая божья коровка на серебряной цепочке.",
+      "pages": [
+        31,
+        34,
+        35,
+        36,
+        38,
+        40,
+        59,
+        119,
+        171,
+        191
+      ]
+    }
+  ]
+}

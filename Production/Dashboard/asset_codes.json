@@ -5513,7 +5513,7 @@
     },
     {
       "code": "katya001",
-      "object": "katya",
+      "object": "base-girls",
       "caption": "A · узкое лицо",
       "sha256": "fa23d435e5f580a4b711844755d0f3a14ababf9a45ee3f65da1445b1219c1cc2",
       "source_commit": "e6462a794c3c3e33a65efd90fd09ae3a8c2fde4d",
@@ -5522,7 +5522,7 @@
         "docs/World/characters/katya/images/katya001.png"
       ],
       "galleries": [
-        "World/characters/katya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -5532,7 +5532,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "katya"
+      ]
     },
     {
       "code": "katya002",
@@ -5613,7 +5616,7 @@
     },
     {
       "code": "katya005",
-      "object": "katya",
+      "object": "base-girls",
       "caption": "E · широкое лицо",
       "sha256": "9ce8e435593cbec1e02dc2f059b9e4ac3b2c5d8e441ce2faf0e7429f5060bbcb",
       "source_commit": "e6462a794c3c3e33a65efd90fd09ae3a8c2fde4d",
@@ -5622,7 +5625,7 @@
         "docs/World/characters/katya/images/katya005.png"
       ],
       "galleries": [
-        "World/characters/katya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -5632,11 +5635,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "katya"
+      ]
     },
     {
       "code": "katya006",
-      "object": "katya",
+      "object": "base-girls",
       "caption": "F · треугольное лицо",
       "sha256": "c401dd80376182307a07a753106a3e1030a2c1652e6c1b8bfaf73c98c89bcf96",
       "source_commit": "e6462a794c3c3e33a65efd90fd09ae3a8c2fde4d",
@@ -5645,7 +5651,7 @@
         "docs/World/characters/katya/images/katya006.png"
       ],
       "galleries": [
-        "World/characters/katya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -5655,7 +5661,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "katya"
+      ]
     },
     {
       "code": "fedor024",
@@ -5753,7 +5762,7 @@
     },
     {
       "code": "ilya001",
-      "object": "ilya",
+      "object": "base-girls",
       "caption": "A · узкий овал",
       "sha256": "91661a2df376f9c16a02d41f5f55eadfe7e91c9cb2978116cec43d5fa459b55c",
       "source_commit": "47ee7739f9d8a404458adf812fbe83b90da59edf",
@@ -5762,7 +5771,7 @@
         "docs/World/characters/ilya/images/ilya001.png"
       ],
       "galleries": [
-        "World/characters/ilya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -5772,11 +5781,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "ilya"
+      ]
     },
     {
       "code": "ilya002",
-      "object": "ilya",
+      "object": "base-girls",
       "caption": "B · широкие скулы",
       "sha256": "420e30a413fbf532307c61a9fd3e5017f2eb8d5a5fa9445bb9f0d7b5665a3ff0",
       "source_commit": "47ee7739f9d8a404458adf812fbe83b90da59edf",
@@ -5785,7 +5797,7 @@
         "docs/World/characters/ilya/images/ilya002.png"
       ],
       "galleries": [
-        "World/characters/ilya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -5795,7 +5807,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "ilya"
+      ]
     },
     {
       "code": "ilya003",
@@ -5863,7 +5878,7 @@
     },
     {
       "code": "ilya005",
-      "object": "ilya",
+      "object": "base-girls",
       "caption": "E · веснушки",
       "sha256": "610f87ff9882534de4ad5f9a402a3408c087d7ccd661fb55f667bc2c2e2076f4",
       "source_commit": "47ee7739f9d8a404458adf812fbe83b90da59edf",
@@ -5872,7 +5887,7 @@
         "docs/World/characters/ilya/images/ilya005.png"
       ],
       "galleries": [
-        "World/characters/ilya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -5882,11 +5897,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "ilya"
+      ]
     },
     {
       "code": "ilya006",
-      "object": "ilya",
+      "object": "base-girls",
       "caption": "F · выраженный профиль",
       "sha256": "0709d7dc7a826a400b25967056e52e709e77e905bc50f3dc8af19d9b30f86184",
       "source_commit": "47ee7739f9d8a404458adf812fbe83b90da59edf",
@@ -5895,7 +5913,7 @@
         "docs/World/characters/ilya/images/ilya006.png"
       ],
       "galleries": [
-        "World/characters/ilya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -5905,11 +5923,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "ilya"
+      ]
     },
     {
       "code": "sonya001",
-      "object": "sonya",
+      "object": "base-girls",
       "caption": "A · мягкое круглое лицо",
       "sha256": "911575946b7c217e2f82fbf2a2a095a2525ce38f6545279510346be8b220f6a7",
       "source_commit": "3c066513aeff9bc75d29ff6a8f238071448f05db",
@@ -5918,7 +5939,7 @@
         "docs/World/characters/sonya/images/sonya001.png"
       ],
       "galleries": [
-        "World/characters/sonya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -5928,7 +5949,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "sonya"
+      ]
     },
     {
       "code": "sonya002",
@@ -5955,7 +5979,7 @@
     },
     {
       "code": "sonya003",
-      "object": "sonya",
+      "object": "base-girls",
       "caption": "C · широкие скулы",
       "sha256": "5201c3869bce7521baa48a62991e0c3ec832769576436791862f9133fe8cceb3",
       "source_commit": "3c066513aeff9bc75d29ff6a8f238071448f05db",
@@ -5964,7 +5988,7 @@
         "docs/World/characters/sonya/images/sonya003.png"
       ],
       "galleries": [
-        "World/characters/sonya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -5974,7 +5998,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "sonya"
+      ]
     },
     {
       "code": "sonya004",
@@ -6005,7 +6032,7 @@
     },
     {
       "code": "sonya005",
-      "object": "sonya",
+      "object": "base-girls",
       "caption": "E · длинный овал и веснушки",
       "sha256": "9066a083e3d07b09501a2ecec73f3740175a142c6f0f75f11bad4bb4f2b3024e",
       "source_commit": "3c066513aeff9bc75d29ff6a8f238071448f05db",
@@ -6014,7 +6041,7 @@
         "docs/World/characters/sonya/images/sonya005.png"
       ],
       "galleries": [
-        "World/characters/sonya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6024,11 +6051,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "sonya"
+      ]
     },
     {
       "code": "sonya006",
-      "object": "sonya",
+      "object": "base-girls",
       "caption": "F · угловатый типаж",
       "sha256": "98a921ddf751cf3bb4e4e34bab0d68bbb3a05d97a824585821a98e8a3d46eefd",
       "source_commit": "3c066513aeff9bc75d29ff6a8f238071448f05db",
@@ -6037,7 +6067,7 @@
         "docs/World/characters/sonya/images/sonya006.png"
       ],
       "galleries": [
-        "World/characters/sonya"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6047,7 +6077,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "sonya"
+      ]
     },
     {
       "code": "egor001",
@@ -6294,7 +6327,7 @@
     },
     {
       "code": "zhanna004",
-      "object": "zhanna",
+      "object": "base-girls",
       "caption": "D · короткие кудри",
       "sha256": "7a6eb187ee0cdb0ad718e46f7e4ded09b834e352ed74436055d779251e6371b8",
       "source_commit": "2660564ea3369e22d43c2125aefe639215833c45",
@@ -6303,7 +6336,7 @@
         "docs/World/characters/zhanna/images/zhanna004.png"
       ],
       "galleries": [
-        "World/characters/zhanna"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6313,11 +6346,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "zhanna"
+      ]
     },
     {
       "code": "zhanna005",
-      "object": "zhanna",
+      "object": "base-girls",
       "caption": "E · сердцевидное лицо",
       "sha256": "14c7343f785e7045710dbc8684f3f2296d4ab0b0320c59911f40417dbad506cf",
       "source_commit": "2660564ea3369e22d43c2125aefe639215833c45",
@@ -6326,7 +6362,7 @@
         "docs/World/characters/zhanna/images/zhanna005.png"
       ],
       "galleries": [
-        "World/characters/zhanna"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6336,7 +6372,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "zhanna"
+      ]
     },
     {
       "code": "zhanna006",
@@ -6363,7 +6402,7 @@
     },
     {
       "code": "rita001",
-      "object": "rita",
+      "object": "base-girls",
       "caption": "A · удлинённый овал",
       "sha256": "6bd2433c11fcf7879475f54689c705db5f32e11ee5e73074671f5fe958380a72",
       "source_commit": "954fc0e6aa0ef107c9f6d838cb81458f738e1c6e",
@@ -6372,7 +6411,7 @@
         "docs/World/characters/rita/images/rita001.png"
       ],
       "galleries": [
-        "World/characters/rita"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6382,11 +6421,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "rita"
+      ]
     },
     {
       "code": "rita002",
-      "object": "rita",
+      "object": "base-girls",
       "caption": "B · тёплый оливковый типаж",
       "sha256": "c7a4ea0d331f96b07eb2d8ce5eb2f6328bcce94821fa9c69fbe26856237d29ee",
       "source_commit": "954fc0e6aa0ef107c9f6d838cb81458f738e1c6e",
@@ -6395,7 +6437,7 @@
         "docs/World/characters/rita/images/rita002.png"
       ],
       "galleries": [
-        "World/characters/rita"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6405,7 +6447,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "rita"
+      ]
     },
     {
       "code": "rita003",
@@ -6432,7 +6477,7 @@
     },
     {
       "code": "rita004",
-      "object": "rita",
+      "object": "base-girls",
       "caption": "D · прямое каре",
       "sha256": "f1190d87d4649826edb45d0acc4c7f926b6c98df22bdb9fe1234e9753dfff7a1",
       "source_commit": "954fc0e6aa0ef107c9f6d838cb81458f738e1c6e",
@@ -6441,7 +6486,7 @@
         "docs/World/characters/rita/images/rita004.png"
       ],
       "galleries": [
-        "World/characters/rita"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6451,11 +6496,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "rita"
+      ]
     },
     {
       "code": "rita005",
-      "object": "rita",
+      "object": "base-girls",
       "caption": "E · веснушки и выраженный нос",
       "sha256": "58f25a09a16aea3d864c1abfb8d90c24e3fb46b62b774abc0761242019e5b43b",
       "source_commit": "954fc0e6aa0ef107c9f6d838cb81458f738e1c6e",
@@ -6464,7 +6512,7 @@
         "docs/World/characters/rita/images/rita005.png"
       ],
       "galleries": [
-        "World/characters/rita"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6474,11 +6522,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "rita"
+      ]
     },
     {
       "code": "rita006",
-      "object": "rita",
+      "object": "base-girls",
       "caption": "F · тёмные волны и высокие скулы",
       "sha256": "2b005cfaf6f3fdaeecf2607bf889d2526d9ec40b34417756a49ecde544623793",
       "source_commit": "954fc0e6aa0ef107c9f6d838cb81458f738e1c6e",
@@ -6487,7 +6538,7 @@
         "docs/World/characters/rita/images/rita006.png"
       ],
       "galleries": [
-        "World/characters/rita"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6497,7 +6548,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "rita"
+      ]
     },
     {
       "code": "krendel001",
@@ -6582,7 +6636,7 @@
     },
     {
       "code": "krendel004",
-      "object": "krendel",
+      "object": "base-girls",
       "caption": "Выраженные надбровные дуги",
       "sha256": "bf5ba85d96e2b3b50a528f8ea306cd389c16a59dbf5462b811415fa600b5fbc5",
       "source_commit": "185afbdee6b6d9aff0b255e7f532e550e54d31a5",
@@ -6591,7 +6645,7 @@
         "docs/World/characters/krendel/images/krendel004.png"
       ],
       "galleries": [
-        "World/characters/krendel"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -6601,7 +6655,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "krendel"
+      ]
     },
     {
       "code": "krendel005",
@@ -7089,7 +7146,7 @@
     },
     {
       "code": "masha007",
-      "object": "masha",
+      "object": "base-girls",
       "caption": "От 006 · тёплый кастинговый вариант",
       "sha256": "88149119738bfccc82a70980b7028ecb543c79bd79f0b1e16875eb455f22848c",
       "source_commit": "500252911ef67cda762b3f01d6fbd7ee37a303dc",
@@ -7098,7 +7155,7 @@
         "docs/World/characters/masha/images/masha007.png"
       ],
       "galleries": [
-        "World/characters/masha"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -7108,7 +7165,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "masha"
+      ]
     },
     {
       "code": "tais045",
@@ -7309,7 +7369,7 @@
     },
     {
       "code": "vovik002",
-      "object": "vovik",
+      "object": "base-girls",
       "caption": "Широкие скулы · тёмный",
       "sha256": "31b4bf79e9a4df3d24091367b83f90e5eeecdd92f53a6b701de94e7d08b05fdf",
       "source_commit": "ecafed5c3d3110a6fd45a0a7fb60c0dc6a32b74a",
@@ -7318,7 +7378,7 @@
         "docs/World/characters/vovik/images/vovik002.png"
       ],
       "galleries": [
-        "World/characters/vovik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -7329,11 +7389,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "vovik"
+      ]
     },
     {
       "code": "vovik003",
-      "object": "vovik",
+      "object": "base-girls",
       "caption": "Прямые волосы · миндалевидные глаза",
       "sha256": "3d692f6354a53092e84c2958f1f5b0561c64cb288d4222a3fff81bac38a2769e",
       "source_commit": "ecafed5c3d3110a6fd45a0a7fb60c0dc6a32b74a",
@@ -7342,7 +7405,7 @@
         "docs/World/characters/vovik/images/vovik003.png"
       ],
       "galleries": [
-        "World/characters/vovik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -7353,11 +7416,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "vovik"
+      ]
     },
     {
       "code": "vovik004",
-      "object": "vovik",
+      "object": "base-girls",
       "caption": "Короткие кудри · тёплый тон",
       "sha256": "ef33a53f6d5e79c1d65b48973ec8729ed1be5c3a45870790776dcab0ae9afe79",
       "source_commit": "ecafed5c3d3110a6fd45a0a7fb60c0dc6a32b74a",
@@ -7366,7 +7432,7 @@
         "docs/World/characters/vovik/images/vovik004.png"
       ],
       "galleries": [
-        "World/characters/vovik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -7377,11 +7443,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "vovik"
+      ]
     },
     {
       "code": "vovik005",
-      "object": "vovik",
+      "object": "base-girls",
       "caption": "Светлый · редкие веснушки",
       "sha256": "83d3a3c732b0ddbdf905a43f3310783b92719ac3f93f9fa90ae123976fb1fccd",
       "source_commit": "ecafed5c3d3110a6fd45a0a7fb60c0dc6a32b74a",
@@ -7390,7 +7459,7 @@
         "docs/World/characters/vovik/images/vovik005.png"
       ],
       "galleries": [
-        "World/characters/vovik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -7401,11 +7470,14 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "vovik"
+      ]
     },
     {
       "code": "vovik006",
-      "object": "vovik",
+      "object": "base-girls",
       "caption": "Тёмные волны · мягкий квадрат",
       "sha256": "954574e9627931531e9fb18dc311f6d1894d44fbae69c6dd683e9f93814a64d5",
       "source_commit": "ecafed5c3d3110a6fd45a0a7fb60c0dc6a32b74a",
@@ -7414,7 +7486,7 @@
         "docs/World/characters/vovik/images/vovik006.png"
       ],
       "galleries": [
-        "World/characters/vovik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -7425,7 +7497,10 @@
         "support"
       ],
       "series": "current",
-      "visibility": "active"
+      "visibility": "active",
+      "previous_objects": [
+        "vovik"
+      ]
     },
     {
       "code": "moag045",
@@ -9434,7 +9509,7 @@
     },
     {
       "code": "tais059",
-      "object": "tais",
+      "object": "base-girls",
       "caption": "Б · Тревожное ожидание",
       "source_file": "docs/World/characters/tais/images/tais059.webp",
       "source_commit": "616158e8f3db6e09932c179d7b3db1ba573bb2d0",
@@ -9443,7 +9518,7 @@
         "docs/World/characters/tais/images/tais059.webp"
       ],
       "galleries": [
-        "World/characters/tais"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -9458,7 +9533,10 @@
       "series": "tais-b",
       "visibility": "active",
       "derived_from": "tais053",
-      "producer_review_note": "Публикация по выбору пользователя 05.11.2026."
+      "producer_review_note": "Публикация по выбору пользователя 05.11.2026.",
+      "previous_objects": [
+        "tais"
+      ]
     },
     {
       "code": "tais060",
@@ -9754,7 +9832,7 @@
     },
     {
       "code": "masha008",
-      "object": "masha",
+      "object": "base-girls",
       "caption": "Готовим вместе",
       "source_file": "docs/World/characters/masha/images/masha008.webp",
       "source_commit": "2271a05229c2acb0d76d2c78890624ab23331028",
@@ -9763,7 +9841,7 @@
         "docs/World/characters/masha/images/masha008.webp"
       ],
       "galleries": [
-        "World/characters/masha",
+        "World/characters/base-girls",
         "World/characters/romik",
         "World/characters/kristinka"
       ],
@@ -9784,11 +9862,14 @@
         "masha007",
         "romik002",
         "kristinka004"
+      ],
+      "previous_objects": [
+        "masha"
       ]
     },
     {
       "code": "romik001",
-      "object": "romik",
+      "object": "base-girls",
       "caption": "Светлые волосы",
       "source_file": "docs/World/characters/romik/images/romik001.webp",
       "source_commit": "2271a05229c2acb0d76d2c78890624ab23331028",
@@ -9797,7 +9878,7 @@
         "docs/World/characters/romik/images/romik001.webp"
       ],
       "galleries": [
-        "World/characters/romik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -9808,7 +9889,10 @@
       ],
       "series": "current",
       "visibility": "active",
-      "derived_from": null
+      "derived_from": null,
+      "previous_objects": [
+        "romik"
+      ]
     },
     {
       "code": "romik002",
@@ -9836,7 +9920,7 @@
     },
     {
       "code": "romik003",
-      "object": "romik",
+      "object": "base-girls",
       "caption": "Волнистые волосы",
       "source_file": "docs/World/characters/romik/images/romik003.webp",
       "source_commit": "2271a05229c2acb0d76d2c78890624ab23331028",
@@ -9845,7 +9929,7 @@
         "docs/World/characters/romik/images/romik003.webp"
       ],
       "galleries": [
-        "World/characters/romik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -9856,11 +9940,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "derived_from": null
+      "derived_from": null,
+      "previous_objects": [
+        "romik"
+      ]
     },
     {
       "code": "romik004",
-      "object": "romik",
+      "object": "base-girls",
       "caption": "Угловатое лицо",
       "source_file": "docs/World/characters/romik/images/romik004.webp",
       "source_commit": "2271a05229c2acb0d76d2c78890624ab23331028",
@@ -9869,7 +9956,7 @@
         "docs/World/characters/romik/images/romik004.webp"
       ],
       "galleries": [
-        "World/characters/romik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -9880,11 +9967,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "derived_from": null
+      "derived_from": null,
+      "previous_objects": [
+        "romik"
+      ]
     },
     {
       "code": "romik005",
-      "object": "romik",
+      "object": "base-girls",
       "caption": "Широкие скулы",
       "source_file": "docs/World/characters/romik/images/romik005.webp",
       "source_commit": "2271a05229c2acb0d76d2c78890624ab23331028",
@@ -9893,7 +9983,7 @@
         "docs/World/characters/romik/images/romik005.webp"
       ],
       "galleries": [
-        "World/characters/romik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -9904,11 +9994,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "derived_from": null
+      "derived_from": null,
+      "previous_objects": [
+        "romik"
+      ]
     },
     {
       "code": "romik006",
-      "object": "romik",
+      "object": "base-girls",
       "caption": "Светлая чёлка",
       "source_file": "docs/World/characters/romik/images/romik006.webp",
       "source_commit": "2271a05229c2acb0d76d2c78890624ab23331028",
@@ -9917,7 +10010,7 @@
         "docs/World/characters/romik/images/romik006.webp"
       ],
       "galleries": [
-        "World/characters/romik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -9928,7 +10021,10 @@
       ],
       "series": "current",
       "visibility": "active",
-      "derived_from": null
+      "derived_from": null,
+      "previous_objects": [
+        "romik"
+      ]
     },
     {
       "code": "kristinka001",
@@ -10472,7 +10568,7 @@
     },
     {
       "code": "rita007",
-      "object": "rita",
+      "object": "base-girls",
       "caption": "Забота о Рите",
       "source_file": "docs/World/characters/rita/images/rita007.webp",
       "source_commit": "81fa6bd3226df33d3b2c58a58327536460c4a8ed",
@@ -10481,7 +10577,9 @@
         "docs/World/characters/rita/images/rita007.webp"
       ],
       "galleries": [
-        "World/characters/rita"
+        "World/characters/base-girls",
+        "World/characters/dina",
+        "World/characters/inna"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -10500,6 +10598,9 @@
         "dina005",
         "inna001",
         "rita001"
+      ],
+      "previous_objects": [
+        "rita"
       ]
     },
     {
@@ -10910,7 +11011,7 @@
       ],
       "galleries": [
         "World/characters/ira",
-        "World/characters/zhanna"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -10921,9 +11022,12 @@
       "series": "current",
       "visibility": "active",
       "additional_objects": [
-        "zhanna"
+        "base-girls"
       ],
-      "producer_review_note": "Новая генерация с зональной фактурой лиц; публикация разрешена 09.11.2026. Типажи в общей сцене требуют отдельной проверки сходства."
+      "producer_review_note": "Новая генерация с зональной фактурой лиц; публикация разрешена 09.11.2026. Типажи в общей сцене требуют отдельной проверки сходства.",
+      "previous_objects": [
+        "zhanna"
+      ]
     },
     {
       "code": "senka007",
@@ -10937,9 +11041,9 @@
       ],
       "galleries": [
         "World/characters/senka",
-        "World/characters/rita",
         "World/characters/dina",
-        "World/characters/inna"
+        "World/characters/inna",
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -10950,11 +11054,14 @@
       "series": "current",
       "visibility": "active",
       "additional_objects": [
-        "rita",
         "dina",
-        "inna"
+        "inna",
+        "base-girls"
       ],
-      "producer_review_note": "Новая генерация с зональной фактурой лиц; публикация разрешена 09.11.2026. Типажи в общей сцене требуют отдельной проверки сходства."
+      "producer_review_note": "Новая генерация с зональной фактурой лиц; публикация разрешена 09.11.2026. Типажи в общей сцене требуют отдельной проверки сходства.",
+      "previous_objects": [
+        "rita"
+      ]
     },
     {
       "code": "fedor033",
@@ -12741,7 +12848,7 @@
     },
     {
       "code": "emma023",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Компактное сердце · яркая медь",
       "source_file": "docs/World/characters/emma/images/emma023.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -12750,7 +12857,7 @@
         "docs/World/characters/emma/images/emma023.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -12763,11 +12870,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma024",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Мягкий овал · ясный взгляд",
       "source_file": "docs/World/characters/emma/images/emma024.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -12776,7 +12886,7 @@
         "docs/World/characters/emma/images/emma024.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -12789,11 +12899,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma025",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Высокие скулы · короткий подбородок",
       "source_file": "docs/World/characters/emma/images/emma025.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -12802,7 +12915,7 @@
         "docs/World/characters/emma/images/emma025.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -12815,11 +12928,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma026",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Светлый взгляд · тонкие черты",
       "source_file": "docs/World/characters/emma/images/emma026.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -12828,7 +12944,7 @@
         "docs/World/characters/emma/images/emma026.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -12841,7 +12957,10 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma027",
@@ -12897,7 +13016,7 @@
     },
     {
       "code": "emma029",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Сердцевидный типаж · сдержанность",
       "source_file": "docs/World/characters/emma/images/emma029.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -12906,7 +13025,7 @@
         "docs/World/characters/emma/images/emma029.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -12919,11 +13038,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma030",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Прямой и жёсткий типаж",
       "source_file": "docs/World/characters/emma/images/emma030.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -12932,7 +13054,7 @@
         "docs/World/characters/emma/images/emma030.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -12945,11 +13067,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma031",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Холодная требовательность",
       "source_file": "docs/World/characters/emma/images/emma031.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -12958,7 +13083,7 @@
         "docs/World/characters/emma/images/emma031.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -12971,11 +13096,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma032",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Упрямый скепсис",
       "source_file": "docs/World/characters/emma/images/emma032.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -12984,7 +13112,7 @@
         "docs/World/characters/emma/images/emma032.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -12997,7 +13125,10 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma033",
@@ -13027,7 +13158,7 @@
     },
     {
       "code": "emma034",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Высокие скулы",
       "source_file": "docs/World/characters/emma/images/emma034.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -13036,7 +13167,7 @@
         "docs/World/characters/emma/images/emma034.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -13049,11 +13180,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma035",
-      "object": "emma",
+      "object": "base-girls",
       "caption": "Сердцевидное лицо",
       "source_file": "docs/World/characters/emma/images/emma035.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -13062,7 +13196,7 @@
         "docs/World/characters/emma/images/emma035.png"
       ],
       "galleries": [
-        "World/characters/emma"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -13075,7 +13209,10 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "emma"
+      ]
     },
     {
       "code": "emma036",
@@ -13105,7 +13242,7 @@
     },
     {
       "code": "kolka029",
-      "object": "kolka",
+      "object": "base-girls",
       "caption": "Мягкая асимметрия · почти шестнадцать",
       "source_file": "docs/World/characters/kolka/images/kolka029.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -13114,7 +13251,7 @@
         "docs/World/characters/kolka/images/kolka029.png"
       ],
       "galleries": [
-        "World/characters/kolka"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -13127,11 +13264,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "kolka"
+      ]
     },
     {
       "code": "kolka030",
-      "object": "kolka",
+      "object": "base-girls",
       "caption": "Тонкие скулы · почти шестнадцать",
       "source_file": "docs/World/characters/kolka/images/kolka030.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -13140,7 +13280,7 @@
         "docs/World/characters/kolka/images/kolka030.png"
       ],
       "galleries": [
-        "World/characters/kolka"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -13153,11 +13293,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "kolka"
+      ]
     },
     {
       "code": "kolka031",
-      "object": "kolka",
+      "object": "base-girls",
       "caption": "Вытянутый овал · почти шестнадцать",
       "source_file": "docs/World/characters/kolka/images/kolka031.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -13166,7 +13309,7 @@
         "docs/World/characters/kolka/images/kolka031.png"
       ],
       "galleries": [
-        "World/characters/kolka"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -13179,11 +13322,14 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "kolka"
+      ]
     },
     {
       "code": "kolka032",
-      "object": "kolka",
+      "object": "base-girls",
       "caption": "Удлинённое лицо · почти шестнадцать",
       "source_file": "docs/World/characters/kolka/images/kolka032.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -13192,7 +13338,7 @@
         "docs/World/characters/kolka/images/kolka032.png"
       ],
       "galleries": [
-        "World/characters/kolka"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -13205,7 +13351,10 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "kolka"
+      ]
     },
     {
       "code": "kolka033",
@@ -13313,7 +13462,7 @@
     },
     {
       "code": "kolka037",
-      "object": "kolka",
+      "object": "base-girls",
       "caption": "Колючий · проба лица fedor023",
       "source_file": "docs/World/characters/kolka/images/kolka037.png",
       "source_commit": "5666627618c51b3017269062394eeb0b6289ea7c",
@@ -13322,7 +13471,7 @@
         "docs/World/characters/kolka/images/kolka037.png"
       ],
       "galleries": [
-        "World/characters/kolka"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -13335,7 +13484,10 @@
       ],
       "series": "current",
       "visibility": "active",
-      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json"
+      "generation_manifest": "Production/Dashboard/Face_Tone_Refinements_2026-11-15.json",
+      "previous_objects": [
+        "kolka"
+      ]
     },
     {
       "code": "emma037",
@@ -13401,7 +13553,7 @@
       ],
       "galleries": [
         "World/characters/romik",
-        "World/characters/vovik"
+        "World/characters/base-girls"
       ],
       "kind": "appearance",
       "status": "candidate",
@@ -13416,6 +13568,9 @@
       "visibility": "active",
       "generation_manifest": "Production/Dashboard/Producer_Followups_2026-11-16.json",
       "additional_objects": [
+        "base-girls"
+      ],
+      "previous_objects": [
         "vovik"
       ]
     },
