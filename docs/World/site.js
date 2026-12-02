@@ -224,20 +224,25 @@
   };
   const step = delta => {const list=frameAssets();const i=list.findIndex(a=>a.code===active.code);setActive(list[i<0?(delta>0?0:list.length-1):(i+delta+list.length)%list.length].code,true);};
   function refreshDialog(){const img=$('#dialog-image');loadPicture(img,active);$('#dialog-caption').textContent=`${active.code} · ${active.title}`;}
+  function reserveOrGallery(asset) {
+    return belongsTo(asset, 'base-girls') ? 'characters/base-girls/index.html' : asset.page;
+  }
   function fromHash() {
     let code;try{code=decodeURIComponent(location.hash.slice(1)).toLowerCase();}catch(_){code='';}
+    const target = document.getElementById(code);
+    if (target?.closest('.character-passport') || (code === 'casting' && target)) return;
     if(code==='comments'||code==='giscus-comments'){setActive(active?.code||objects[objectId].cover);return;}
     if(usesIdentity&&identityById.has(code)){
       const variant=identityById.get(code),cover=byCode[variant.cover_asset];
       if(Array.isArray(variant.active_asset_codes)&&!variant.active_asset_codes.length&&cover&&!belongsTo(cover,objectId)){
-        location.replace(url(cover.page+'#'+encodeURIComponent(cover.code)));return;
+        location.replace(url(reserveOrGallery(cover)+'#'+encodeURIComponent(cover.code)));return;
       }
       identitySelect.value=code;setActive(variant.cover_asset);return;
     }
     const moved=byCode[code];
     const replacement=byCode[moved?.replacedBy];
     if(moved?.archived&&replacement&&!replacement.archived){location.replace(url(replacement.page+'#'+encodeURIComponent(replacement.code)));return;}
-    if(moved&&!belongsTo(moved,objectId)&&moved.previousObjects?.includes(objectId)){location.replace(url(moved.page+'#'+encodeURIComponent(code)));return;}
+    if(moved&&!belongsTo(moved,objectId)&&moved.previousObjects?.includes(objectId)){location.replace(url(reserveOrGallery(moved)+'#'+encodeURIComponent(code)));return;}
     if(code&&code!=='gallery'&&!setActive(code)){announce((data.deletedCodes||[]).includes(code)?`Кадр ${code} удалён из галереи.`:'Такой код не найден у этого объекта.');const u=new URL(location.href);u.hash=objects[objectId].cover;history.replaceState(null,'',u);setActive(objects[objectId].cover);}
     if(!code){if(select)select.value=objects[objectId].default_series;setActive(objects[objectId].cover);} else if(code==='gallery'){if(select&&isShip)select.value='all';showSeries();}
   }
@@ -318,7 +323,7 @@
   if (!config?.enabled || !config.repoId || !config.categoryId || !main || document.getElementById('comments')) return;
 
   // /index.html and / name the same World page. Preserve gallery selection and query parameters.
-  if (location.pathname.endsWith('/index.html')) {
+  if (location.protocol !== 'file:' && location.pathname.endsWith('/index.html')) {
     const canonical = new URL(location.href);
     canonical.pathname = canonical.pathname.slice(0, -10);
     history.replaceState(history.state, '', canonical);

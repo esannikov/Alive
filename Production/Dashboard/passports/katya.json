@@ -1,0 +1,753 @@
+{
+  "name": "Катя",
+  "pdf": "Katya-Passport-EN.pdf",
+  "role": "Катя Тунс",
+  "age": "Около 15 лет",
+  "identity": "Тонкая шея, светлая кожа, прямые светлые волосы до шеи. В руках часто держит планшет.",
+  "sections": {
+    "Внешность": "appearance",
+    "Фигура": "figure",
+    "Волосы": "hair",
+    "Гардероб": "wardrobe",
+    "Мимика": "expression",
+    "Движение и детали": "movement",
+    "Сцены": "scenes"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "section": "Внешность",
+      "title": "Основной портрет",
+      "images": [
+        {
+          "src": "images/01-1.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Основной портрет"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 2,
+      "section": "Внешность",
+      "title": "Поворот головы",
+      "images": [
+        {
+          "src": "images/02-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/02-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Три четверти"
+        },
+        {
+          "src": "images/02-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Профиль"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 3,
+      "section": "Внешность",
+      "title": "Обратные ракурсы",
+      "images": [
+        {
+          "src": "images/03-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Три четверти с другой стороны"
+        },
+        {
+          "src": "images/03-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Противоположный профиль"
+        },
+        {
+          "src": "images/03-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 4,
+      "section": "Фигура",
+      "title": "Рост и пропорции",
+      "images": [
+        {
+          "src": "images/04-1.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/04-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Профиль"
+        },
+        {
+          "src": "images/04-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false,
+      "note": "Рабочий рост для сравнения фигур — 158 см.",
+      "scale": "images/scale-4.webp",
+      "scale_w": 1950,
+      "scale_h": 862
+    },
+    {
+      "number": 5,
+      "section": "Волосы",
+      "title": "Повседневные причёски",
+      "images": [
+        {
+          "src": "images/05-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Обычная укладка"
+        },
+        {
+          "src": "images/05-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "После расчёсывания"
+        },
+        {
+          "src": "images/05-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "После сна"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 6,
+      "section": "Волосы",
+      "title": "Волосы в разных состояниях",
+      "images": [
+        {
+          "src": "images/06-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Влажные волосы"
+        },
+        {
+          "src": "images/06-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "За ушами"
+        },
+        {
+          "src": "images/06-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Собранные волосы"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 7,
+      "section": "Гардероб",
+      "title": "Белая блузка и юбка в складку",
+      "images": [
+        {
+          "src": "images/07-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет в костюме"
+        },
+        {
+          "src": "images/07-2.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/07-3.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Сзади"
+        }
+      ],
+      "show_captions": false,
+      "note": "По кастинговому образу."
+    },
+    {
+      "number": 8,
+      "section": "Гардероб",
+      "title": "Белая блузка и юбка в складку на манекене",
+      "images": [
+        {
+          "src": "images/08-1.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/08-2.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Профиль"
+        },
+        {
+          "src": "images/08-3.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Три четверти"
+        },
+        {
+          "src": "images/08-4.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 9,
+      "section": "Гардероб",
+      "title": "Посадка повседневного костюма",
+      "images": [
+        {
+          "src": "images/09-1.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/09-2.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Профиль"
+        },
+        {
+          "src": "images/09-3.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Три четверти"
+        },
+        {
+          "src": "images/09-4.webp",
+          "w": 500,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 10,
+      "section": "Гардероб",
+      "title": "Швы и обработка края",
+      "images": [
+        {
+          "src": "images/10-1.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Горловина"
+        },
+        {
+          "src": "images/10-2.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Рукав"
+        },
+        {
+          "src": "images/10-3.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Соединение деталей"
+        },
+        {
+          "src": "images/10-4.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Подгибка"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 11,
+      "section": "Гардероб",
+      "title": "Фактура и драпировка",
+      "images": [
+        {
+          "src": "images/11-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Полотно без складок"
+        },
+        {
+          "src": "images/11-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Ткань в складках"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 12,
+      "section": "Гардероб",
+      "title": "Серый кардиган поверх блузки",
+      "images": [
+        {
+          "src": "images/12-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет в костюме"
+        },
+        {
+          "src": "images/12-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/12-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Сзади"
+        }
+      ],
+      "show_captions": false,
+      "note": "Костюмная проба."
+    },
+    {
+      "number": 13,
+      "section": "Гардероб",
+      "title": "Серый кардиган поверх блузки на манекене",
+      "images": [
+        {
+          "src": "images/13-1.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/13-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Сзади"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 14,
+      "section": "Гардероб",
+      "title": "Футболка и прямые брюки",
+      "images": [
+        {
+          "src": "images/14-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет в костюме"
+        },
+        {
+          "src": "images/14-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/14-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Сзади"
+        }
+      ],
+      "show_captions": false,
+      "note": "Костюмная проба."
+    },
+    {
+      "number": 15,
+      "section": "Гардероб",
+      "title": "Футболка и прямые брюки на манекене",
+      "images": [
+        {
+          "src": "images/15-1.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/15-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Сзади"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 16,
+      "section": "Гардероб",
+      "title": "Светло-серый лонгслив",
+      "images": [
+        {
+          "src": "images/16-1.webp",
+          "w": 1000,
+          "h": 1500,
+          "caption": "Портрет в костюме"
+        },
+        {
+          "src": "images/16-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/16-3.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Сзади"
+        }
+      ],
+      "show_captions": false,
+      "note": "Костюмная проба."
+    },
+    {
+      "number": 17,
+      "section": "Гардероб",
+      "title": "Светло-серый лонгслив на манекене",
+      "images": [
+        {
+          "src": "images/17-1.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Спереди"
+        },
+        {
+          "src": "images/17-2.webp",
+          "w": 750,
+          "h": 1500,
+          "caption": "Сзади"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 18,
+      "section": "Мимика",
+      "title": "Внимание",
+      "images": [
+        {
+          "src": "images/18-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Покой"
+        },
+        {
+          "src": "images/18-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Сосредоточенность"
+        },
+        {
+          "src": "images/18-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Любопытство"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 19,
+      "section": "Мимика",
+      "title": "От сомнения к смеху",
+      "images": [
+        {
+          "src": "images/19-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Сомнение"
+        },
+        {
+          "src": "images/19-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Сдержанная улыбка"
+        },
+        {
+          "src": "images/19-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Смех"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 20,
+      "section": "Мимика",
+      "title": "В трудную минуту",
+      "images": [
+        {
+          "src": "images/20-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Раздражение"
+        },
+        {
+          "src": "images/20-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Гнев"
+        },
+        {
+          "src": "images/20-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Удивление"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 21,
+      "section": "Мимика",
+      "title": "Напряжение и облегчение",
+      "images": [
+        {
+          "src": "images/21-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Дискомфорт"
+        },
+        {
+          "src": "images/21-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Тихая грусть"
+        },
+        {
+          "src": "images/21-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Облегчение"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 22,
+      "section": "Движение и детали",
+      "title": "Повседневные движения",
+      "images": [
+        {
+          "src": "images/22-1.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Стоит"
+        },
+        {
+          "src": "images/22-2.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Сидит"
+        },
+        {
+          "src": "images/22-3.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Идёт"
+        },
+        {
+          "src": "images/22-4.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Тянется"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 23,
+      "section": "Движение и детали",
+      "title": "Движение с усилием",
+      "images": [
+        {
+          "src": "images/23-1.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Делает шаг"
+        },
+        {
+          "src": "images/23-2.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Опускается"
+        },
+        {
+          "src": "images/23-3.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Разворачивается"
+        },
+        {
+          "src": "images/23-4.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Толкает"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 24,
+      "section": "Движение и детали",
+      "title": "Кисти рук",
+      "images": [
+        {
+          "src": "images/24-1.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Тыльная сторона"
+        },
+        {
+          "src": "images/24-2.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Ладонь"
+        },
+        {
+          "src": "images/24-3.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Вид сбоку"
+        },
+        {
+          "src": "images/24-4.webp",
+          "w": 1024,
+          "h": 768,
+          "caption": "Захват"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 25,
+      "section": "Движение и детали",
+      "title": "Обувь",
+      "images": [
+        {
+          "src": "images/25-1.webp",
+          "w": 512,
+          "h": 354,
+          "caption": "Профиль"
+        },
+        {
+          "src": "images/25-2.webp",
+          "w": 512,
+          "h": 354,
+          "caption": "Три четверти"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 26,
+      "section": "Движение и детали",
+      "title": "Планшет",
+      "images": [
+        {
+          "src": "images/26-1.webp",
+          "w": 1018,
+          "h": 655,
+          "caption": "Лицевая сторона"
+        },
+        {
+          "src": "images/26-2.webp",
+          "w": 1018,
+          "h": 655,
+          "caption": "Обратная сторона"
+        },
+        {
+          "src": "images/26-3.webp",
+          "w": 1018,
+          "h": 871,
+          "caption": "В сцене"
+        },
+        {
+          "src": "images/26-4.webp",
+          "w": 1018,
+          "h": 871,
+          "caption": "В руках"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 27,
+      "section": "Сцены",
+      "title": "С планшетом у гермодвери",
+      "images": [
+        {
+          "src": "images/27-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "С планшетом у гермодвери"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 28,
+      "section": "Сцены",
+      "title": "Индикатор лифта",
+      "images": [
+        {
+          "src": "images/28-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "Индикатор лифта"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 29,
+      "section": "Сцены",
+      "title": "У спального места",
+      "images": [
+        {
+          "src": "images/29-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "У спального места"
+        }
+      ],
+      "show_captions": false
+    }
+  ],
+  "novel": [
+    {
+      "text": "Катя Тунс — выпускница вместе с Эммой и Ильёй. На с. 33 описана худенькой, с прямыми очень светлыми волосами до шеи, без укладки; грустное лицо и неуверенный взгляд переданы через восприятие Эммы. На с. 40 уточнены бледная кожа и тонкая белая шея. В сцене перед экзаменом она одета в простую белую рубашку и плиссированную юбку, держит планшет.",
+      "pages": [
+        33,
+        40
+      ]
+    }
+  ]
+}
