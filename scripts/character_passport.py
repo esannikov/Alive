@@ -10,6 +10,14 @@ def photo(src, caption, width, height, *, primary=False):
             f'<img src="{path}" alt="{label}" width="{width}" height="{height}" {loading}></a>')
 
 
+def tile(image, title, show_caption):
+    caption = image["caption"]
+    label = f"{title} — {caption}"
+    link = photo(image["src"], label, image["w"], image["h"])
+    legend = f'<figcaption>{escape(caption)}</figcaption>' if show_caption else ''
+    return f'<figure>{link}{legend}</figure>'
+
+
 def navigation(book):
     links = [('portrait', 'Основной портрет'), *((key, title) for title, key in book['sections'].items()),
              ('casting', 'Кастинг и варианты')]
@@ -35,7 +43,7 @@ def render(book, novel_url):
             if p.get('scale'):
                 figures = ('<div class="passport-scale">' + photo(p['scale'],p['title'],1900,862)
                            + '<div class="scale-views">' + ''.join(
-                               f'<a data-photo href="passport/{escape(i["src"])}" aria-label="{title} — {escape(i["caption"])}">{escape(i["caption"])}</a>'
+                               f'<a data-photo href="passport/{escape(i["src"])}" aria-label="{title} — {escape(i["caption"])}"></a>'
                                for i in photos) + '</div></div>')
             else:
                 ratios = [i['w'] / i['h'] for i in photos]
@@ -43,8 +51,7 @@ def render(book, novel_url):
                 style = f'--tracks:{tracks};--width:{sum(ratios):.4f};--gaps:{len(photos)-1}'
                 layout = ' album-grid' if p.get('layout') == 'album' else ''
                 figures = f'<div class="passport-grid n{len(photos)}{layout}" style="{style}">' + ''.join(
-                    '<figure>' + photo(i['src'],p['title']+' — '+i['caption'],i['w'],i['h']) +
-                    f'<figcaption>{escape(i["caption"])}</figcaption></figure>' for i in photos) + '</div>'
+                    tile(i, p['title'], p.get('show_captions', True)) for i in photos) + '</div>'
             sheets.append(f'<article id="p{n}"><header><h3>{title}</h3>'
                           f'<a class="quiet-link mono" href="{pdf}#page={n}">PDF · {n:02}</a></header>{note}{figures}</article>')
         sections.append(f'<section class="passport-section" id="{escape(key)}"><h2>{escape(section)}</h2>{"".join(sheets)}</section>')
@@ -53,7 +60,7 @@ def render(book, novel_url):
         pages = ", ".join(f'<a href="{escape(novel_url)}#page={n}">{n}</a>' for n in item["pages"])
         citations.append(f'<li><p>{escape(item["text"])}</p><small>Стр. {pages}</small></li>')
     return f'''<div class="character-passport"><section id="portrait" class="passport-intro">
-<figure>{photo(master['src'],'Основной портрет',master['w'],master['h'],primary=True)}<figcaption>Основной портрет</figcaption></figure>
+<figure>{photo(master['src'],'Основной портрет',master['w'],master['h'],primary=True)}</figure>
 <div class="passport-bio"><p class="mono passport-label">Passport персонажа</p><h1>{escape(book['name'])}</h1>
 <p class="passport-role">{escape(book['role'])} · {escape(book['age']).lower()}</p><p class="passport-description">{escape(book['identity'])}</p>
 <details class="passport-source"><summary>По роману</summary><ul>{''.join(citations)}</ul></details>

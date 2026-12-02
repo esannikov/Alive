@@ -25,7 +25,8 @@
           "h": 1188,
           "caption": "Основной портрет"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 2,
@@ -50,7 +51,8 @@
           "h": 547,
           "caption": "Профиль"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 3,
@@ -75,7 +77,8 @@
           "h": 547,
           "caption": "Со спины"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 4,
@@ -102,7 +105,8 @@
         }
       ],
       "note": "На шкале — рабочий рост Сони, 139 см.",
-      "scale": "images/figure-scale.webp"
+      "scale": "images/figure-scale.webp",
+      "show_captions": false
     },
     {
       "number": 5,
@@ -178,7 +182,8 @@
           "caption": "Сзади"
         }
       ],
-      "note": "Кремовый кардиган, бледно-розовый топ и тёмные прямые брюки."
+      "note": "Кремовый кардиган, бледно-розовый топ и тёмные прямые брюки.",
+      "show_captions": false
     },
     {
       "number": 8,
@@ -209,7 +214,8 @@
           "h": 761,
           "caption": "Со спины"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 9,
@@ -240,7 +246,8 @@
           "h": 749,
           "caption": "Со спины"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 10,
@@ -316,7 +323,8 @@
           "caption": "Сзади"
         }
       ],
-      "note": "Бледно-розовая хлопковая футболка и свободные серо-синие брюки."
+      "note": "Бледно-розовая хлопковая футболка и свободные серо-синие брюки.",
+      "show_captions": false
     },
     {
       "number": 13,
@@ -335,7 +343,8 @@
           "h": 761,
           "caption": "Сзади"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 14,
@@ -361,7 +370,8 @@
           "caption": "Сзади"
         }
       ],
-      "note": "Мягкий пуловер овсяного цвета поверх розовой футболки, прямые брюки."
+      "note": "Мягкий пуловер овсяного цвета поверх розовой футболки, прямые брюки.",
+      "show_captions": false
     },
     {
       "number": 15,
@@ -380,7 +390,8 @@
           "h": 761,
           "caption": "Сзади"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 16,
@@ -406,7 +417,8 @@
           "caption": "Сзади"
         }
       ],
-      "note": "Светло-сиреневый лонгслив и серые домашние брюки."
+      "note": "Светло-сиреневый лонгслив и серые домашние брюки.",
+      "show_captions": false
     },
     {
       "number": 17,
@@ -425,7 +437,8 @@
           "h": 761,
           "caption": "Сзади"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 18,
@@ -556,7 +569,8 @@
           "h": 304,
           "caption": "Тянется"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 23,
@@ -587,7 +601,8 @@
           "h": 304,
           "caption": "Толкает"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 24,
@@ -618,7 +633,8 @@
           "h": 304,
           "caption": "Захват"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 25,
@@ -637,7 +653,8 @@
           "h": 250,
           "caption": "Три четверти"
         }
-      ]
+      ],
+      "show_captions": false
     },
     {
       "number": 26,
@@ -669,7 +686,8 @@
           "caption": "Рука с карандашом"
         }
       ],
-      "layout": "album"
+      "layout": "album",
+      "show_captions": false
     },
     {
       "number": 27,

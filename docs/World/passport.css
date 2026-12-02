@@ -13,7 +13,7 @@
 .passport-photo{display:block;cursor:zoom-in;border-radius:var(--radius);background:var(--panel);overflow:hidden}
 .passport-photo:hover,.passport-photo:focus-visible{outline:1px solid var(--accent)}.passport-photo img{width:100%;height:auto;object-fit:contain;display:block}
 body:has(.character-passport) .rail-item img{object-fit:contain}
-.character-passport figcaption,.scale-views{color:var(--muted);font-size:.89rem;line-height:1.4;padding-top:8px}
+.character-passport figcaption{color:var(--muted);font-size:calc(.89rem - 2pt);line-height:1.4;padding-top:8px}
 .passport-section,#casting{border-top:1px solid var(--line);padding-top:25px;margin:12px 0 38px}
 .passport-section>h2{font-size:clamp(24px,2.4vw,35px);margin:0 0 22px}.passport-section article+article{margin-top:32px}
 .passport-section article header{display:flex;align-items:baseline;justify-content:space-between;gap:16px}.passport-section h3{margin:0;font-size:1.12rem;font-weight:500;line-height:1.35}
@@ -21,7 +21,13 @@ body:has(.character-passport) .rail-item img{object-fit:contain}
 .passport-grid,.passport-scale{margin-top:14px}.passport-grid{display:grid;gap:var(--gutter);grid-template-columns:var(--tracks);max-width:calc(var(--width) * var(--row-height) + var(--gaps) * var(--gutter))}
 .passport-grid.n1{max-width:960px}.passport-grid.album-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px}
 .album-grid .passport-photo{display:grid;align-items:center;height:100%}.album-grid figure{display:grid;grid-template-rows:1fr auto}
-.scale-views{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}.scale-views a:hover{color:var(--accent)}
+/* The ruler opens the full sheet. Each figure opens its individual photograph. */
+.passport-scale{position:relative}
+.scale-views{position:absolute;inset:0 0 0 6%;display:grid;grid-template-columns:repeat(3,1fr);pointer-events:none}
+.scale-views a{pointer-events:auto;cursor:zoom-in}
+.scale-views a:focus-visible{outline-offset:-3px}
+#passport-zoom p.mono{font-size:calc(11px - 2pt)}
+body:has(.character-passport) .asset-tile figcaption>span:not(.identity-label){font-size:calc(11px - 2pt)}
 #passport-zoom .dialog-toolbar{display:flex;align-items:center;gap:10px}#passport-zoom form{margin-left:auto}
 @media(max-width:680px){
 .character-passport section,.character-passport article,#casting{scroll-margin-top:75px}

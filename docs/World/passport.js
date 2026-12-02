@@ -38,7 +38,10 @@
     const link=photos[index], image=dialog.querySelector('img');
     image.src=link.href;
     image.alt=link.querySelector('img')?.alt || link.getAttribute('aria-label');
-    dialog.querySelector('p').textContent=image.alt;
+    const caption = link.closest('figure')?.querySelector('figcaption')?.textContent;
+    const legend = dialog.querySelector('p');
+    legend.textContent = caption || '';
+    legend.hidden = !caption;
   }
   document.querySelector('.character-passport').addEventListener('click',event => {
     const link=event.target.closest('.passport-photo,[data-photo]');
