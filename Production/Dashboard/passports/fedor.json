@@ -1,0 +1,823 @@
+{
+  "name": "Федор",
+  "pdf": "Fedor-Passport-EN.pdf",
+  "role": "Тёмная база",
+  "age": "19 лет",
+  "identity": "Высокий, широкоплечий. Волосы отросли до шеи. Нитка сшила его лоскутную куртку из нескольких детских.",
+  "sections": {
+    "Внешность": "appearance",
+    "Фигура": "figure",
+    "Волосы": "hair",
+    "Гардероб": "wardrobe",
+    "Мимика": "expression",
+    "Движение и детали": "movement",
+    "Сцены": "scenes"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "section": "Внешность",
+      "title": "Основной портрет",
+      "images": [
+        {
+          "src": "images/01-1.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Основной портрет"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 2,
+      "section": "Фигура",
+      "title": "Рост и пропорции",
+      "images": [
+        {
+          "src": "images/02-1.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Походный костюм"
+        },
+        {
+          "src": "images/02-2.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Базовый слой"
+        }
+      ],
+      "show_captions": false,
+      "scale": "images/scale-2.webp",
+      "scale_w": 1950,
+      "scale_h": 910
+    },
+    {
+      "number": 3,
+      "section": "Внешность",
+      "title": "Лицо в трёх ракурсах",
+      "images": [
+        {
+          "src": "images/03-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Профиль"
+        },
+        {
+          "src": "images/03-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/03-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Три четверти"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 4,
+      "section": "Внешность",
+      "title": "Ракурсы головы",
+      "images": [
+        {
+          "src": "images/04-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Три четверти"
+        },
+        {
+          "src": "images/04-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Затылок и линия роста волос"
+        },
+        {
+          "src": "images/04-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Обратный профиль"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 5,
+      "section": "Волосы",
+      "title": "Сухие волосы",
+      "images": [
+        {
+          "src": "images/05-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Естественный пробор"
+        },
+        {
+          "src": "images/05-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "За ушами"
+        },
+        {
+          "src": "images/05-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "На ветру"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 6,
+      "section": "Волосы",
+      "title": "Волосы в разных состояниях",
+      "images": [
+        {
+          "src": "images/06-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "После душа"
+        },
+        {
+          "src": "images/06-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Полупучок"
+        },
+        {
+          "src": "images/06-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Щетина в походе"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 7,
+      "section": "Гардероб",
+      "title": "Четыре комплекта",
+      "images": [
+        {
+          "src": "images/07-1.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Лоскутная джинсовая куртка"
+        },
+        {
+          "src": "images/07-2.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Чёрное худи"
+        },
+        {
+          "src": "images/07-3.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Рабочая рубашка"
+        },
+        {
+          "src": "images/07-4.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Одежда для каюты"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 8,
+      "section": "Гардероб",
+      "title": "Лоскутная джинсовая куртка",
+      "images": [
+        {
+          "src": "images/08-1.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/08-2.webp",
+          "w": 923,
+          "h": 1500,
+          "caption": "На манекене"
+        },
+        {
+          "src": "images/08-3.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Спереди"
+        }
+      ],
+      "show_captions": false,
+      "note": "Выцветший розовый правый рукав, серо-синий деним и тёмный левый нагрудный карман."
+    },
+    {
+      "number": 9,
+      "section": "Гардероб",
+      "title": "Чёрное худи",
+      "images": [
+        {
+          "src": "images/09-1.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/09-2.webp",
+          "w": 384,
+          "h": 1024,
+          "caption": "На манекене"
+        },
+        {
+          "src": "images/09-3.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Спереди"
+        }
+      ],
+      "show_captions": false,
+      "note": "Выстиранный чёрный флис, застёжка-молния, свободные карго и ботинки на шнурках."
+    },
+    {
+      "number": 10,
+      "section": "Гардероб",
+      "title": "Рабочая рубашка",
+      "images": [
+        {
+          "src": "images/10-1.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/10-2.webp",
+          "w": 384,
+          "h": 1024,
+          "caption": "На манекене"
+        },
+        {
+          "src": "images/10-3.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Спереди"
+        }
+      ],
+      "show_captions": false,
+      "note": "Оливковая рубашка с нагрудными карманами поверх тёмной футболки."
+    },
+    {
+      "number": 11,
+      "section": "Гардероб",
+      "title": "Одежда для каюты",
+      "images": [
+        {
+          "src": "images/11-1.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Портрет"
+        },
+        {
+          "src": "images/11-2.webp",
+          "w": 384,
+          "h": 1024,
+          "caption": "На манекене"
+        },
+        {
+          "src": "images/11-3.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Спереди"
+        }
+      ],
+      "show_captions": false,
+      "note": "Серый вафельный трикотаж и тёмные джоггеры."
+    },
+    {
+      "number": 12,
+      "section": "Гардероб",
+      "title": "Деним и флис",
+      "images": [
+        {
+          "src": "images/12-1.webp",
+          "w": 384,
+          "h": 1024,
+          "caption": "Лоскутная джинсовая куртка"
+        },
+        {
+          "src": "images/12-2.webp",
+          "w": 923,
+          "h": 1500,
+          "caption": "Со спины"
+        },
+        {
+          "src": "images/12-3.webp",
+          "w": 384,
+          "h": 1024,
+          "caption": "Чёрное худи"
+        },
+        {
+          "src": "images/12-4.webp",
+          "w": 923,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 13,
+      "section": "Гардероб",
+      "title": "Рабочий и домашний комплекты",
+      "images": [
+        {
+          "src": "images/13-1.webp",
+          "w": 384,
+          "h": 1024,
+          "caption": "Рабочая рубашка"
+        },
+        {
+          "src": "images/13-2.webp",
+          "w": 923,
+          "h": 1500,
+          "caption": "Со спины"
+        },
+        {
+          "src": "images/13-3.webp",
+          "w": 384,
+          "h": 1024,
+          "caption": "Одежда для каюты"
+        },
+        {
+          "src": "images/13-4.webp",
+          "w": 923,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 14,
+      "section": "Гардероб",
+      "title": "Крой куртки",
+      "images": [
+        {
+          "src": "images/14-1.webp",
+          "w": 857,
+          "h": 1500,
+          "caption": "Три четверти"
+        },
+        {
+          "src": "images/14-2.webp",
+          "w": 857,
+          "h": 1500,
+          "caption": "Профиль"
+        },
+        {
+          "src": "images/14-3.webp",
+          "w": 384,
+          "h": 1024,
+          "caption": "На манекене"
+        },
+        {
+          "src": "images/14-4.webp",
+          "w": 384,
+          "h": 1024,
+          "caption": "С другой стороны"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 15,
+      "section": "Гардероб",
+      "title": "Швы и застёжки",
+      "images": [
+        {
+          "src": "images/15-1.webp",
+          "w": 512,
+          "h": 512,
+          "caption": "Потёртый воротник"
+        },
+        {
+          "src": "images/15-2.webp",
+          "w": 512,
+          "h": 512,
+          "caption": "Конструкция манжеты"
+        },
+        {
+          "src": "images/15-3.webp",
+          "w": 512,
+          "h": 512,
+          "caption": "Левый нагрудный карман"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 16,
+      "section": "Гардероб",
+      "title": "Деним и канвас",
+      "images": [
+        {
+          "src": "images/16-1.webp",
+          "w": 512,
+          "h": 512,
+          "caption": "Правый рукав"
+        },
+        {
+          "src": "images/16-2.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Кокетка спинки"
+        },
+        {
+          "src": "images/16-3.webp",
+          "w": 768,
+          "h": 1024,
+          "caption": "Стык полотнищ"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 17,
+      "section": "Гардероб",
+      "title": "Капюшон и ворот",
+      "images": [
+        {
+          "src": "images/17-1.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Капюшон опущен"
+        },
+        {
+          "src": "images/17-2.webp",
+          "w": 1125,
+          "h": 1500,
+          "caption": "Капюшон поднят"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 18,
+      "section": "Мимика",
+      "title": "Внимание",
+      "images": [
+        {
+          "src": "images/18-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Покой"
+        },
+        {
+          "src": "images/18-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Сосредоточенность"
+        },
+        {
+          "src": "images/18-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Любопытство"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 19,
+      "section": "Мимика",
+      "title": "Веселье",
+      "images": [
+        {
+          "src": "images/19-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Недоверие"
+        },
+        {
+          "src": "images/19-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Сдержанная улыбка"
+        },
+        {
+          "src": "images/19-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Смех"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 20,
+      "section": "Мимика",
+      "title": "Под давлением",
+      "images": [
+        {
+          "src": "images/20-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Раздражение"
+        },
+        {
+          "src": "images/20-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Гнев"
+        },
+        {
+          "src": "images/20-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Тревога"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 21,
+      "section": "Мимика",
+      "title": "После напряжения",
+      "images": [
+        {
+          "src": "images/21-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Тихая грусть"
+        },
+        {
+          "src": "images/21-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Дискомфорт"
+        },
+        {
+          "src": "images/21-3.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Облегчение"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 22,
+      "section": "Фигура",
+      "title": "Базовая фигура",
+      "images": [
+        {
+          "src": "images/22-1.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Анфас"
+        },
+        {
+          "src": "images/22-2.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Профиль"
+        },
+        {
+          "src": "images/22-3.webp",
+          "w": 825,
+          "h": 1500,
+          "caption": "Со спины"
+        }
+      ],
+      "show_captions": false,
+      "scale": "images/scale-22.webp",
+      "scale_w": 1950,
+      "scale_h": 910
+    },
+    {
+      "number": 23,
+      "section": "Движение и детали",
+      "title": "В покое",
+      "images": [
+        {
+          "src": "images/23-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Стоит"
+        },
+        {
+          "src": "images/23-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Сидит"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 24,
+      "section": "Движение и детали",
+      "title": "В движении",
+      "images": [
+        {
+          "src": "images/24-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Идёт"
+        },
+        {
+          "src": "images/24-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Оборачивается на звук"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 25,
+      "section": "Движение и детали",
+      "title": "В укрытии",
+      "images": [
+        {
+          "src": "images/25-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Бежит"
+        },
+        {
+          "src": "images/25-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Приседает"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 26,
+      "section": "Движение и детали",
+      "title": "Смена высоты",
+      "images": [
+        {
+          "src": "images/26-1.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Тянется"
+        },
+        {
+          "src": "images/26-2.webp",
+          "w": 1024,
+          "h": 1024,
+          "caption": "Поднимается на ступень"
+        }
+      ],
+      "show_captions": false
+    },
+    {
+      "number": 27,
+      "section": "Движение и детали",
+      "title": "Кисти рук",
+      "images": [
+        {
+          "src": "images/27-1.webp",
+          "w": 512,
+          "h": 512,
+          "caption": "Правая ладонь"
+        },
+        {
+          "src": "images/27-2.webp",
+          "w": 512,
+          "h": 512,
+          "caption": "Правая кисть"
+        },
+        {
+          "src": "images/27-3.webp",
+          "w": 512,
+          "h": 512,
+          "caption": "Левая ладонь"
+        },
+        {
+          "src": "images/27-4.webp",
+          "w": 512,
+          "h": 512,
+          "caption": "Левая кисть"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 28,
+      "section": "Движение и детали",
+      "title": "Походное снаряжение",
+      "images": [
+        {
+          "src": "images/28-1.webp",
+          "w": 1500,
+          "h": 1000,
+          "caption": "Ботинки на шнурках"
+        },
+        {
+          "src": "images/28-2.webp",
+          "w": 512,
+          "h": 1024,
+          "caption": "Походный рюкзак"
+        },
+        {
+          "src": "images/28-3.webp",
+          "w": 512,
+          "h": 1024,
+          "caption": "Лямки"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 29,
+      "section": "Движение и детали",
+      "title": "Как носит рюкзак",
+      "images": [
+        {
+          "src": "images/29-1.webp",
+          "w": 857,
+          "h": 1500,
+          "caption": "За плечами"
+        },
+        {
+          "src": "images/29-2.webp",
+          "w": 857,
+          "h": 1500,
+          "caption": "В руке"
+        },
+        {
+          "src": "images/29-3.webp",
+          "w": 512,
+          "h": 1024,
+          "caption": "Хват левой рукой"
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 30,
+      "section": "Сцены",
+      "title": "Служебный коридор",
+      "images": [
+        {
+          "src": "images/30-1.webp",
+          "w": 1500,
+          "h": 844,
+          "caption": "Проверяет защёлку люка."
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 31,
+      "section": "Сцены",
+      "title": "Техническая лестница",
+      "images": [
+        {
+          "src": "images/31-1.webp",
+          "w": 1500,
+          "h": 844,
+          "caption": "Изучает прибор на лестнице."
+        }
+      ],
+      "show_captions": true
+    },
+    {
+      "number": 32,
+      "section": "Сцены",
+      "title": "В каюте",
+      "images": [
+        {
+          "src": "images/32-1.webp",
+          "w": 1500,
+          "h": 844,
+          "caption": "Перевязывает запястье при свете лампы."
+        }
+      ],
+      "show_captions": true
+    }
+  ],
+  "novel": [
+    {
+      "text": "На странице 16 Нитка перешивает взрослую одежду из нескольких детских курток: роботы не производят одежду для старших. Куртка Федора лоскутная, с разными сочетаниями цветов рукавов. Федор высокий и широкоплечий (с. 233), с прямыми бровями (с. 230), щетиной (с. 50, 277), отросшими волосами до шеи (с. 25–26); на с. 19 ему недавно исполнилось 19.",
+      "pages": [
+        16,
+        19,
+        25,
+        26,
+        50,
+        146,
+        147,
+        230,
+        233,
+        277
+      ]
+    }
+  ]
+}
