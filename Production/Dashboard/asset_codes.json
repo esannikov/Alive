@@ -18268,6 +18268,190 @@
       ],
       "series": "current",
       "visibility": "active"
+    },
+    {
+      "code": "frik075",
+      "caption": "Бросок в коридоре · полный масштаб",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik075.webp",
+      "source_commit": "d5b66d4f3efefac34db34a4da8ecb93350191eaf",
+      "sha256": "8a14b1120e959375da5a18029f1b66ffa973c961949f2b9b6352d69c7f9604cb",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik075.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-aggressive-variants",
+      "visibility": "active",
+      "derived_from": "frik019"
+    },
+    {
+      "code": "frik076",
+      "caption": "Базовый оскал в объектив",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik076.webp",
+      "source_commit": "d5b66d4f3efefac34db34a4da8ecb93350191eaf",
+      "sha256": "b88bded418971c2c67e13d62056215885714b7259b50cd403e157d962dd8661b",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik076.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-aggressive-variants",
+      "visibility": "active",
+      "derived_from": "frik019"
+    },
+    {
+      "code": "frik077",
+      "caption": "Вариант 01 · Тяжёлая нижняя челюсть",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik077.webp",
+      "source_commit": "d5b66d4f3efefac34db34a4da8ecb93350191eaf",
+      "sha256": "db24d85de5b1d083279ec87faacd24c6a1b553b0a0bc1dbf43c74ebd773b0809",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik077.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-aggressive-variants",
+      "visibility": "active",
+      "derived_from": "frik076"
+    },
+    {
+      "code": "frik078",
+      "caption": "Вариант 02 · Расширенная безгубая пасть",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik078.webp",
+      "source_commit": "d5b66d4f3efefac34db34a4da8ecb93350191eaf",
+      "sha256": "ae5c477e93533f842d773d8aa3c4840ee4fbe58852e43f80ae4d908efdd6dbe9",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik078.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-aggressive-variants",
+      "visibility": "active",
+      "derived_from": "frik076"
+    },
+    {
+      "code": "frik079",
+      "caption": "Вариант 03 · Акустический охотник с перепончатыми ушами",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik079.webp",
+      "source_commit": "d5b66d4f3efefac34db34a4da8ecb93350191eaf",
+      "sha256": "07c53528ae1243da96edb45feaf5ac99f2134c361912994bbf29de71781707bb",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik079.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-aggressive-variants",
+      "visibility": "active",
+      "derived_from": "frik076"
+    },
+    {
+      "code": "frik080",
+      "caption": "Вариант 04 · Массивное надбровье (альфа)",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik080.webp",
+      "source_commit": "d5b66d4f3efefac34db34a4da8ecb93350191eaf",
+      "sha256": "ce6200f56fe08e5ef978fd625059069072cf06332c94cd1ec286f18b2ca5018e",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik080.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-aggressive-variants",
+      "visibility": "active",
+      "derived_from": "frik076"
+    },
+    {
+      "code": "frik081",
+      "caption": "Вариант 05 · Вытянутый бывший человеческий череп",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik081.webp",
+      "source_commit": "d5b66d4f3efefac34db34a4da8ecb93350191eaf",
+      "sha256": "4373ee77bdf9993d261953edcf813552670ec269cd01cb6c92f01095e0d89f18",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik081.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-aggressive-variants",
+      "visibility": "active",
+      "derived_from": "frik076"
+    },
+    {
+      "code": "frik082",
+      "caption": "Вариант 06 · Следопыт Нижнего уровня",
+      "object": "friki",
+      "source_file": "docs/World/creatures/friki/images/frik082.webp",
+      "source_commit": "d5b66d4f3efefac34db34a4da8ecb93350191eaf",
+      "sha256": "4837ac221251d96f077b0f3012a6bce28faf4fb2a5e8112c6e53feeee68b06c0",
+      "aliases": [
+        "docs/World/creatures/friki/images/frik082.webp"
+      ],
+      "galleries": [
+        "World/creatures/friki"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "friki-aggressive-variants",
+      "visibility": "active",
+      "derived_from": "frik076"
     }
   ],
   "deleted_codes": [
