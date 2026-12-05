@@ -18452,6 +18452,182 @@
       "series": "friki-aggressive-variants",
       "visibility": "active",
       "derived_from": "frik076"
+    },
+    {
+      "code": "push019",
+      "object": "push",
+      "caption": "Вариант 01 · Ночной детёныш ангара (бледно-серые кисти)",
+      "source_file": "docs/World/creatures/pushistik/images/push019.webp",
+      "source_commit": "d9d9d182f1bf37a3a94ec691d97b14852b80f10e",
+      "sha256": "b6b913b8a8f14622a509b2f800af6947a1ef59e83180c8cc4f75ad63edcc385b",
+      "aliases": [
+        "docs/World/creatures/pushistik/images/push019.webp"
+      ],
+      "galleries": [
+        "World/creatures/pushistik"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "push-frik-kinship-variants",
+      "visibility": "active"
+    },
+    {
+      "code": "push020",
+      "object": "push",
+      "caption": "Вариант 02 · Полусидячий присед и пятипалая ладонь",
+      "source_file": "docs/World/creatures/pushistik/images/push020.webp",
+      "source_commit": "d9d9d182f1bf37a3a94ec691d97b14852b80f10e",
+      "sha256": "de078032bfc30a20fc0949bf99b421c7bff4fb51267baeff5a03e52027477374",
+      "aliases": [
+        "docs/World/creatures/pushistik/images/push020.webp"
+      ],
+      "galleries": [
+        "World/creatures/pushistik"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "push-frik-kinship-variants",
+      "visibility": "active"
+    },
+    {
+      "code": "push021",
+      "object": "push",
+      "caption": "Вариант 03 · У воды · узкий алый язык-ленточка",
+      "source_file": "docs/World/creatures/pushistik/images/push021.webp",
+      "source_commit": "d9d9d182f1bf37a3a94ec691d97b14852b80f10e",
+      "sha256": "b821af492944803c99b6afe805b7372a03fd39cbbe9d5461f14071e4af2e2021",
+      "aliases": [
+        "docs/World/creatures/pushistik/images/push021.webp"
+      ],
+      "galleries": [
+        "World/creatures/pushistik"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "push-frik-kinship-variants",
+      "visibility": "active"
+    },
+    {
+      "code": "push022",
+      "object": "push",
+      "caption": "Вариант 04 · Выразительная детская челюсть и густой мех",
+      "source_file": "docs/World/creatures/pushistik/images/push022.webp",
+      "source_commit": "d9d9d182f1bf37a3a94ec691d97b14852b80f10e",
+      "sha256": "01c8e6232c2f5a668a6f0864275b6010e6127fe67f00a6a39bc1513529c781f2",
+      "aliases": [
+        "docs/World/creatures/pushistik/images/push022.webp"
+      ],
+      "galleries": [
+        "World/creatures/pushistik"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "push-frik-kinship-variants",
+      "visibility": "active"
+    },
+    {
+      "code": "push023",
+      "object": "push",
+      "caption": "Вариант 05 · Канонический детёныш на резиновом полу",
+      "source_file": "docs/World/creatures/pushistik/images/push023.webp",
+      "source_commit": "d9d9d182f1bf37a3a94ec691d97b14852b80f10e",
+      "sha256": "5fb7e8c3699814bdd1804ed30c8b3969e81757cfbda1ce3a266d06c84bcf6c16",
+      "aliases": [
+        "docs/World/creatures/pushistik/images/push023.webp"
+      ],
+      "galleries": [
+        "World/creatures/pushistik"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "push-frik-kinship-variants",
+      "visibility": "active"
+    },
+    {
+      "code": "push024",
+      "object": "push",
+      "caption": "Вариант 06 · Генетическое родство со взрослыми фриками",
+      "source_file": "docs/World/creatures/pushistik/images/push024.webp",
+      "source_commit": "d9d9d182f1bf37a3a94ec691d97b14852b80f10e",
+      "sha256": "955e56807944d96476b5006b3aa1ec725cc61f5b8d9c11ab1659d6124e461f43",
+      "aliases": [
+        "docs/World/creatures/pushistik/images/push024.webp"
+      ],
+      "galleries": [
+        "World/creatures/pushistik"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "push-frik-kinship-variants",
+      "visibility": "active"
+    },
+    {
+      "code": "push025",
+      "object": "push",
+      "caption": "Вариант 07 · Детёныш акустического фрика",
+      "source_file": "docs/World/creatures/pushistik/images/push025.webp",
+      "source_commit": "d9d9d182f1bf37a3a94ec691d97b14852b80f10e",
+      "sha256": "bd2ae08e09f05f8f13d9cd1a97fa8281f87028347cb615aee65ac57c47558a5e",
+      "aliases": [
+        "docs/World/creatures/pushistik/images/push025.webp"
+      ],
+      "galleries": [
+        "World/creatures/pushistik"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "push-frik-kinship-variants",
+      "visibility": "active"
+    },
+    {
+      "code": "push026",
+      "object": "push",
+      "caption": "Вариант 08 · В диспетчерской рубке · язык и подушечки лапы",
+      "source_file": "docs/World/creatures/pushistik/images/push026.webp",
+      "source_commit": "d9d9d182f1bf37a3a94ec691d97b14852b80f10e",
+      "sha256": "8225e61e67376c84b5004282bc6d5e3868b9cab3406152d19d34bb5479c8ec02",
+      "aliases": [
+        "docs/World/creatures/pushistik/images/push026.webp"
+      ],
+      "galleries": [
+        "World/creatures/pushistik"
+      ],
+      "kind": "appearance",
+      "status": "candidate",
+      "renditions": [],
+      "task_ids": [
+        "character-concepts"
+      ],
+      "series": "push-frik-kinship-variants",
+      "visibility": "active"
     }
   ],
   "deleted_codes": [
