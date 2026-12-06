@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T18:45:08.302938+00:00",
+  "generatedAt": "2026-12-06T23:09:27.167209+00:00",
   "items": [
     {
       "id": "DC_kwDOVCLQyc4BMHsI",
@@ -704,11 +704,39 @@
       "messageCount": 0,
       "last": null
     },
+    "robots/loader/": {
+      "messageCount": 0,
+      "last": null
+    },
+    "robots/loader/reference.html": {
+      "messageCount": 0,
+      "last": null
+    },
+    "robots/vacuum/": {
+      "messageCount": 0,
+      "last": null
+    },
+    "robots/vacuum/reference.html": {
+      "messageCount": 0,
+      "last": null
+    },
+    "robots/baker/": {
+      "messageCount": 0,
+      "last": null
+    },
+    "robots/baker/reference.html": {
+      "messageCount": 0,
+      "last": null
+    },
     "search.html": {
       "messageCount": 0,
       "last": null
     },
     "characters/final-package/": {
+      "messageCount": 0,
+      "last": null
+    },
+    "robots/passport-template/": {
       "messageCount": 0,
       "last": null
     },
@@ -740,30 +768,6 @@
       "last": null
     },
     "locations/spatial-styles/warm-eden/": {
-      "messageCount": 0,
-      "last": null
-    },
-    "robots/loader/": {
-      "messageCount": 0,
-      "last": null
-    },
-    "robots/loader/reference.html": {
-      "messageCount": 0,
-      "last": null
-    },
-    "robots/vacuum/": {
-      "messageCount": 0,
-      "last": null
-    },
-    "robots/vacuum/reference.html": {
-      "messageCount": 0,
-      "last": null
-    },
-    "robots/baker/": {
-      "messageCount": 0,
-      "last": null
-    },
-    "robots/baker/reference.html": {
       "messageCount": 0,
       "last": null
     },
