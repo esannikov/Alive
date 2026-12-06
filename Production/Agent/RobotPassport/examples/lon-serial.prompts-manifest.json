@@ -1,0 +1,210 @@
+{
+  "revision": "R5.5",
+  "date": "2026-12-06",
+  "robot": "LON-06 Mk.II (Serial Childcare & Domestic Unit, scarf-free)",
+  "canonical_reference": {
+    "code": "lon017",
+    "path": "docs/World/robots/lon/images/lon017.png",
+    "approval": "KPP-R045 / MAT-R041 v2"
+  },
+  "plates": [
+    {
+      "id": "00",
+      "file": "00-ai-video-character-sheet.jpg",
+      "title_en": "AI Video-Gen Ready 4-Angle Character Turnaround Sheet (0°/45°/90°/180°)",
+      "width": 1376,
+      "height": 768,
+      "bytes": 922547,
+      "sha256": "0214c958ec71956638f3b6d0d06982f70f49236fb63bd5ce3ddb7c6d96fb07b8"
+    },
+    {
+      "id": "01",
+      "file": "01-hero-full-cutaway.jpg",
+      "title_en": "Hero 3/4 Full-Body Engineering Cutaway (R5.1)",
+      "width": 848,
+      "height": 1264,
+      "bytes": 844225,
+      "sha256": "4a820ee52e67216f95d295b9759de95d2cb6e53a562baa60071ef8469d7dd620"
+    },
+    {
+      "id": "02",
+      "file": "02-sagittal-cross-section-orthos.jpg",
+      "title_en": "Orthographic Elevations & Sagittal Cross-Section (R5.1)",
+      "width": 1376,
+      "height": 768,
+      "bytes": 806801,
+      "sha256": "da5b1fff889c2ffa5657d3cf077579ace62d2106e0b090d1fd16074b66834a84"
+    },
+    {
+      "id": "03",
+      "file": "03-exploded-service-assembly.jpg",
+      "title_en": "Exploded Service & Maintenance Assembly (1:1 Verified)",
+      "width": 1376,
+      "height": 768,
+      "bytes": 317119,
+      "sha256": "3e5069ce7b90364381d3f1bf43d93bd4ca4807c90950e60eb5ea26578a3cb295"
+    },
+    {
+      "id": "04",
+      "file": "04-macro-chest-brush-ports.jpg",
+      "title_en": "Chest Diagnostic Bay & Telescopic Side Brush Kinematics (R5.1)",
+      "width": 1376,
+      "height": 768,
+      "bytes": 861755,
+      "sha256": "d307770057cba6a791c6a6d903b8a004c87bf7df95f78b8450de8313553ff3aa"
+    },
+    {
+      "id": "05",
+      "file": "05-macro-drivetrain-power-cmg.jpg",
+      "title_en": "Lower 6-Cell Power Bay, CMG Gyroscope & Hub-Motor Drivetrain",
+      "width": 1376,
+      "height": 768,
+      "bytes": 746850,
+      "sha256": "b52ab28ae3f113a6ec7996e76dcfde422019f21d9fe72931690c71e64b4eb5e5"
+    },
+    {
+      "id": "06",
+      "file": "06-macro-bionic-arm-hand.jpg",
+      "title_en": "Compliant SEA Bionic Arm, Forearm Tendon Pack & Tactile Hand",
+      "width": 1376,
+      "height": 768,
+      "bytes": 757297,
+      "sha256": "bc5dd8a815f79182d041851876b9738b76c8fd1f94b542ad22ce7cb0dd8895d6"
+    },
+    {
+      "id": "07",
+      "file": "07-head-optics-ui-states.jpg",
+      "title_en": "Cranial Processor & Memory Core, Pure Optics & Temple Acoustics (R5.1)",
+      "width": 1376,
+      "height": 768,
+      "bytes": 716217,
+      "sha256": "fb4bbd02fe0bb1f2fba4358f1b9289e4a51056a337be3ea5ad0893cd44c1f887"
+    },
+    {
+      "id": "08",
+      "file": "08-macro-utility-drawers-clean-nursery.jpg",
+      "title_en": "Dual Side-Waist Utility Bays — Synchronized Telescopic Brush & Nursery Drawer (R5.4)",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1074176,
+      "sha256": "2c19e35764fb6e1571c14012b9f1d259beb46659a5098a2d0178b51a066c805c"
+    },
+    {
+      "id": "09",
+      "file": "09-visor-expression-chart.jpg",
+      "title_en": "12-State Canonical Visor Expression & Micro-Emotion Chart",
+      "width": 1376,
+      "height": 768,
+      "bytes": 681683,
+      "sha256": "de47b9cff4f987f8fe39b31393e271f4a9aa3f0b31f92ce33555d6ae4e34d51c"
+    },
+    {
+      "id": "10",
+      "file": "10-damage-wear-variants.jpg",
+      "title_en": "3-Tier Physical Damage, Wear & Emergency Continuity Sheet",
+      "width": 1376,
+      "height": 768,
+      "bytes": 866120,
+      "sha256": "3ddedff7ee95accc23df9a348bb964e2fe63ca4e9a9180d1a568619bc79f7141"
+    },
+    {
+      "id": "11",
+      "file": "11-scale-ergonomics-lineup.jpg",
+      "title_en": "Human Scale & Childcare Ergonomics Lineup (Yulka, Lon, Emma)",
+      "width": 1376,
+      "height": 768,
+      "bytes": 622336,
+      "sha256": "2eb950a1b83ab3f15442659f53fad81aa803e6dccee30c0118414ba50e12bf50"
+    },
+    {
+      "id": "12",
+      "file": "12-materials-lighting-study.jpg",
+      "title_en": "Lookdev PBR Material Swatches & 3 ALIVE Lighting Environments",
+      "width": 1376,
+      "height": 768,
+      "bytes": 843441,
+      "sha256": "c54825afe1f9c762d62d530aff851810405d1f476acbb201452740fcc5e2b220"
+    },
+    {
+      "id": "13",
+      "file": "13-kinematics-action-postures.jpg",
+      "title_en": "Kinematics & 4 Key Operational Postures",
+      "width": 1376,
+      "height": 768,
+      "bytes": 690296,
+      "sha256": "4c3eeea4246e69db29320a3e6cdcbc990b0e72548c66e3332cb79162c8cce6f1"
+    },
+    {
+      "id": "07H",
+      "file": "07-head-anatomy-hero.jpg",
+      "title_en": "Cranial Processor, Pure Optics & Temple Acoustics Hero Crop (R5.3)",
+      "width": 1376,
+      "height": 548,
+      "bytes": 269735,
+      "sha256": "025499a8e8c97203b3d146acb325218b8f6ae65b4ddc0c6a7f8f52da43a1429d"
+    },
+    {
+      "id": "14",
+      "file": "14-macro-chest-bay-matched-cover.jpg",
+      "title_en": "Chest Diagnostic Bay with 1:1 Matched Cover & StationV2 Hologram (R5.3)",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 752096,
+      "sha256": "2d99fc16bd2afe1f0b34faf21ce1d2959cc4fa8e86798de614caea4d941859df"
+    },
+    {
+      "id": "15",
+      "file": "15-chest-fui-stationv2-screens.jpg",
+      "title_en": "6-Screen Cinema FUI Built on Approved StationV2 3D Model (R5.3)",
+      "width": 1376,
+      "height": 768,
+      "bytes": 516826,
+      "sha256": "f2b59d945c37e4cd777c15d0a61bc5add719c527287bf4e14edda7c5b60dc242"
+    },
+    {
+      "id": "16",
+      "file": "16-engineering-blueprint-orthos.jpg",
+      "title_en": "Precision Orthographic Engineering Drafting Blueprint (R5.3)",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1086096,
+      "sha256": "8f678ab12e51a4b6fec42a6f676eca74415a8849fe5b58114ba37971a81e83e5",
+      "size_bytes": 817819,
+      "resolution": "1376x768",
+      "note": "R5.5 fixed: rear-hinged side-flank door and 2-stage articulated telescopic horsehair cup-brush synced across Side Elevation, Top Plan, and Section A-A."
+    },
+    {
+      "id": "17",
+      "file": "17-engineering-blueprint-load-physics.jpg",
+      "title_en": "Load-Path & Toddler-Carry Stability Engineering Blueprint (R5.3)",
+      "width": 1200,
+      "height": 896,
+      "bytes": 1049891,
+      "sha256": "02c1e8fd698bf9d2dbcc31d69c6ab7d6b7471bfa65ed2925f3eb516ec8df751b"
+    },
+    {
+      "id": "18",
+      "file": "plates/18-scene-nursery-daylight.jpg",
+      "sha256": "8938ec7e4ded96f9916acea89288ab7b9eb96f8128d16cafc63eaeaa580741ac",
+      "size_bytes": 964880,
+      "resolution": "1376x768",
+      "title": "ALIVE Cinema Still 01 — Nursery morning (Level II, scarf-free LON-06 Mk.II folding toddler cardigan by crib)"
+    },
+    {
+      "id": "19",
+      "file": "plates/19-scene-corridor-cart.jpg",
+      "sha256": "99e446a7d475902ea17f25be841e61c5ccac0d8e71695e080144f129ccfd55e1",
+      "size_bytes": 976950,
+      "resolution": "1376x768",
+      "title": "ALIVE Cinema Still 02 — Level II gallery corridor escort with autonomous cargo trolley (p. 228)"
+    },
+    {
+      "id": "20",
+      "file": "plates/20-scene-night-diagnostic.jpg",
+      "sha256": "3dd521634d8b176b37e1f740b498145230267a366c85824578832ca30bc9fc58",
+      "size_bytes": 1066808,
+      "resolution": "1376x768",
+      "title": "ALIVE Cinema Still 03 — Lower-deck night diagnostic check with detached 1:1 magnetic chest cover & glowing cobalt StationV2 OLED (pp. 73-74, 305)"
+    }
+  ]
+}

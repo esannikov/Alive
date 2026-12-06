@@ -1,0 +1,124 @@
+{
+  "slug": "lon-serial",
+  "revision": "r1 (engineering base R5.5)",
+  "model_code": "LON-06 Mk.II",
+  "variant_type": "serial",
+  "visual_master": {
+    "work_id": "KPP-R045",
+    "material_id": "MAT-R041",
+    "asset_code": "lon017",
+    "decision_source": "Approved scarf-free serial Lon exterior silhouette (KPP-R045 / MAT-R041 v2)",
+    "reference_file": "docs/World/robots/lon/images/lon017.png",
+    "sha256": "verified-in-asset-codes"
+  },
+  "envelope": {
+    "height_mm": 1180,
+    "width_mm": 470,
+    "depth_mm": 365,
+    "dry_mass_kg": 36.8,
+    "max_payload_kg": 12.0,
+    "wheel_or_foot_track_mm": 410,
+    "turn_diameter_mm": 490,
+    "source_basis": "estimated_ergonomics (118 cm between ~76 cm Yulka and ~160 cm Emma)"
+  },
+  "novel_facts": [
+    {"pdf_page": 33, "fact": "Fine domestic repair duties; carries a thin watchmaker screwdriver in service caddy."},
+    {"pdf_page": 44, "fact": "Floor dust is handled by dedicated small floor-cleaner robots, not by Lon."},
+    {"pdf_page": 45, "fact": "Collects scattered shoes, opens a side-flank lid and deploys a retractable brush to polish footwear."},
+    {"pdf_page": 73, "fact": "Removable magnetic front chest cover conceals a cobalt/blue diagnostic screen with station maps."},
+    {"pdf_page": 74, "fact": "Chest map displays Level II corridors and Level III restricted thermal signatures."},
+    {"pdf_page": 111, "fact": "MOAG servicing standard: removable black square Memory Disk and smaller CPU reside in the head behind tiny perimeter occipital screws."},
+    {"pdf_page": 124, "fact": "Serial nursery Lons tend to toddlers (~18-month-old Yulka) and store spare sterile pacifiers."},
+    {"pdf_page": 129, "fact": "Non-volatile cranial Memory Disk permanently retains the names of all children ever cared for."},
+    {"pdf_page": 132, "fact": "Thermal tracking overlay detects unmapped human heat signatures in restricted decks."},
+    {"pdf_page": 151, "fact": "Keyed optical authentication/sync port for station map decks."},
+    {"pdf_page": 169, "fact": "Delicate spot-cleaning of child spills and organic messes."},
+    {"pdf_page": 228, "fact": "Optical follow-me beacon guides autonomous station cargo trolleys behind Lon."},
+    {"pdf_page": 305, "fact": "Lons cannot physically smile and speak without opening the mouth slit; isolating the MOAG-Link card disables central overrides while keeping local child-care autonomy."}
+  ],
+  "engineering_proposals": [
+    "Cast titanium-magnesium dorsal Y-spine + 3 toroidal ring bulkheads aligned 1:1 with lon017's 4 horizontal exterior seams.",
+    "Curved sintered copper micro-fin cranial heatsink over Memory Disk + Main CPU; 6-mic beamforming & waveguide speaker isolated inside brushed-titanium temple ear pods.",
+    "65° concealed-trunnion lower belly hatch housing hot-swappable 6-cell 48V / 1.15 kWh solid-state crescent battery, 9,000 RPM spherical CMG gyro, -45 mm sliding tungsten ballast and 4 retractable ±125 mm micro-stabilizers (3.8x anti-tip SF with 12 kg toddler).",
+    "7-DOF compliant childcare arms with coaxial SEA shoulders, cushioned inner forearm cradle strip and warm micro-ribbed silicone palm pads."
+  ],
+  "exterior_invariants": [
+    {"feature": "Zero neck scarf (serial nursery unit)", "anatomical_side_or_zone": "neck", "source": "lon017"},
+    {"feature": "Exactly 4 horizontal ceramic body panel seams", "anatomical_side_or_zone": "torso", "source": "lon017"},
+    {"feature": "Fixed straight non-smiling mouth slit + dual concentric cyan-white eye rings", "anatomical_side_or_zone": "head visor", "source": "novel p. 305 & lon017"},
+    {"feature": "Brushed-titanium 7-DOF arms with 5-finger articulated hands", "anatomical_side_or_zone": "bilateral", "source": "lon017"},
+    {"feature": "Parallel black polyurethane wheels Ø180 mm with thin white rims", "anatomical_side_or_zone": "lower keel", "source": "lon017"}
+  ],
+  "cranial_and_sensors": {
+    "compute_core": "MOAG-standard removable black square non-volatile Memory Disk + smaller Main CPU under curved copper micro-fin heatsink (zero empty dome).",
+    "optics_and_sensors": "Pure sapphire visor glass, coaxial stereo optical cameras, OLED eye rings, central pediatric IR fever sensor (±0.1 °C), zero front speaker grilles.",
+    "acoustics_location": "Vibration-isolated 6-mic beamforming array and acoustic waveguide speaker strictly inside lateral brushed-titanium temple ear pods.",
+    "service_access": "Discreet rear occipital perimeter micro-screws above horizontal exhaust louver (pp. 111-112)."
+  },
+  "service_bays_and_tools": [
+    {
+      "bay_id": "chest-diagnostic",
+      "anatomical_side": "front upper chest (Segment 2)",
+      "door_hinge_and_swing_deg": "Tool-less detachable tall vertical magnetic cover (1:1 exact fit, carbon-lined inner face)",
+      "stowed_contents": ["4.8-inch cobalt anti-glare OLED", "Removable gold-contact MOAG-Link card (p. 305)", "Keyed blind-mate ports J1 (optical), J2 (telemetry), J3 (48V aux)"],
+      "action_kinematics": "Cover detaches cleanly and is held naturally in right hand while displaying Station V2 maps.",
+      "novel_page": 73
+    },
+    {
+      "bay_id": "clean-and-groom",
+      "anatomical_side": "anatomical right flank (viewer left, Segment 3)",
+      "door_hinge_and_swing_deg": "Rear-hinged curved ceramic door swinging 95° rearward",
+      "stowed_contents": ["Folded 2-stage articulated brushed-titanium telescopic arm + round horsehair cup-brush with copper quick-release collar", "Cordless crumb micro-vac wand", "Anti-static lint roller & dust trap", "Ultrasonic bio-mist vial & rolled bio-cloth"],
+      "action_kinematics": "Door pivots 95° rearward; 2-stage arm extends 160 mm forward into the hands' working zone (p. 45); 100% gasket-isolated from opposite nursery bay.",
+      "novel_page": 45
+    },
+    {
+      "bay_id": "nursery-and-repair",
+      "anatomical_side": "anatomical left flank (viewer right, Segment 3)",
+      "door_hinge_and_swing_deg": "Rear-hinged curved ceramic door swinging 95° rearward with flush sapphire cargo-cart optical beacon on outer rim (p. 228)",
+      "stowed_contents": ["UV-C sterilizing twin-pacifier capsule (pp. 124, 126)", "37 °C warmed moist bio-wipe dispenser", "Baby-balm micro-dispenser", "Contactless bottle/bath thermal probe & sterile bio-patch", "Magnetic caddy with thin watchmaker screwdriver (p. 33) & rounded tweezers"],
+      "action_kinematics": "Sterile single-hand access during childcare or minor furniture repair.",
+      "novel_page": 124
+    }
+  ],
+  "drivetrain_and_balance": {
+    "locomotion": "Direct-drive copper-stator Ø180 mm hub motors on 410 mm track; Ø490 mm zero-radius turn; bottom 48V inductive floor charge coil.",
+    "battery_pack": "Hot-swappable 6-cell solid-state crescent pack (48V / 1.15 kWh) behind 65° lower belly hatch.",
+    "stabilization_and_ballast": "9,000 RPM spherical CMG gyroscope + -45 mm sliding tungsten counterweight carriage + 4 retractable underbelly micro-casters (±125 mm, 8 mm drop).",
+    "static_safety_factor": "3.8x static anti-tip safety factor carrying 12 kg toddler (48.8 kg total)."
+  },
+  "visor_or_signal_states": [
+    {"code": "01", "name": "Neutral", "visual_cue": "Steady cyan-white concentric rings", "trigger_or_rule": "Default standby"},
+    {"code": "02", "name": "Listening", "visual_cue": "+8° head tilt, dilated bright rings", "trigger_or_rule": "Voice attention"},
+    {"code": "03", "name": "Speech/Whistle", "visual_cue": "Gentle sinusoidal wave along mouth slit", "trigger_or_rule": "Speech & signature whistle (p. 305)"},
+    {"code": "04", "name": "Lullaby/Care", "visual_cue": "Softened warm-cyan tender rings", "trigger_or_rule": "Soothing infants"},
+    {"code": "05", "name": "Fine Focus", "visual_cue": "Tightened irises angled downward", "trigger_or_rule": "Precision repair / polishing"},
+    {"code": "06", "name": "Thermal Scan", "visual_cue": "Teal/amber pediatric reticle in one eye", "trigger_or_rule": "Contactless fever/bottle check"},
+    {"code": "07", "name": "Cart Link", "visual_cue": "< (o) (o) > directional chevrons", "trigger_or_rule": "Autonomous cargo trolley escort (p. 228)"},
+    {"code": "08", "name": "Caution Alert", "visual_cue": "Calm warm-amber protective halos", "trigger_or_rule": "Child safety boundary"},
+    {"code": "09", "name": "Chest Active", "visual_cue": "Dimmed cool-blue standby rings", "trigger_or_rule": "Chest OLED display active (p. 73)"},
+    {"code": "10", "name": "MOAG Conflict", "visual_cue": "Asymmetric amber/cyan glitch", "trigger_or_rule": "MOAG-Link override conflict (p. 305)"},
+    {"code": "11", "name": "Low Power", "visual_cue": "Dim amber rings & pulse bar", "trigger_or_rule": "Battery < 15%"},
+    {"code": "12", "name": "Sleep Dock", "visual_cue": "Calm closed-crescent cyan arcs", "trigger_or_rule": "Inductive charging dock"}
+  ],
+  "fui_screens": {
+    "station_model_reference": "references/station-v2-orbit.jpg (approved Station V2 cylindrical drum-ring with ribbed glass dome & central spire)",
+    "display_hardware": "4.8-inch low-glare cobalt micro-OLED inside Segment-2 chest diagnostic bay",
+    "screens": ["01 Root OS Index", "02 Level II 3D Station V2 Map", "03 Level III Thermal Overlay (pp. 74, 132)", "04 Nursery Roster & Biometrics (p. 129)", "05 MOAG-Link Isolation Bus (p. 305)", "06 6-Cell Battery, CMG & Bay Telemetry"]
+  },
+  "wear_tiers": [
+    {"tier": 1, "name": "Factory Nursery Sheen", "visible_signs": "Spotless warm-ivory ceramic, pristine sapphire visor, clean white wheel rims."},
+    {"tier": 2, "name": "Lived-in Scuffs & Cracked Lens", "visible_signs": "Light corridor scuffs, hairline shoulder ceramic chip exposing titanium frame, spiderwebbed left visor corner."},
+    {"tier": 3, "name": "Heavy Structural Damage", "visible_signs": "Fractured cranial shell exposing copper micro-fin heatsink & Memory Disk, bare forearm tendon pack, sprung lower belly hatch showing 6-cell battery."}
+  ],
+  "scenes": [
+    {"id": "S01", "location_and_level": "Level II residential nursery cabin", "lighting": "Morning daylight through fluted gallery window + dark doorway negative fill", "action": "Folding pale-mustard toddler cardigan over birch crib rail", "heading_and_gaze": "Facing right 3/4 toward crib", "novel_page": 124},
+    {"id": "S02", "location_and_level": "Level II curved residential gallery corridor", "lighting": "Diffused architectural cove & skylight daylight", "action": "Rolling smoothly left-to-right escorting autonomous cargo trolley 2 m behind", "heading_and_gaze": "Moving right 3/4, gaze forward", "novel_page": 228},
+    {"id": "S03", "location_and_level": "Lower-deck technical corridor", "lighting": "Single warm 2900K overhead sconce + cool-cobalt spill from open chest Station V2 OLED", "action": "Standing calm holding 1:1 detached carbon-lined chest cover in right hand", "heading_and_gaze": "Angled slightly left, downward standby gaze", "novel_page": 73}
+  ],
+  "open_engineering_checks": [
+    "Polyurethane tire Shore-A grip on wet nursery tiles during 12 kg toddler braking.",
+    "Peak continuous forearm SEA torque under sudden toddler lunge.",
+    "UV-C pacifier lid magnetic interlock cutoff latency (< 10 ms)."
+  ]
+}

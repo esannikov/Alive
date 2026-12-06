@@ -1,0 +1,504 @@
+{
+  "slug": "lon-serial",
+  "name": "Лон (LON-06 Mk.II · серийный)",
+  "name_en": "Lon",
+  "subtitle_en": "LON-06 Mk.II · Serial Nursery & Domestic Unit · 118 cm",
+  "footer_en": "Lon (LON-06 Mk.II · Serial)",
+  "role": "Серийный бытовой и детский робот орбитальной станции (без платка)",
+  "specs": "1180 × 470 × 365 мм · 36.8 кг · колёса Ø180 мм · база 410 мм · 48 В / 1.15 кВт·ч",
+  "identity": "Белый керамический корпус без платка, овальная голова-капсула с чёрным визором без улыбки, 4 горизонтальных шва корпуса, титановые 7-DOF руки, скрытый кобальтовый экран в груди и два герметичных боковых отсека (выдвижная щётка справа, детская аптечка слева).",
+  "about_en": "Serial white ceramic domestic and childcare robot without scarf (canon ref lon017). Pill visor with fixed non-smiling mouth slit, brushed-titanium 7-DOF arms, concealed cobalt chest display, rear-hinged side-flank telescopic shoe brush and dual sealed waist bays.",
+  "pdf": "ALIVE-Lon-Serial-Robot-Passport-EN.pdf",
+  "height": {
+    "unit": "cm",
+    "value": 118,
+    "source": "Estimated serial nursery ergonomics (118 cm vs 76 cm toddler & 160 cm Emma)"
+  },
+  "sections": {
+    "Внешность и масштаб": "appearance",
+    "Чертежи и конструкция": "construction",
+    "Голова и сигналы": "head",
+    "Грудной отсек и интерфейс": "chest",
+    "Инструменты и привод": "tools",
+    "Материалы и состояния": "materials",
+    "Сцены": "scenes"
+  },
+  "novel": [
+    {
+      "pages": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "text": "Домашний и детский робот, аккуратно работает с мелкими бытовыми задачами и инструментом; тонкая часовая отвёртка в сервисном наборе."
+    },
+    {
+      "pages": [
+        44,
+        45,
+        46
+      ],
+      "text": "Пыль на полу убирают отдельные маленькие роботы-пылесосы; сам Лон собирает разбросанную обувь, откидывает створку в блестящем боку и выдвижной щёткой чистит туфли."
+    },
+    {
+      "pages": [
+        73,
+        74,
+        132
+      ],
+      "text": "За съёмной передней грудной панелью скрыт синий (кобальтовый) диагностический экран с поуровневыми картами станции, коридорами и тепловыми отметками."
+    },
+    {
+      "pages": [
+        111,
+        112
+      ],
+      "text": "Стандарт обслуживания роботов Моага: процессорный узел и съёмный чёрный квадратный диск памяти размещены в голове за мелкими винтами по периметру затылка."
+    },
+    {
+      "pages": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "text": "Серийные Лоны ухаживают за малышами ясельной группы (переносят детей вроде полуторагодовалой Юльки, хранят запасные стерильные соски) и навсегда помнят имена всех подопечных."
+    },
+    {
+      "pages": [
+        151,
+        169
+      ],
+      "text": "Оптическая авторизация и быстрая сервисная синхронизация; деликатная уборка локальных пятен и детских поверхностей."
+    },
+    {
+      "pages": [
+        226,
+        227,
+        228
+      ],
+      "text": "Оптический маячок следования для грузовой тележки станции на внешнем канту корпуса; автономный приоритет заботы о детях."
+    },
+    {
+      "pages": [
+        305
+      ],
+      "text": "Лоны физически не умеют улыбаться и не открывают рот при речи; изъятие/изоляция карты связи MOAG-Link в грудном отсеке отключает внешние команды Моага при сохранении локальной автономии."
+    }
+  ],
+  "pages": [
+    {
+      "section": "Внешность и масштаб",
+      "title": "Основной образ",
+      "title_en": "Master portrait",
+      "kind": "cover",
+      "show_captions": false,
+      "images": [
+        {
+          "file": "panels/lon017.png",
+          "cover_bleed": true,
+          "caption": "Утверждённый серийный облик без платка (lon017 · KPP-R045)",
+          "caption_en": "Approved scarf-free serial master (lon017 · KPP-R045)"
+        }
+      ]
+    },
+    {
+      "section": "Внешность и масштаб",
+      "title": "Поворотная карта для видео-ИИ (0° / 45° / 90° / 180°)",
+      "title_en": "AI video turnaround sheet",
+      "kind": "sheet",
+      "show_captions": true,
+      "note": "Чистый безтекстовый референс 16:9 (passport/images/02-1.jpg) для прямой подачи на вход Veo, Kling, Runway и Sora.",
+      "images": [
+        {
+          "file": "panels/00-ai-video-character-sheet.jpg",
+          "caption": "Чистый 16:9 разворот без подписей и рамок: 0° анфас, 45° три четверти, 90° профиль, 180° спина.",
+          "caption_en": "Zero-text 16:9 identity turnaround ready for video generation: 0° front, 45° three-quarter, 90° profile, 180° back."
+        }
+      ]
+    },
+    {
+      "section": "Внешность и масштаб",
+      "title": "Силуэт и ростовая шкала (118 см)",
+      "title_en": "Standing silhouette & scale",
+      "kind": "figure",
+      "show_captions": false,
+      "caption_en": "Aligned front, profile and rear views on a 0–118 cm datum · wheel track 410 mm · max shoulder width 470 mm · torso depth 365 mm.",
+      "note": "Программная шкала 0–118 см по макушке и точке контакта колёс с палубой (приближённая постановочная оценка для детской группы).",
+      "images": [
+        {
+          "file": "panels/00-ai-video-character-sheet.jpg",
+          "crop": [
+            25,
+            0,
+            444,
+            768
+          ],
+          "span_px": [
+            51,
+            708
+          ],
+          "caption": "Анфас (0°)",
+          "caption_en": "Front"
+        },
+        {
+          "file": "panels/00-ai-video-character-sheet.jpg",
+          "crop": [
+            722,
+            0,
+            945,
+            768
+          ],
+          "span_px": [
+            51,
+            709
+          ],
+          "caption": "Профиль (90°)",
+          "caption_en": "Profile"
+        },
+        {
+          "file": "panels/00-ai-video-character-sheet.jpg",
+          "crop": [
+            940,
+            0,
+            1365,
+            768
+          ],
+          "span_px": [
+            50,
+            712
+          ],
+          "caption": "Со спины (180°)",
+          "caption_en": "Back"
+        }
+      ]
+    },
+    {
+      "section": "Внешность и масштаб",
+      "title": "Масштаб рядом с детьми и подростком",
+      "title_en": "Human scale & childcare ergonomics",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/11-scale-ergonomics-lineup.jpg",
+          "caption": "Юлька (1.5 года, ~76 см / 12 кг) · Лон (118 см / 36.8 кг) · перенос Юльки с выпущенными упорами · Эмма (~160 см).",
+          "caption_en": "Yulka (18 mo, ~76 cm / 12 kg) · Lon (118 cm / 36.8 kg) · carrying Yulka on deployed stabilizers · Emma (~160 cm)."
+        }
+      ]
+    },
+    {
+      "section": "Чертежи и конструкция",
+      "title": "Ортогональные чертежи и габариты (мм)",
+      "title_en": "Orthographic blueprint & envelopes",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/16-engineering-blueprint-orthos.jpg",
+          "caption": "Синхронизированный чертёж в 5 проекциях: заднепетлевая боковая дверца и 2-секционный телескопический рычаг щётки показаны на виде сбоку, плане сверху и в разрезе A–A.",
+          "caption_en": "Five-view drafting plate (1,180 × 470 × 365 mm): rear-hinged side door & 2-stage telescopic brush synced across Side (160 mm reach), Top (Ø490 mm turn) & Section A–A (Z=510 mm).",
+          "blueprint_tags": [
+            [
+              0.145,
+              0.035,
+              "01 FRONT · 470×1180 mm",
+              "#242c28"
+            ],
+            [
+              0.355,
+              0.035,
+              "02 SIDE · D 365 mm",
+              "#242c28"
+            ],
+            [
+              0.495,
+              0.435,
+              "160 mm BRUSH ARM",
+              "#2a5b8c"
+            ],
+            [
+              0.425,
+              0.895,
+              "65° HATCH",
+              "#2a5b8c"
+            ],
+            [
+              0.565,
+              0.025,
+              "03 TOP · Ø490 TURN",
+              "#242c28"
+            ],
+            [
+              0.565,
+              0.628,
+              "04 UNDERSIDE · 48V COIL",
+              "#8b5141"
+            ],
+            [
+              0.825,
+              0.215,
+              "05 SECTION A–A (Z=510 mm)",
+              "#242c28"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Чертежи и конструкция",
+      "title": "Внутренняя компоновка и сагиттальный разрез",
+      "title_en": "Internal architecture & sagittal cutaway",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/01-hero-full-cutaway.jpg",
+          "caption": "Общий разрез: литой титановый Y-хребет, 3 шпангоута по швам lon017, процессор в голове и парные боковые кассеты.",
+          "caption_en": "Full three-quarter cutaway: cast titanium Y-spine, three ring bulkheads matching exterior seams, cranial compute core and dual waist bays."
+        },
+        {
+          "file": "panels/02-sagittal-cross-section-orthos.jpg",
+          "caption": "Сагиттальный разрез: затылочный доступ к диску памяти (с. 111–112), грудной экран, 6-ячеечная батарея, гироскоп и противовес.",
+          "caption_en": "Sagittal section: occipital memory disk access (pp. 111–112), chest bay, 6-cell battery, CMG gyro and sliding ballast."
+        }
+      ]
+    },
+    {
+      "section": "Чертежи и конструкция",
+      "title": "Силовая схема и устойчивость при переноске ребёнка",
+      "title_en": "Load path & toddler-carry physics",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/17-engineering-blueprint-load-physics.jpg",
+          "caption": "Нагрузка 36.8 → 48.8 кг (с Юлькой 12 кг): сдвиг вольфрамового балласта на −45 мм, гироскоп 9 000 об/мин и 4 выдвижных упора ±125 мм (запас устойчивости 3.8×).",
+          "caption_en": "Dry 36.8 kg + 12 kg toddler = 48.8 kg: −45 mm sliding tungsten ballast, 9,000 RPM CMG gyro and ±125 mm 4-point stabilizer polygon (3.8× static safety factor).",
+          "blueprint_tags": [
+            [
+              0.5,
+              0.042,
+              "LOAD PATH & CARRY EQUILIBRIUM · 48.8 kg · 3.8× SF",
+              "#8b5141"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Чертежи и конструкция",
+      "title": "Взрыв-схема сервисной разборки",
+      "title_en": "Modular service disassembly",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/03-exploded-service-assembly.jpg",
+          "caption": "Строгое соответствие деталей 1:1 — съёмная затылочная крышка, грудная панель, боковые дверцы, нижний люк 65° и кассета батареи.",
+          "caption_en": "Strict 1:1 modular service architecture: occipital cap, magnetic chest cover, side doors, 65° lower belly hatch and hot-swap battery."
+        }
+      ]
+    },
+    {
+      "section": "Голова и сигналы",
+      "title": "Процессорный блок, оптика и акустика в ушных капсулах",
+      "title_en": "Cranial compute core, optics & ear pods",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/07-head-anatomy-hero.jpg",
+          "caption": "Нулевая пустота в куполе: чёрный квадратный диск памяти и процессор под медным радиатором, чистая сапфировая оптика без фронтальных решёток, 6-мик и волновод строго в боковых ушных капсулах.",
+          "caption_en": "MOAG-standard cranial brain (black square Memory Disk + CPU under copper micro-fin heatsink, pp. 111–112), pure sapphire optics, and lateral ear-pod acoustics."
+        }
+      ]
+    },
+    {
+      "section": "Голова и сигналы",
+      "title": "Карта выражений визора (12 состояний без улыбки)",
+      "title_en": "Visor expression & signal chart",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/09-visor-expression-chart.jpg",
+          "caption": "Канон (с. 305): Лон физически не улыбается. 12 состояний через наклон головы, диаметр радужек и цвет: Покой, Слушание, Речь/свист, Колыбельная, Фокус, Термоскан, Маяк тележки, Внимание, Экран активен, Конфликт MOAG, Низкий заряд, Сон.",
+          "caption_en": "Canon (p. 305): fixed non-smiling mouth slit. 12 states: 01 Neutral · 02 Listening · 03 Speech/Whistle · 04 Lullaby · 05 Focus · 06 Thermal · 07 Cart Link · 08 Caution · 09 Chest Active · 10 MOAG Conflict · 11 Low Power · 12 Sleep."
+        }
+      ]
+    },
+    {
+      "section": "Грудной отсек и интерфейс",
+      "title": "Грудной диагностический отсек и магнитная крышка 1:1",
+      "title_en": "Diagnostic bay & matched magnetic cover",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/14-macro-chest-bay-matched-cover.jpg",
+          "caption": "Съёмная вертикальная магнитная крышка с карбоновой подкладкой точно 1:1 к проёму (с. 73), 4.8\" кобальтовый OLED с моделью Station V2, карта MOAG-Link (с. 305) и 3 ключа J1/J2/J3.",
+          "caption_en": "Exact 1:1 magnetic carbon-lined cover held in hand (p. 73), 4.8\" cobalt Station V2 OLED, removable MOAG-Link card (p. 305) and blind-mate ports J1/J2/J3."
+        }
+      ]
+    },
+    {
+      "section": "Грудной отсек и интерфейс",
+      "title": "Интерфейсы кобальтового экрана (Station V2)",
+      "title_en": "Cobalt OLED interface suite (Station V2)",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/15-chest-fui-stationv2-screens.jpg",
+          "caption": "6 рабочих экранов ОС на базе утверждённой 3D-модели Station V2: корень меню, 3D-карта II уровня, тепловой оверлей III уровня (с. 74, 132), реестр детей (с. 129), статус MOAG-Link и 6 ячеек батареи.",
+          "caption_en": "Six utilitarian cobalt OLED screens built on approved Station V2 3D geometry: Root OS, Level II map, Level III thermal signatures (pp. 74, 132), Nursery Roster, MOAG-Link isolation and 6-cell telemetry."
+        }
+      ]
+    },
+    {
+      "section": "Инструменты и привод",
+      "title": "Выдвижная боковая щётка в работе (с. 45)",
+      "title_en": "Side-flank telescopic shoe brush in action",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/04-macro-chest-brush-ports.jpg",
+          "crop": [
+            692,
+            0,
+            1376,
+            768
+          ],
+          "caption": "Правая боковая дверца откидывается назад на 95°, 2-секционный титановый рычаг выдвигается вперёд на 160 мм и чистит туфлю круглой щёткой из конского волоса с медным быстросъёмом.",
+          "caption_en": "Right-flank door pivots 95° rearward; 2-stage brushed-titanium arm extends 160 mm forward into the hands’ working zone with rotary horsehair cup-brush (p. 45)."
+        }
+      ]
+    },
+    {
+      "section": "Инструменты и привод",
+      "title": "Боковые отсеки: уборка (справа) и уход за детьми (слева)",
+      "title_en": "Dual utility bays · clean & nursery",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/08-macro-utility-drawers-clean-nursery.jpg",
+          "caption": "Синхронизированное хранение: слева в кадре (правый бок робота) — сложенный 2-секционный рычаг щётки, микропылесос, ролик и био-спрей; справа (левый бок) — UV-C капсула с 2 сосками, салфетки 37 °C, термозонд, отвёртка (с. 33) и маячок тележки (с. 228).",
+          "caption_en": "Synchronized stowage: Clean & Groom bay (left) with folded 2-stage brush arm, crumb vac, lint roller & bio-mist; Nursery & Micro-Repair bay (right) with UV-C twin-pacifier pod, 37 °C wipes, thermal probe, watchmaker driver (p. 33) & cart beacon (p. 228)."
+        }
+      ]
+    },
+    {
+      "section": "Инструменты и привод",
+      "title": "Нижний привод, батарея, гироскоп и 7-DOF руки",
+      "title_en": "Lower keel drivetrain & compliant arms",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/05-macro-drivetrain-power-cmg.jpg",
+          "caption": "Нижний отсек (люк 65°): 6-ячеечная батарея, сферический гироскоп 9 000 об/мин, вольфрамовый противовес и мотор-колёса Ø180 мм.",
+          "caption_en": "Lower keel (65° hatch): hot-swap 6-cell solid-state pack, 9,000 RPM spherical CMG gyro, tungsten ballast and Ø180 mm hub motors."
+        },
+        {
+          "file": "panels/06-macro-bionic-arm-hand.jpg",
+          "caption": "7-DOF руки с SEA-приводами, мягкой накладкой предплечья для ребёнка и тёплыми силиконовыми подушечками ладоней.",
+          "caption_en": "7-DOF compliant childcare arms: coaxial SEA shoulders, cushioned inner forearm cradle and warm micro-ribbed silicone palm pads."
+        }
+      ]
+    },
+    {
+      "section": "Инструменты и привод",
+      "title": "Рабочие позы и кинематика",
+      "title_en": "Operational postures & articulation",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/13-kinematics-action-postures.jpg",
+          "caption": "Четыре типовых режима: спокойное ожидание, мелкий ремонт ящика часовой отвёрткой (с. 33), сопровождение грузовой тележки (с. 228) и сон на индукционной зарядке.",
+          "caption_en": "Four operational states: neutral standby, drawer repair with watchmaker screwdriver (p. 33), cargo-trolley escort (p. 228) and inductive sleep dock."
+        }
+      ]
+    },
+    {
+      "section": "Материалы и состояния",
+      "title": "Материалы, фактуры и свет локаций",
+      "title_en": "Materials, finish & station lighting",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/12-materials-lighting-study.jpg",
+          "caption": "Шесть PBR-образцов отделки (тёплая керамика, сапфировый визор, брашованный титан, тёплый силикон, карбон, полиуретан колёс) в трёх световых средах станции.",
+          "caption_en": "Six calibrated PBR material swatches tested across Level II daylight, residential warm evening and lower-deck technical lighting."
+        }
+      ]
+    },
+    {
+      "section": "Материалы и состояния",
+      "title": "Три уровня износа и повреждений",
+      "title_en": "Wear & damage continuity",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/10-damage-wear-variants.jpg",
+          "caption": "Стадия 1 — чистый заводской корпус; Стадия 2 — бытовые потёртости и сколы; Стадия 3 — боевое/аварийное повреждение с обнажением реальных титановых узлов и медного радиатора.",
+          "caption_en": "Three continuity tiers: factory nursery sheen, lived-in scuffs and heavy damage exposing verified titanium bulkheads and copper internals."
+        }
+      ]
+    },
+    {
+      "section": "Сцены",
+      "title": "Утро в детской каюте",
+      "title_en": "Nursery morning",
+      "kind": "scene",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/18-scene-nursery-daylight.jpg",
+          "caption": "Дневной свет галереи II уровня: серийный Лон без платка аккуратно складывает детскую кофточку на бортик кроватки.",
+          "caption_en": "Level II morning daylight. The scarf-free serial unit stands upright beside the birch crib, folding a toddler cardigan over the rail."
+        }
+      ]
+    },
+    {
+      "section": "Сцены",
+      "title": "Сопровождение грузовой тележки",
+      "title_en": "Corridor escort",
+      "kind": "scene",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/19-scene-corridor-cart.jpg",
+          "caption": "Коридор II уровня: автономная грузовая тележка следует на дистанции 2 м по оптическому маячку на боку Лона (с. 228).",
+          "caption_en": "Level II residential gallery. An autonomous cargo trolley tracks Lon’s side optical beacon two meters behind with nursery linens (p. 228)."
+        }
+      ]
+    },
+    {
+      "section": "Сцены",
+      "title": "Ночная диагностика",
+      "title_en": "Night diagnostic",
+      "kind": "scene",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/20-scene-night-diagnostic.jpg",
+          "caption": "Технический коридор нижнего уровня: снятая 1:1 крышка в правой руке, открытый кобальтовый экран Station V2 и слот карты MOAG-Link (с. 73–74, 305).",
+          "caption_en": "Lower-deck corridor at night. Lon holds his detached carbon-lined chest cover while the cobalt Station V2 hologram lights his torso (pp. 73–74, 305)."
+        }
+      ]
+    }
+  ],
+  "passport_label": "Паспорт робота",
+  "video_sheet_page": 2,
+  "video_sheet_download_name": "LON-06-AI-Video-Character-Sheet.jpg"
+}

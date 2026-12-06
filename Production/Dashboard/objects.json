@@ -4021,6 +4021,20 @@
       "button_label": "Открыть пакет"
     },
     {
+      "id": "robot-passport-template",
+      "title": "Паспорт робота · шаблон",
+      "path": "robots/passport-template",
+      "group": "robots",
+      "task_ids": [
+        "lon"
+      ],
+      "summary": "Руководство (10 стр. PDF), ZIP-комплект (18 файлов) и эталон Лона",
+      "image": "robots/lon/passport/images/02-1.jpg",
+      "body_file": "Production/Dashboard/robot_passport_template_body.html",
+      "label": "Для продюсеров",
+      "button_label": "Открыть шаблон"
+    },
+    {
       "id": "robot-scale",
       "title": "Персонажи и роботы: масштаб",
       "path": "robots/scale",

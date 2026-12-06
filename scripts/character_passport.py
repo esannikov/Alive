@@ -19,10 +19,13 @@ def tile(image, title, show_caption):
 
 
 def navigation(book):
-    links = [('portrait', 'Основной портрет'), *((key, title) for title, key in book['sections'].items()),
-             ('casting', 'Кастинг')]
+    label = book.get('passport_label', 'Паспорт персонажа')
+    tail_label = 'Варианты' if label == 'Паспорт робота' else 'Кастинг'
+    head_label = 'Основной образ' if label == 'Паспорт робота' else 'Основной портрет'
+    links = [('portrait', head_label), *((key, title) for title, key in book['sections'].items()),
+             ('casting', tail_label)]
     return ('<nav class="categories passport-nav" aria-label="Содержание карточки">'
-            f'<strong class="mono">Паспорт персонажа</strong>'
+            f'<strong class="mono">{escape(label)}</strong>'
             + ''.join(f'<a class="category" href="#{escape(key)}">{escape(title)}</a>' for key, title in links)
             + '</nav>')
 
@@ -59,12 +62,23 @@ def render(book, novel_url):
     for item in book["novel"]:
         pages = ", ".join(f'<a href="{escape(novel_url)}#page={n}">{n}</a>' for n in item["pages"])
         citations.append(f'<li><p>{escape(item["text"])}</p><small>Стр. {pages}</small></li>')
+    label = book.get('passport_label', 'Паспорт персонажа')
+    head_alt = 'Основной образ' if label == 'Паспорт робота' else 'Основной портрет'
+    meta_second = book.get('specs') or (book.get('age') or '').lower()
+    extra_btn = ''
+    vpage = book.get('video_sheet_page')
+    if vpage:
+        vsheet = next((p for p in book['pages'] if p['number'] == vpage and p.get('images')), None)
+        if vsheet:
+            dl = escape(book.get('video_sheet_download_name') or 'AI-Video-Character-Sheet.jpg', quote=True)
+            vsrc = 'passport/' + escape(vsheet['images'][0]['src'], quote=True)
+            extra_btn = f' <a class="quiet-link" href="{vsrc}" download="{dl}">Лист 0°/45°/90°/180° для видео-ИИ ↓</a>'
     return f'''<div class="character-passport"><section id="portrait" class="passport-intro">
-<figure>{photo(master['src'],'Основной портрет',master['w'],master['h'],primary=True)}</figure>
-<div class="passport-bio"><p class="mono passport-label"><strong>Паспорт персонажа</strong></p><h1>{escape(book['name'])}</h1>
-<p class="passport-role">{escape(' · '.join(filter(None, (book['role'], book['age'].lower()))))}</p><p class="passport-description">{escape(book['identity'])}</p>
+<figure>{photo(master['src'],head_alt,master['w'],master['h'],primary=True)}</figure>
+<div class="passport-bio"><p class="mono passport-label"><strong>{escape(label)}</strong></p><h1>{escape(book['name'])}</h1>
+<p class="passport-role">{escape(' · '.join(filter(None, (book['role'], meta_second))))}</p><p class="passport-description">{escape(book['identity'])}</p>
 <details class="passport-source"><summary>По роману</summary><ul>{''.join(citations)}</ul></details>
-<a class="button passport-pdf" href="{pdf}" download>Скачать PDF <span class="mono">EN ↓</span></a></div></section>
+<a class="button passport-pdf" href="{pdf}" download>Скачать PDF <span class="mono">EN ↓</span></a>{extra_btn}</div></section>
 {''.join(sections)}</div>
 <dialog id="passport-zoom" aria-label="Фотография крупным планом"><div class="dialog-toolbar">
 <button type="button" data-step="-1" aria-label="Предыдущий кадр">←</button><button type="button" data-step="1" aria-label="Следующий кадр">→</button>

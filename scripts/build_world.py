@@ -210,8 +210,13 @@ def build():
         if passport.is_file():
             book = json.loads(passport.read_text())
             passport_nav = character_passport.navigation(book)
-            passport_body = character_passport.render(book, f'https://raw.githubusercontent.com/esannikov/Alive/{registry["assets"][0]["source_commit"]}/Sources/ALIVE.pdf') + '<h2 id="casting">Кастинг</h2>'
-            passport_body += '<p><a class="quiet-link" href="../base-girls/">Кастинговый резерв ↗</a></p>'
+            is_robot = o.get('group') == 'robots' or book.get('passport_label') == 'Паспорт робота'
+            tail_heading = 'Галерея вариантов' if is_robot else 'Кастинг'
+            passport_body = character_passport.render(book, f'https://raw.githubusercontent.com/esannikov/Alive/{registry["assets"][0]["source_commit"]}/Sources/ALIVE.pdf') + f'<h2 id="casting">{tail_heading}</h2>'
+            if is_robot:
+                passport_body += '<p><a class="quiet-link" href="../passport-template/">Шаблон и руководство паспорта робота ↗</a></p>'
+            else:
+                passport_body += '<p><a class="quiet-link" href="../base-girls/">Кастинговый резерв ↗</a></p>'
             if package_link:
                 passport_body += package_link
             passport_assets = (f'<link rel="stylesheet" href="@ROOT@{asset_version("passport.css")}">'
