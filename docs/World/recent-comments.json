@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:58:18.294443+00:00",
+  "generatedAt": "2026-12-08T19:01:03.238328+00:00",
   "items": [
+    {
+      "id": "DC_kwDOVCLQyc4BNNmu",
+      "page": "characters/senka/",
+      "title": "Сенька",
+      "author": "ElenaAlive",
+      "createdAt": "2026-12-08T19:00:39Z",
+      "excerpt": "senka008 - у нас нет Сеньки. Они еще и задвоились. Плюс, неверно опреден его возраст. Ему не 12 Точного возраста в книге нет. Про Сеньку, брата Риты, сказано так: младший брат, «вихрастый», единственный мальчишка на девчачьей Овальной базе, всё время сидит…",
+      "url": "https://github.com/esannikov/Alive/discussions/312#discussioncomment-20240814"
+    },
     {
       "id": "DC_kwDOVCLQyc4BNNl0",
       "page": "characters/senka/",
@@ -37,15 +46,6 @@
       "createdAt": "2026-11-27T15:07:34Z",
       "excerpt": "frik031 - тоже хорош",
       "url": "https://github.com/esannikov/Alive/discussions/288#discussioncomment-19954319"
-    },
-    {
-      "id": "DC_kwDOVCLQyc4BMHqE",
-      "page": "creatures/friki/",
-      "title": "Фрики",
-      "author": "ElenaAlive",
-      "createdAt": "2026-11-27T15:06:50Z",
-      "excerpt": "frik016- очень крутой",
-      "url": "https://github.com/esannikov/Alive/discussions/288#discussioncomment-19954308"
     }
   ],
   "discussionNumbers": {
@@ -517,10 +517,10 @@
       "last": null
     },
     "characters/senka/": {
-      "messageCount": 1,
+      "messageCount": 2,
       "last": {
         "author": "ElenaAlive",
-        "createdAt": "2026-12-08T18:57:54Z"
+        "createdAt": "2026-12-08T19:00:39Z"
       }
     },
     "characters/senka/reference.html": {
