@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T23:09:27.167209+00:00",
+  "generatedAt": "2026-12-08T18:58:18.294443+00:00",
   "items": [
+    {
+      "id": "DC_kwDOVCLQyc4BNNl0",
+      "page": "characters/senka/",
+      "title": "Сенька",
+      "author": "ElenaAlive",
+      "createdAt": "2026-12-08T18:57:54Z",
+      "excerpt": "senka008 - У нас нет Сеньки, караул. Ну точнее вот он, но отдельно его нет.",
+      "url": "https://github.com/esannikov/Alive/discussions/312#discussioncomment-20240756"
+    },
     {
       "id": "DC_kwDOVCLQyc4BMHsI",
       "page": "creatures/friki/",
@@ -37,18 +46,10 @@
       "createdAt": "2026-11-27T15:06:50Z",
       "excerpt": "frik016- очень крутой",
       "url": "https://github.com/esannikov/Alive/discussions/288#discussioncomment-19954308"
-    },
-    {
-      "id": "DC_kwDOVCLQyc4BMHXH",
-      "page": "styles/alc-11/",
-      "title": "Органическая научная фантастика",
-      "author": "ElenaAlive",
-      "createdAt": "2026-11-27T14:09:30Z",
-      "excerpt": "У меня этот стиль в фаворитах точно",
-      "url": "https://github.com/esannikov/Alive/discussions/184#discussioncomment-19953095"
     }
   ],
   "discussionNumbers": {
+    "characters/senka/": 312,
     "creatures/friki/": 288,
     "styles/alc-11/": 184,
     "styles/alc-15/": 285,
@@ -516,8 +517,11 @@
       "last": null
     },
     "characters/senka/": {
-      "messageCount": 0,
-      "last": null
+      "messageCount": 1,
+      "last": {
+        "author": "ElenaAlive",
+        "createdAt": "2026-12-08T18:57:54Z"
+      }
     },
     "characters/senka/reference.html": {
       "messageCount": 0,
