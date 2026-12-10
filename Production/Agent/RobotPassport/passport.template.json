@@ -1,0 +1,366 @@
+{
+  "slug": "[robot-slug]",
+  "name": "[Название робота · модель]",
+  "name_en": "[Robot Name]",
+  "subtitle_en": "[MODEL CODE · Role · Height cm]",
+  "footer_en": "[Robot Name (MODEL CODE)]",
+  "role": "[Назначение робота на станции]",
+  "specs": "[В × Ш × Г мм · масса кг · привод · батарея]",
+  "identity": "[Ключевые опознавательные признаки корпуса, сенсоров, швов, инструментов и экрана]",
+  "about_en": "[Short canonical description and visual invariants for the English PDF cover]",
+  "pdf": "ALIVE-[RobotName]-Robot-Passport-EN.pdf",
+  "video_sheet_page": 2,
+  "video_sheet_download_name": "[MODEL-CODE]-AI-Video-Character-Sheet.jpg",
+  "height": {
+    "unit": "cm",
+    "value": 118,
+    "source": "[Источник или постановочная оценка высоты]"
+  },
+  "sections": {
+    "Внешность и масштаб": "appearance",
+    "Чертежи и конструкция": "construction",
+    "Голова и сигналы": "head",
+    "Грудной отсек и интерфейс": "chest",
+    "Инструменты и привод": "tools",
+    "Материалы и состояния": "materials",
+    "Сцены": "scenes"
+  },
+  "novel": [
+    {
+      "pages": [1],
+      "text": "[Подтверждённый факт из Sources/ALIVE.pdf с точным номером страницы]"
+    }
+  ],
+  "pages": [
+    {
+      "section": "Внешность и масштаб",
+      "title": "Основной образ",
+      "title_en": "Master portrait",
+      "kind": "cover",
+      "show_captions": false,
+      "images": [
+        {
+          "file": "panels/01-master.png",
+          "cover_bleed": true,
+          "caption": "[Утверждённый облик и код референса]",
+          "caption_en": "[Approved visual master reference]"
+        }
+      ]
+    },
+    {
+      "section": "Внешность и масштаб",
+      "title": "Поворотная карта для видео-ИИ (0° / 45° / 90° / 180°)",
+      "title_en": "AI video turnaround sheet",
+      "kind": "sheet",
+      "show_captions": true,
+      "note": "Чистый безтекстовый референс 16:9 для прямой подачи на вход видеогенеративных нейросетей.",
+      "images": [
+        {
+          "file": "panels/02-turnaround.jpg",
+          "caption": "Чистый 16:9 разворот без подписей и рамок: 0° анфас, 45° три четверти, 90° профиль, 180° спина.",
+          "caption_en": "Zero-text 16:9 identity turnaround ready for video generation: 0° front, 45° three-quarter, 90° profile, 180° back."
+        }
+      ]
+    },
+    {
+      "section": "Внешность и масштаб",
+      "title": "Силуэт и ростовая шкала",
+      "title_en": "Standing silhouette & scale",
+      "kind": "figure",
+      "show_captions": false,
+      "caption_en": "[Aligned front, profile and rear views on datum scale with principal dimensions]",
+      "images": [
+        {
+          "file": "panels/02-turnaround.jpg",
+          "crop": [0, 0, 440, 768],
+          "span_px": [50, 710],
+          "caption": "Анфас (0°)",
+          "caption_en": "Front"
+        },
+        {
+          "file": "panels/02-turnaround.jpg",
+          "crop": [720, 0, 945, 768],
+          "span_px": [50, 710],
+          "caption": "Профиль (90°)",
+          "caption_en": "Profile"
+        },
+        {
+          "file": "panels/02-turnaround.jpg",
+          "crop": [940, 0, 1365, 768],
+          "span_px": [50, 710],
+          "caption": "Со спины (180°)",
+          "caption_en": "Back"
+        }
+      ]
+    },
+    {
+      "section": "Внешность и масштаб",
+      "title": "Масштаб рядом с персонажами",
+      "title_en": "Human scale & ergonomics",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/04-scale-lineup.jpg",
+          "caption": "[Сравнение масштаба робота с целевыми персонажами на одной плоскости пола]",
+          "caption_en": "[Human scale lineup on shared floor plane with active workload posture]"
+        }
+      ]
+    },
+    {
+      "section": "Чертежи и конструкция",
+      "title": "Ортогональные чертежи и габариты (мм)",
+      "title_en": "Orthographic blueprint & envelopes",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/05-blueprint-orthos.jpg",
+          "caption": "[Описание пяти ортогональных проекций и кинематики люков/инструментов]",
+          "caption_en": "[Five-view orthographic drafting plate with principal dimensions and door/tool envelopes]",
+          "blueprint_tags": [
+            [0.15, 0.035, "01 FRONT", "#242c28"],
+            [0.36, 0.035, "02 SIDE", "#242c28"],
+            [0.56, 0.025, "03 TOP", "#242c28"],
+            [0.56, 0.63, "04 UNDERSIDE", "#8b5141"],
+            [0.82, 0.21, "05 SECTION A–A", "#242c28"]
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Чертежи и конструкция",
+      "title": "Внутренняя компоновка и сагиттальный разрез",
+      "title_en": "Internal architecture & sagittal cutaway",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/06-cutaway-3q.jpg",
+          "caption": "[Общий разрез: рама, шпангоуты, процессор и отсеки]",
+          "caption_en": "[Full three-quarter cutaway: internal frame, bulkheads, core and bays]"
+        },
+        {
+          "file": "panels/06-cutaway-sagittal.jpg",
+          "caption": "[Сагиттальный разрез: доступ к памяти, питание и стабилизация]",
+          "caption_en": "[Sagittal section: service access, power pack and balance core]"
+        }
+      ]
+    },
+    {
+      "section": "Чертежи и конструкция",
+      "title": "Силовая схема и устойчивость под нагрузкой",
+      "title_en": "Load path & stability physics",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/07-blueprint-physics.jpg",
+          "caption": "[Передача нагрузки, противовес, центр мас и запас устойчивости]",
+          "caption_en": "[Load path, center-of-mass shift, ballast and static anti-tip safety factor]"
+        }
+      ]
+    },
+    {
+      "section": "Чертежи и конструкция",
+      "title": "Взрыв-схема сервисной разборки",
+      "title_en": "Modular service disassembly",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/08-exploded.jpg",
+          "caption": "[Сервисная разборка 1:1 по реальным осям снятия узлов]",
+          "caption_en": "[Strict 1:1 modular service disassembly along real extraction axes]"
+        }
+      ]
+    },
+    {
+      "section": "Голова и сигналы",
+      "title": "Процессорный блок, сенсоры и акустика",
+      "title_en": "Cranial compute core, optics & acoustics",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/09-head-anatomy.jpg",
+          "caption": "[Процессорный блок МОАГ, оптика и расположение акустики/охлаждения]",
+          "caption_en": "[MOAG-standard compute core, optics and isolated acoustics]"
+        }
+      ]
+    },
+    {
+      "section": "Голова и сигналы",
+      "title": "Карта выражений и сигналов",
+      "title_en": "Visor expression & signal chart",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/10-signals-chart.jpg",
+          "caption": "[Единая матрица визуальных состояний и ограничений канона]",
+          "caption_en": "[Authoritative visual state matrix and canonical performance rules]"
+        }
+      ]
+    },
+    {
+      "section": "Грудной отсек и интерфейс",
+      "title": "Сервисный отсек и крышка 1:1",
+      "title_en": "Diagnostic bay & matched cover",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/11-chest-bay.jpg",
+          "caption": "[Снятая крышка 1:1, внутренний дисплей, карта связи и сервисные порты]",
+          "caption_en": "[Exact 1:1 removable cover, recessed display, comms card and keyed service ports]"
+        }
+      ]
+    },
+    {
+      "section": "Грудной отсек и интерфейс",
+      "title": "Интерфейсы экрана (Station V2)",
+      "title_en": "Display interface suite (Station V2)",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/12-fui-screens.jpg",
+          "caption": "[6 рабочих экранов ОС на базе утверждённой 3D-модели Station V2]",
+          "caption_en": "[Six utilitarian OS screens built on approved Station V2 3D geometry]"
+        }
+      ]
+    },
+    {
+      "section": "Инструменты и привод",
+      "title": "Главный инструмент в работе",
+      "title_en": "Primary tool kinematics in action",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/13-tool-action.jpg",
+          "caption": "[Рабочая фаза инструмента, угол открытия дверцы и точка контакта]",
+          "caption_en": "[Active deployment stroke, door swing angle and object contact geometry]"
+        }
+      ]
+    },
+    {
+      "section": "Инструменты и привод",
+      "title": "Отсеки хранения (синхронизированная укладка)",
+      "title_en": "Modular utility bays · stowed state",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/14-utility-bays.jpg",
+          "caption": "[Синхронизированное укладывание того же инструмента и вспомогательных кассет]",
+          "caption_en": "[Synchronized stowage matching the exact hinge, arm and tool head from sheet 13]"
+        }
+      ]
+    },
+    {
+      "section": "Инструменты и привод",
+      "title": "Привод, батарея и манипуляторы",
+      "title_en": "Drivetrain, power pack & manipulators",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/15-drivetrain.jpg",
+          "caption": "[Ходовая часть, батарея, гироскоп и упоры]",
+          "caption_en": "[Drivetrain, hot-swap battery pack, stabilization and hub motors]"
+        },
+        {
+          "file": "panels/15-manipulator.jpg",
+          "caption": "[Кинематика рук/захватов и контактные накладки]",
+          "caption_en": "[Manipulator joints, tendon routing and contact pads]"
+        }
+      ]
+    },
+    {
+      "section": "Инструменты и привод",
+      "title": "Рабочие позы и кинематика",
+      "title_en": "Operational postures & articulation",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/16-postures.jpg",
+          "caption": "[Четыре ключевых рабочих состояния в одном масштабе]",
+          "caption_en": "[Four core operational postures at unified scale]"
+        }
+      ]
+    },
+    {
+      "section": "Материалы и состояния",
+      "title": "Материалы, фактуры и свет локаций",
+      "title_en": "Materials, finish & station lighting",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/17-materials-lighting.jpg",
+          "caption": "[PBR-образцы материалов и проверка в трёх световых средах станции]",
+          "caption_en": "[Calibrated PBR swatches across three station lighting environments]"
+        }
+      ]
+    },
+    {
+      "section": "Материалы и состояния",
+      "title": "Уровни износа и повреждений",
+      "title_en": "Wear & damage continuity",
+      "kind": "sheet",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/18-damage-tiers.jpg",
+          "caption": "[Три стадии: заводской вид, бытовой износ и повреждение с обнажением реальных узлов]",
+          "caption_en": "[Three continuity tiers: factory finish, lived-in scuffs and exposed internal structure]"
+        }
+      ]
+    },
+    {
+      "section": "Сцены",
+      "title": "[Сцена 1 · дневная локация]",
+      "title_en": "[Scene 1 title]",
+      "kind": "scene",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/19-scene-1.jpg",
+          "caption": "[Описание сцены 1, света и микродвижения]",
+          "caption_en": "[Concise English caption for cinema still 1]"
+        }
+      ]
+    },
+    {
+      "section": "Сцены",
+      "title": "[Сцена 2 · движение / коридор]",
+      "title_en": "[Scene 2 title]",
+      "kind": "scene",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/20-scene-2.jpg",
+          "caption": "[Описание сцены 2, взаимодействия и локации]",
+          "caption_en": "[Concise English caption for cinema still 2]"
+        }
+      ]
+    },
+    {
+      "section": "Сцены",
+      "title": "[Сцена 3 · ночной / технический свет]",
+      "title_en": "[Scene 3 title]",
+      "kind": "scene",
+      "show_captions": true,
+      "images": [
+        {
+          "file": "panels/21-scene-3.jpg",
+          "caption": "[Описание сцены 3, сервисного или ночного режима]",
+          "caption_en": "[Concise English caption for cinema still 3]"
+        }
+      ]
+    }
+  ]
+}

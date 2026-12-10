@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Паспорт робота · шаблон · ALIVE</title><meta name="description" content="Визуальная разработка ALIVE: персонажи, корабль, материалы и постоянные коды изображений."><link rel="stylesheet" href="../../site.css?v=8d4026959d97"><link rel="preload" href="../../fonts/Onest-Variable.ttf" as="font" type="font/ttf" crossorigin><script defer src="../../data.js?v=256ec09adfde"></script><script defer src="../../site.js?v=7c210e4b2cac" id="world-script"></script><script defer src="../../votes.js?v=3476ccd1f586"></script></head><body data-root="../../" data-page="catalog"><a class="skip-link" href="#main">К содержимому</a><header class="mobile-bar"><a href="../../index.html">ALIVE</a><button id="menu-toggle" aria-controls="navigation" aria-expanded="false">Разделы</button></header><noscript><nav class="fallback-navigation"><a href="../../index.html">Обзор</a><a href="../../catalog.html">Каталог</a><a href="../../../ProductionFlow/">План</a></nav></noscript><aside class="sidebar" id="navigation"><a class="brand" href="../../index.html">ALIVE<span class="brand-sub mono">Разработка мира</span></a><nav class="primary" aria-label="Основная навигация"><a href="../../index.html">Обзор</a><a href="../../work.html">В разработке</a><a href="../../catalog.html" aria-current="page">Каталог</a></nav><nav class="categories" aria-label="Разделы мира"><a class="category " href="../../catalog.html#people">Персонажи и костюмы</a><a class="category " href="../../catalog.html#style">Художественная система</a><a class="category current" href="../../catalog.html#robots">Роботы</a><a class="category " href="../../catalog.html#station">Станция и пространство</a><a class="category " href="../../catalog.html#world">Устройство мира</a><a class="category " href="../../catalog.html#locations">Локации</a><a class="category " href="../../catalog.html#props">Транспорт и предметы</a><a class="category " href="../../catalog.html#screens">Экраны и доступ</a><a class="category " href="../../catalog.html#signs">Эмблемы и символы</a><a class="category " href="../../catalog.html#life">Вирус и живые существа</a><a class="category " href="../../catalog.html#sound">Звуковая среда</a><a class="category " href="../../catalog.html#delivery">Сцены и общий атлас</a><a class="category " href="../../clothing/">Одежда</a></nav><a class="flow-link mono" href="../../../ProductionFlow/">ProductionFlow <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></aside><div class="page"><header class="utility"><div class="breadcrumbs"><a href="../../index.html">ALIVE</a><span>/</span><span>Паспорт робота · шаблон</span></div><form class="search-form" role="search" action="../../search.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input name="q" id="global-search" type="search" placeholder="Имя, код, предмет…" aria-label="Поиск по миру" autocomplete="off"><button type="submit" aria-label="Найти"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button></form></header><main id="main" tabindex="-1"><link rel="stylesheet" href="../../characters/final-package/package.css">
+<div class="package-proposal">
+  <header class="package-heading">
+    <p class="mono" style="margin-bottom:.5rem">ALIVE · СТАНДАРТ РОБОТОТЕХНИКИ</p>
+    <h1>Паспорт робота:<br>шаблон и руководство</h1>
+    <p class="package-meta">Редакция R1 · 6 декабря 2026 · 7 разделов · 21 лист · эталон: серийный Лон (LON-06 Mk.II)</p>
+    <p class="package-intro">Единый переносимый комплект для серийного производства паспортов всех роботов мира ALIVE — по дизайну и скриптам утверждённого стандарта Character Passport. Из одного набора чистых рендеров и чертежей собирает англоязычный PDF (1000×625 pt), русскоязычную автономную HTML-картку и реестр SHA-256.</p>
+    <div class="package-actions">
+      <a class="button primary-button" href="Robot_Passport_Guide_RU.pdf" target="_blank" rel="noopener">Открыть руководство · PDF (RU, 10 стр.) ↗</a>
+      <a class="button primary-button" href="ALIVE-Robot-Passport-Kit.zip" download>Скачать рабочий комплект · ZIP (18 файлов) ↓</a>
+      <a class="quiet-link" href="../lon/">Эталон · паспорт серийного Лона ↗</a>
+      <a class="quiet-link" href="https://gingers.media/alive/plan/#w=KPP-R136&amp;m=MAT-work-5858a74b2a6e6839557a" target="_blank" rel="noopener">Согласовать в трекере (KPP-R136) ↗</a>
+    </div>
+  </header>
+
+  <div class="package-decision">
+    <strong>Предмет согласования (KPP-R136 · Паспорт: роботы)</strong>
+    <p>Обновлённый производственный стандарт паспорта робота: 10-страничное иллюстрированное руководство A4 (RU) с разбором каждого раздела на реальном паспорте серийного Лона, 18-файловый ZIP-комплект с промптами, скриптами сборки/проверки и эталонами среды, а также готовый веб- и PDF-паспорт серийного Лона (<a href="../lon/">World/robots/lon/</a>).</p>
+  </div>
+
+  <section class="package-delivery" id="kit-contents">
+    <h2>Что входит в рабочий комплект (ALIVE-Robot-Passport-Kit.zip · 18 файлов)</h2>
+    <div class="package-file">
+      <span class="mono">GUIDE</span>
+      <div>
+        <h3>Иллюстрированное руководство (RU, A4, 10 стр.)</h3>
+        <p><a href="Robot_Passport_Guide_RU.pdf" target="_blank" rel="noopener">Robot_Passport_Guide_RU.pdf</a> и <code>README.md</code> — полный разбор всех 7 разделов, таблица масштабирования по классу робота (18–21 / 10–14 / 6–9 листов) и чек-лист приёмки.</p>
+      </div>
+    </div>
+    <div class="package-file">
+      <span class="mono">PROMPTS</span>
+      <div>
+        <h3>Промпты и инженерный QC-чек-лист</h3>
+        <p><code>PROMPTS.md</code> — рабочие рецепты для всех типов листов (чистый 16:9 turnaround для видео-ИИ, линейка с людьми, чертежи тушью на ватмане без текста, разрезы, процессор МОАГ, 12-состоянный визор, FUI на базе Station V2, синхронная пара «действие ↔ ниша», 3 кинокадра ALIVE Cinema Still); <code>REVIEW.md</code> — 9 обязательных проверок до сдачи.</p>
+      </div>
+    </div>
+    <div class="package-file">
+      <span class="mono">SCRIPTS</span>
+      <div>
+        <h3>Скрипты сборки, нарезки и автоматической проверки</h3>
+        <p><code>build_passport.py</code> (ReportLab 1000×625 pt PDF + manifest + World/portable экспорт), <code>render_card.py</code> + <code>card.html</code> (автономная RU HTML-картка), <code>slice_turnaround.py</code> (автоматический расчёт <code>crop</code> и <code>span_px</code> без попадания соседних кадров), <code>verify_passport.py</code> (проверка PDF, SHA-256, размеров и ссылок), <code>package_kit.py</code>, <code>requirements.txt</code>.</p>
+      </div>
+    </div>
+    <div class="package-file">
+      <span class="mono">JSON</span>
+      <div>
+        <h3>Шаблоны и реальный заполненный пример Лона</h3>
+        <p>Чистые <code>brief.template.json</code> и <code>passport.template.json</code>, а также рабочие примеры из серийного Лона: <code>examples/lon-serial.brief.json</code>, <code>examples/lon-serial.book.json</code> и <code>examples/lon-serial.prompts-manifest.json</code>.</p>
+      </div>
+    </div>
+    <div class="package-file">
+      <span class="mono">REFS</span>
+      <div>
+        <h3>Встроенные визуальные эталоны мира ALIVE</h3>
+        <p><code>references/station-v2-orbit.jpg</code> (утверждённая 3D-модель станции <strong>Station V2</strong> для всех будущих FUI-экранов) и <code>references/lon017-studio-light.jpg</code> (эталон студийной циклорамы, керамики и брашованного титана).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="package-delivery" id="passport-structure">
+    <h2>Структура полного паспорта робота (7 разделов · 21 лист)</h2>
+    <div class="package-table-wrap">
+      <table>
+        <thead>
+          <tr><th>Раздел</th><th>Листы</th><th>Содержание и ключевая проверка</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1. Внешность и масштаб</strong></td><td>1–4</td><td>Обложка-мастер, чистый 16:9 turnaround <code>0°/45°/90°/180°</code> для видео-ИИ, программная шкала <code>0–H см</code> и линейка с персонажами.</td></tr>
+          <tr><td><strong>2. Чертежи и конструкция</strong></td><td>5–8</td><td>5-видовой ортогональный чертёж на ватмане (векторные теги поверх чистой графики), общий/сагиттальный разрезы, силовая схема нагрузки, взрыв-схема 1:1.</td></tr>
+          <tr><td><strong>3. Голова и сигналы</strong></td><td>9–10</td><td>Процессорный блок МОАГ (диск памяти + CPU + радиатор, без пустого купола), чистая оптика, боковая акустика и единая 12-состоянная карта визора.</td></tr>
+          <tr><td><strong>4. Грудной отсек и FUI</strong></td><td>11–12</td><td>Снятая крышка строго 1:1 в руке, карта связи, порты с физическими ключами и 6 экранов ОС на базе <code>Station V2</code>.</td></tr>
+          <tr><td><strong>5. Инструменты и привод</strong></td><td>13–16</td><td>Главный инструмент в работе, синхронная укладка в отсеках (та же петля и рычаг), шасси/батарея/руки и 4 рабочие позы.</td></tr>
+          <tr><td><strong>6. Материалы и состояния</strong></td><td>17–18</td><td>6 PBR-образцов в 3 световых средах станции и 3 уровня износа с обнажением реальных внутренних узлов.</td></tr>
+          <tr><td><strong>7. Проверочные сцены</strong></td><td>19–21</td><td>Три тёмных киноразворота <code>ALIVE Cinema Still</code> в разных локациях, свете и микродвижениях (готовый вход для Image-to-Video).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="package-review" id="review">
+    <h2>Эталон и согласование</h2>
+    <p>Живая реализация по этому комплекту опубликована на странице серийного Лона — <a href="../lon/">World/robots/lon/</a> (21 лист PDF + интерактивная карточка + чистый лист для видео-ИИ).</p>
+    <div class="package-actions">
+      <a class="button primary-button" href="Robot_Passport_Guide_RU.pdf" target="_blank" rel="noopener">Открыть руководство · PDF ↗</a>
+      <a class="quiet-link" href="../lon/">Паспорт серийного Лона ↗</a>
+      <a class="quiet-link" href="https://gingers.media/alive/plan/#w=KPP-R136&amp;m=MAT-work-5858a74b2a6e6839557a" target="_blank" rel="noopener">KPP-R136 · Паспорт: роботы ↗</a>
+      <a class="quiet-link" href="https://gingers.media/alive/plan/#w=KPP-R173&amp;m=MAT-R045" target="_blank" rel="noopener">KPP-R173 · Обычный Лон ↗</a>
+    </div>
+  </section>
+</div>
+</main><footer class="page-footer mono"><span>ALIVE / визуальная разработка</span><a href="../../../ProductionFlow/">Карта работ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer></div><div id="notice" class="notice mono" role="status" aria-live="polite"></div></body></html>

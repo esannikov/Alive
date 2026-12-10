@@ -1,0 +1,82 @@
+{
+  "slug": "",
+  "revision": "",
+  "model_code": "",
+  "variant_type": "serial | hero_instance",
+  "visual_master": {
+    "work_id": "",
+    "material_id": "",
+    "asset_code": "",
+    "decision_source": "",
+    "reference_file": "",
+    "sha256": ""
+  },
+  "envelope": {
+    "height_mm": null,
+    "width_mm": null,
+    "depth_mm": null,
+    "dry_mass_kg": null,
+    "max_payload_kg": null,
+    "wheel_or_foot_track_mm": null,
+    "turn_diameter_mm": null,
+    "source_basis": "novel_fact | estimated_ergonomics | 3d_rig"
+  },
+  "novel_facts": [
+    {"pdf_page": null, "fact": ""}
+  ],
+  "engineering_proposals": [],
+  "exterior_invariants": [
+    {"feature": "", "anatomical_side_or_zone": "", "source": ""}
+  ],
+  "cranial_and_sensors": {
+    "compute_core": "",
+    "optics_and_sensors": "",
+    "acoustics_location": "",
+    "service_access": ""
+  },
+  "service_bays_and_tools": [
+    {
+      "bay_id": "",
+      "anatomical_side": "",
+      "door_hinge_and_swing_deg": "",
+      "stowed_contents": [],
+      "action_kinematics": "",
+      "novel_page": null
+    }
+  ],
+  "drivetrain_and_balance": {
+    "locomotion": "",
+    "battery_pack": "",
+    "stabilization_and_ballast": "",
+    "static_safety_factor": ""
+  },
+  "visor_or_signal_states": [
+    {"code": "01", "name": "", "visual_cue": "", "trigger_or_rule": ""}
+  ],
+  "fui_screens": {
+    "station_model_reference": "Station V2 (.local/art-development/station-v2/review/orbit-v2.jpg)",
+    "display_hardware": "",
+    "screens": []
+  },
+  "wear_tiers": [
+    {"tier": 1, "name": "Factory", "visible_signs": ""},
+    {"tier": 2, "name": "Lived-in", "visible_signs": ""},
+    {"tier": 3, "name": "Damaged", "visible_signs": ""}
+  ],
+  "scenes": [
+    {"id": "S01", "location_and_level": "", "lighting": "", "action": "", "heading_and_gaze": "", "novel_page": null},
+    {"id": "S02", "location_and_level": "", "lighting": "", "action": "", "heading_and_gaze": "", "novel_page": null},
+    {"id": "S03", "location_and_level": "", "lighting": "", "action": "", "heading_and_gaze": "", "novel_page": null}
+  ],
+  "open_engineering_checks": [],
+  "generation_records": [
+    {
+      "sheet": "",
+      "prompt_file": "",
+      "ordered_inputs_and_hashes": [],
+      "model_and_parameters": "",
+      "output_and_hash": "",
+      "status": "approved | review_only"
+    }
+  ]
+}

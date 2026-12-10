@@ -1,0 +1,37 @@
+.passport-nav{padding:16px 0;border-bottom:1px solid var(--line);margin-bottom:14px}
+.passport-nav strong,.passport-bio .passport-label{color:#fff;font-size:.77rem;font-weight:700}
+.passport-nav strong{padding:0 10px 6px}
+.passport-nav .category[aria-current="location"]{background:var(--panel);color:var(--accent);box-shadow:inset 2px 0 var(--accent)}
+.world-groups summary{cursor:pointer;color:var(--muted);padding:8px 10px;font-size:12px}
+.character-passport{max-width:1220px;--gutter:clamp(10px,1.4vw,20px);--row-height:380px}
+.character-passport section,.character-passport article,#casting{scroll-margin-top:20px}
+.passport-intro{display:grid;grid-template-columns:minmax(210px,340px) minmax(0,530px);align-items:center;gap:clamp(28px,5vw,76px);margin:24px 0 42px}
+.character-passport figure{margin:0;min-width:0}.passport-intro h1{font-size:clamp(38px,4vw,62px);line-height:1.04;letter-spacing:-.045em;margin:8px 0 14px}
+.passport-bio p{margin:0}.passport-bio .passport-role{font-size:1.15rem;line-height:1.5}.passport-description{padding-top:12px;max-width:43ch;color:var(--muted);line-height:1.55}
+.passport-source{margin:22px 0;max-width:48ch;border-block:1px solid var(--line)}.passport-source summary{padding:12px 0;cursor:pointer;font-weight:500}.passport-source ul{padding:0 0 12px;list-style:none;margin:0}.passport-source li{line-height:1.55;margin-bottom:12px}.passport-source li:last-child{margin:0}.passport-source small{color:var(--muted)}.passport-source a{text-decoration:underline;text-underline-offset:3px}
+.passport-bio .passport-pdf{display:inline-flex;align-items:center;width:fit-content;min-height:44px;gap:14px;padding:9px 16px;background:var(--accent);border:1px solid var(--accent);border-radius:var(--radius);color:var(--bg);font-weight:650}.passport-bio .passport-pdf:hover{background:#e5ff96}.passport-pdf span{color:inherit;font-size:.78rem}
+.passport-photo{display:block;cursor:zoom-in;border-radius:var(--radius);background:var(--panel);overflow:hidden}
+.passport-photo:hover,.passport-photo:focus-visible{outline:1px solid var(--accent)}.passport-photo img{width:100%;height:auto;object-fit:contain;display:block}
+body:has(.character-passport) .rail-item img{object-fit:contain}
+.character-passport figcaption{color:var(--muted);font-size:calc(.89rem - 2pt);line-height:1.4;padding-top:8px}
+.passport-section,#casting{border-top:1px solid var(--line);padding-top:25px;margin:12px 0 38px}
+.passport-section>h2{font-size:clamp(24px,2.4vw,35px);margin:0 0 22px}.passport-section article+article{margin-top:32px}
+.passport-section article header{display:flex;align-items:baseline;justify-content:space-between;gap:16px}.passport-section h3{margin:0;font-size:1.12rem;font-weight:500;line-height:1.35}
+.passport-section header a{color:var(--muted);white-space:nowrap;font-size:.73rem}.passport-section .subtle{margin:6px 0 0;line-height:1.5;max-width:65ch}
+.passport-grid,.passport-scale{margin-top:14px}.passport-grid{display:grid;gap:var(--gutter);grid-template-columns:var(--tracks);max-width:calc(var(--width) * var(--row-height) + var(--gaps) * var(--gutter))}
+.passport-grid.n1{max-width:960px}.passport-grid.album-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px}
+.album-grid .passport-photo{display:grid;align-items:center;height:100%}.album-grid figure{display:grid;grid-template-rows:1fr auto}
+/* The ruler opens the full sheet. Each figure opens its individual photograph. */
+.passport-scale{position:relative}
+.scale-views{position:absolute;inset:0 0 0 6%;display:grid;grid-template-columns:repeat(var(--views,3),1fr);pointer-events:none}
+.scale-views a{pointer-events:auto;cursor:zoom-in}
+.scale-views a:focus-visible{outline-offset:-3px}
+#passport-zoom p.mono{font-size:calc(11px - 2pt)}
+body:has(.character-passport) .asset-tile figcaption>span:not(.identity-label){font-size:calc(11px - 2pt)}
+#passport-zoom .dialog-toolbar{display:flex;align-items:center;gap:10px}#passport-zoom form{margin-left:auto}
+@media(max-width:680px){
+.character-passport section,.character-passport article,#casting{scroll-margin-top:75px}
+.passport-intro{grid-template-columns:1fr;gap:18px;margin:18px 0 28px}.passport-intro figure{width:min(100%,320px);justify-self:start}
+.passport-section{margin-bottom:28px}.passport-section article+article{margin-top:23px}
+.passport-grid.n4{grid-template-columns:repeat(2,minmax(0,1fr))}.passport-nav .category{min-height:36px}
+}
