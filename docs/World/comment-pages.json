@@ -86,12 +86,6 @@
     "variantCodes": []
   },
   {
-    "term": "Alive/World/characters/fedor/model-sheet/",
-    "page": "characters/fedor/model-sheet/",
-    "title": "Федор · модельный лист",
-    "variantCodes": []
-  },
-  {
     "term": "Alive/World/characters/fedor/",
     "page": "characters/fedor/",
     "title": "Федор",
@@ -106,12 +100,6 @@
     "term": "Alive/World/characters/fedor/reference",
     "page": "characters/fedor/reference.html",
     "title": "Федор · справка",
-    "variantCodes": []
-  },
-  {
-    "term": "Alive/World/characters/kolka/model-sheet/",
-    "page": "characters/kolka/model-sheet/",
-    "title": "Колька · Колючий · модельный лист",
     "variantCodes": []
   },
   {
@@ -1615,6 +1603,34 @@
     "term": "Alive/World/robots/baker/reference",
     "page": "robots/baker/reference.html",
     "title": "Роботы-пекари · справка",
+    "variantCodes": []
+  },
+  {
+    "term": "Alive/World/props/magnetic-board/",
+    "page": "props/magnetic-board/",
+    "title": "Магнитные доски",
+    "variantCodes": [
+      "magboard001",
+      "magboard002",
+      "magboard003",
+      "magboard004",
+      "magboard005",
+      "magboard006",
+      "magboard007",
+      "magboard008",
+      "magboard009",
+      "magboard010",
+      "magboard011",
+      "magboard012",
+      "magboard013",
+      "magboard014",
+      "magboard015"
+    ]
+  },
+  {
+    "term": "Alive/World/props/magnetic-board/reference",
+    "page": "props/magnetic-board/reference.html",
+    "title": "Магнитные доски · справка",
     "variantCodes": []
   },
   {

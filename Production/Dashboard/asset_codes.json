@@ -61,7 +61,8 @@
     "klin": 10,
     "loader": 7,
     "vacuum": 7,
-    "baker": 7
+    "baker": 7,
+    "magboard": 16
   },
   "assets": [
     {
@@ -18628,6 +18629,351 @@
       ],
       "series": "push-frik-kinship-variants",
       "visibility": "active"
+    },
+    {
+      "code": "magboard001",
+      "object": "magnetic-board",
+      "caption": "R2-06 · Arctic Teal — Петрольный титан (рабочий вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard001.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "35f6aaa253d415cec9cf987e8867a308d48e34c601459414ac1c99598f7dc4da",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard001.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-r2",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard002",
+      "object": "magnetic-board",
+      "caption": "R2-06 · Arctic Teal — Петрольный титан (сложенный вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard002.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "e14f0504c3a96acfab54d0ad75452e28f5e7443d6d89aac12ff68c9ba572f18d",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard002.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-r2",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard003",
+      "object": "magnetic-board",
+      "caption": "R2-07 · Magma Obsidian — Агрессивный обсидиан (рабочий вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard003.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "9b85ac4d87c699afeeb1e1512385c4366c060a739ebdea3add55df91749a7bcc",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard003.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-r2",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard004",
+      "object": "magnetic-board",
+      "caption": "R2-07 · Magma Obsidian — Агрессивный обсидиан (сложенный вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard004.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "4ee4f2cdcc12a4208f52e80c76855abe020186dba70cc4cd834385ede39d2918",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard004.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-r2",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard005",
+      "object": "magnetic-board",
+      "caption": "R2-08 · Gold Sovereign — Бронзовый карбон (рабочий вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard005.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "06215797b3f1b23b4ea4c25a960ae562e84012de8b79c623a8d3c476009c343f",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard005.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-r2",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard006",
+      "object": "magnetic-board",
+      "caption": "R2-08 · Gold Sovereign — Бронзовый карбон (сложенный вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard006.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "f0dcc69400ab35d23cac5602640a32489d289f7fc9bb20cafb083879f4dbe5d9",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard006.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-r2",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard007",
+      "object": "magnetic-board",
+      "caption": "R2-09 · Electric Ochre — Автоспортивная охра (рабочий вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard007.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "c9958085d584ef4a0ff69c03b70d9d41e651ac283ce49f5352aac036c141010f",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard007.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-r2",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard008",
+      "object": "magnetic-board",
+      "caption": "R2-09 · Electric Ochre — Автоспортивная охра (сложенный вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard008.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "92059ae40200ffb7802f5a0aeb7e5517fa79811ce5b704961cf48442ec93ee00",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard008.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-r2",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard009",
+      "object": "magnetic-board",
+      "caption": "R2-10 · Stealth Cobalt & Crimson — Парная схема складывания (рабочий + сложенный)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard009.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "691c2ace50ee4496a2b8e9accd2b37e1d8197c0593f76d4b01ce9b0c26658b9a",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard009.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-r2",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard010",
+      "object": "magnetic-board",
+      "caption": "R2-11 · Pacific Tsunami — Сёрф-графика «Волна» (рабочий вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard010.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "db41cef818158ebf8edc0106732d3213f4a1a9976f8d1aea1bad1febb8e40783",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard010.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-surf",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard011",
+      "object": "magnetic-board",
+      "caption": "R2-11 · Pacific Tsunami — Сёрф-графика «Волна» (сложенный вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard011.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "1a7dc33d93786211d5098f244d7bb996fd7558f1eb304c99855074e195c71e1e",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard011.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-surf",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard012",
+      "object": "magnetic-board",
+      "caption": "R2-12 · Sunset Swell — Сёрф-полосы «Закат» (рабочий вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard012.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "fb06f2bdc02061e3db6b2c3c492568432039d1ae6f87bd95c1efd3db7d40335e",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard012.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-surf",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard013",
+      "object": "magnetic-board",
+      "caption": "R2-12 · Sunset Swell — Сёрф-полосы «Закат» (сложенный вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard013.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "b445b61b94289576976b08be79acfeb47f679cc24b93e2466db5e8cbcb00b5ac",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard013.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-surf",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard014",
+      "object": "magnetic-board",
+      "caption": "R2-13 · Reef Breaker — Сёрф-мрамор «Риф» (рабочий вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard014.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "eb38190c1178e5dae5cebf4511cc627c0d776c35b041e39d31c5a4b88bafac05",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard014.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-surf",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
+    },
+    {
+      "code": "magboard015",
+      "object": "magnetic-board",
+      "caption": "R2-13 · Reef Breaker — Сёрф-мрамор «Риф» (сложенный вид)",
+      "source_file": "docs/World/props/magnetic-board/images/magboard015.jpg",
+      "source_commit": "fd22078f82cd4ed0d16615aa043d14f7e71d55c9",
+      "sha256": "170a0a76ed158aca8d09f7e6cc444ef957236d8625ce1d7e080e5314aeb6c47b",
+      "aliases": [
+        "docs/World/props/magnetic-board/images/magboard015.jpg"
+      ],
+      "galleries": [
+        "World/props/magnetic-board"
+      ],
+      "kind": "prop",
+      "status": "candidate",
+      "derived_from": null,
+      "series": "magnetic-board-surf",
+      "task_ids": [
+        "board"
+      ],
+      "visibility": "active",
+      "renditions": []
     }
   ],
   "deleted_codes": [
